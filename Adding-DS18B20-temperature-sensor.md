@@ -1,6 +1,7 @@
 DS18B20 sensors are wired and terminated (see one-wire wiring) and how to enable one-wire https://pinout.xyz/pinout/1_wire. 
 
-
+`asdas
+asdasöas`
 
 `ESP ONEWIRE_DATA_GPIO (13) -----------------------------------------
                            |
