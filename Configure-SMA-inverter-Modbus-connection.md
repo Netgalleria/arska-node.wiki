@@ -1,4 +1,4 @@
-To read production data from SMA inverter and Arska Node should be connected (WLAN/Wifi). Arska Node reads production data with Modbus TCP from Ethernet or Wifi of the inverter:
+To read production data from SMA inverter and Arska Node should be connected (WLAN recommended or Wifi). Arska Node reads production data with Modbus TCP from Ethernet or Wifi of the inverter:
 ## On the SMA inverter enable Modbus TCP
 External Communication / Modbus:
 * Unit Id (default 3)
