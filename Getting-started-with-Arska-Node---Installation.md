@@ -4,6 +4,6 @@ Prerequisites - development environment:
 * [Visual Studio Code](https://code.visualstudio.com/)
 * [PlatformIO installation](https://platformio.org/install/ide?install=vscode)
 
-When the development environment is installed you can clone (Source Control function the left menu bar) Arska Node repository ´git@github.com:Netgalleria/arska-node.git´ .
+When the development environment is installed you can clone (Source Control function the left menu bar) Arska Node repository  `git@github.com:Netgalleria/arska-node.git`.
 
 
