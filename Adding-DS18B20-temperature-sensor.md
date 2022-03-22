@@ -1,8 +1,9 @@
 DS18B20 sensors are wired and terminated (see one-wire wiring) and how to enable one-wire https://pinout.xyz/pinout/1_wire. 
 
-`aaa
-`bbb
-`
+`aaa`
+`bbb`
+`bbb`
+
 ESP ONEWIRE_DATA_GPIO (13) -----------------------------------------
                            |
                     4.7k ohm pull-up
