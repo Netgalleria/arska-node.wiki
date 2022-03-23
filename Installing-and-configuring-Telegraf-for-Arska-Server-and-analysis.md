@@ -1,8 +1,26 @@
-Telegraf is required by Arska Server or if you like store statistical data e.g. from energy production and consumption.
+Telegraf is a plugin-driven server agent for collecting & reporting metrics. Telegraf is required by Arska Server or if you like store statistical data e.g. from energy production and consumption.
+
+## Installing
 
 [Installing Telegraf](https://docs.influxdata.com/telegraf/v1.21/introduction/installation/)
 
+## Configuration
+In Linux installation default configuration file is `/etc/telegraf/telegraf.conf` and additional configuration files can be added to directory `/etc/telegraf/telegraf.d`.
+
+
+### Output plugin to Arska Server
+
+### Output plugin to Influxdata.com
+The easiest way to start with time-series data is to use a cloud-based service, e.g. [influxdata](https://www.influxdata.com/), where you can open a free account and create a ** bucket ** for your data.
+
+
+### Market and forecast data required by Arska Server 
+
 [Input plugin code for day-ahead prices from EntsoE](https://github.com/Netgalleria/arska-server/blob/main/entsoe_telegraf_pl.py)
+
+[Input plugin code for energy forecast from BCDC-energia](https://github.com/Netgalleria/arska-server/blob/main/bcdc_telegraf_pl.py)  Only for selected locations in Finland,
+
+### Some input plugins
 
 
 
