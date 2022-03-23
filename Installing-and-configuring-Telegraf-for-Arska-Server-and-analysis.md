@@ -25,18 +25,20 @@ The easiest way to start with time-series data is to use a cloud-based service, 
 #### SMA Modbus input plugin
 Reads current power and cumulative day energy from SMA inverter. Check variables controller and slave_id. Modbus TCP service must be enabled on your inverter. 
 
-`[[inputs.modbus]]`
-`name = "sma_production"`
-`controller = "tcp://192.168.254.3:502"`
-`slave_id = 3 `
-`transmission_mode = "TCP"`
-`configuration_type = "register"`
-`debug_connection = true `
+``` 
+[[inputs.modbus]]
+name = "sma_production"
+controller = "tcp://192.168.254.3:502"
+slave_id = 3 
+transmission_mode = "TCP"
+configuration_type = "register"
+debug_connection = true
 
-`holding_registers = [`
-    `{ name = "dayenergy", byte_order = "ABCD", data_type = "FIXED", scale=1.0,  address = [30535,30536]},`
-    `{ name = "power", byte_order = "ABCD", data_type = "UFIXED", scale=1.0,  address = [30775,30776]}`
-  `]`
+holding_registers = [
+    { name = "dayenergy", byte_order = "ABCD", data_type = "FIXED", scale=1.0,  address = [30535,30536]},
+    { name = "power", byte_order = "ABCD", data_type = "UFIXED", scale=1.0,  address = [30775,30776]}
+  ]
+```
 
 
 
