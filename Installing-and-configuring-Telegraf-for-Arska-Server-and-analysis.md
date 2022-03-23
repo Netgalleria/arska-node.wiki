@@ -18,7 +18,18 @@ The easiest way to start with time-series data is to use a cloud-based service, 
 
 [Input plugin code for day-ahead prices from EntsoE](https://github.com/Netgalleria/arska-server/blob/main/entsoe_telegraf_pl.py)
 
-[Input plugin code for energy forecast from BCDC-energia](https://github.com/Netgalleria/arska-server/blob/main/bcdc_telegraf_pl.py)  Only for selected locations in Finland,
+[Input plugin code for energy forecast from BCDC-energia](https://github.com/Netgalleria/arska-server/blob/main/bcdc_telegraf_pl.py)  Only for selected locations in Finland.
+
+Add following plugin configuration to Telegraf config files (check paths):
+```
+[[inputs.exec]]
+# Fetch energy spot prices (Entsoe) and solar forecast (BCDC Energia)
+  	commands = [ "/usr/bin/python3 /home/pi/arska-server/bcdc_telegraf_pl.py" ,"/usr/bin/python3 /home/pi/arska-server/entsoe_telegraf_pl.py"]
+  	timeout = "30s"
+	interval = "4h"
+  	data_format = "influx"
+  	precision = "0s"
+```
 
 ### Some input plugins for energy metrics
 Following plugins are not required by Arska Server, but you can use them to update metrics to influxDB.
