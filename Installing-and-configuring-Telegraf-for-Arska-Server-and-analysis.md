@@ -9,11 +9,32 @@ In Linux installation default configuration file is `/etc/telegraf/telegraf.conf
 
 
 ### Output plugin to Arska Server
-
+```
+[[outputs.http]]
+# Output sensor data to Arsk Server process (with http server)
+  url = "http://127.0.0.1:8080/telegraf"
+  data_format = "json"
+ ## Additional HTTP headers
+[outputs.http.headers]
+  #   Should be set manually to "application/json" for json data_format
+  #   Content-Type = "text/plain; charset=utf-8"
+ 	Content-Type = "application/json; charset=utf-8"
+```  
 ### Output plugin to Influxdata.com
-The easiest way to start with time-series data is to use a cloud-based service, e.g. [influxdata](https://www.influxdata.com/), where you can open a free account and create a ** bucket ** for your data.
+The easiest way to start with time-series data is to use a cloud-based service, e.g. [influxdata](https://www.influxdata.com/), where you can open a free account and create a bucket for your data.
+```
+[[outputs.influxdb_v2]]
+  urls = ["https://europe-west1-1.gcp.cloud2.influxdata.com"]
+  json_timestamp_units = "1ns"
+  ## Token for authentication. 
+  token = "your-authentication-token-comes-here"
+  ## Organization is the name of the organization you wish to write to; must exist.
+  organization = "your@domain.com"
 
+  ## Destination bucket to write into. Create this one manualla
+  bucket = "arska"
 
+```
 ### Market and forecast data required by Arska Server 
 
 [Input plugin code for day-ahead prices from EntsoE](https://github.com/Netgalleria/arska-server/blob/main/entsoe_telegraf_pl.py)
