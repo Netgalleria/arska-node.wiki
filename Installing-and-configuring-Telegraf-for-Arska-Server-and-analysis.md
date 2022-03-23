@@ -5,7 +5,7 @@ Telegraf is a plugin-driven server agent for collecting & reporting metrics. Tel
 [Installing Telegraf](https://docs.influxdata.com/telegraf/v1.21/introduction/installation/)
 
 ## Configuration
-In Linux installation default configuration file is `/etc/telegraf/telegraf.conf` and additional configuration files can be added to directory `/etc/telegraf/telegraf.d`.
+In Linux installation default configuration file is `/etc/telegraf/telegraf.conf` and additional configuration files can be added to directory `/etc/telegraf/telegraf.d`. [Sample configuration you can finds here.](https://github.com/Netgalleria/arska-server/blob/main/settings/telegraf-pg.conf.sample)
 
 
 ### Output plugin to Arska Server
