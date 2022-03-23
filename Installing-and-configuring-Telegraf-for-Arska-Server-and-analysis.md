@@ -21,6 +21,22 @@ The easiest way to start with time-series data is to use a cloud-based service, 
 [Input plugin code for energy forecast from BCDC-energia](https://github.com/Netgalleria/arska-server/blob/main/bcdc_telegraf_pl.py)  Only for selected locations in Finland,
 
 ### Some input plugins for energy metrics
+Following plugins are not required by Arska Server, but you can use them to update metrics to influxDB.
+#### Read incoming/outgoing energy from Shelly 3EM energy meter
+
+[Code of the plugin you can find in Arska Server repository](https://github.com/Netgalleria/arska-server/blob/main/shelly_telegraf_pl.py)
+
+Telegraf configuration (check plugin path):
+```
+[[inputs.exec]]
+## Read energy from Shelly 3em ith a Python script
+ 	commands = [ "/usr/bin/python3 /home/pi/arska-server/shelly_telegraf_pl.py"]
+  	timeout = "30s"
+  	interval = "60s"
+  	data_format = "influx"
+  	precision = "0s"
+
+```
 
 #### SMA Modbus input plugin
 Reads current power and cumulative day energy from SMA inverter. Check variables controller and slave_id. Modbus TCP service must be enabled on your inverter. 
