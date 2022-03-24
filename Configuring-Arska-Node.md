@@ -18,7 +18,14 @@ If the channel type is **Target**  the channel will be up, if the target value i
 
 
 
-Energy meter
+## Energy meter
+
+Current three energy/production meters are supported. [Shelly 3EM](https://shelly.cloud/products/shelly-3em-smart-home-automation-energy-meter/) meters imported/exported grid energy (recommended if you have production). Arska Node can also read production information from selected Fronius and SMA inverters.
+
+### Shelly 3EM
+
+#### Host
+Enter IP address and user id and password of the Shelly 3EM, in the form: `admin:password@192.168.1.100`.
 
 Shelly 3EM
 host:
