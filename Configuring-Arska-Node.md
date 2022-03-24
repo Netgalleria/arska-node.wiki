@@ -43,7 +43,7 @@ You can install your own [Arska Server](https://github.com/Netgalleria/arska-ser
 Enter the hostname or IP address and optional port of Arska Server used. For example: `192.168.1.100` (internal server in port 80), `arska.netgalleria.fi:8080` (external shared server in port). Leave empty if state queries to Arska Server are disabled.
 
 #### API key
-Acces key given by your Arska Server providers, e.g. ´353f55d5-ca07-4d50-a780-2f4079c6e´ .
+Acces key given by your Arska Server providers, e.g. `353f55d5-ca07-4d50-a780-2f4079c6e` .
 
 #### Coordinates
 Latitude, and longitude of your location, e.g `64.96` for latitude and `27.59` for longitude. Currently, location information is used to calculate solar times.
@@ -51,18 +51,23 @@ Latitude, and longitude of your location, e.g `64.96` for latitude and `27.59` f
 #### Forecast location:
 Enter the name of the nearest location with BCDC energy forecasts (only in Finland), e.g. `Espoo`. [See locations and more info](http://www.bcdcenergia.fi/).
 
+### Admin access
+Here you can change the administrator (id : `admin`)  password. 
+## Wifi
 
-State list
-WiFi
-Wifi SSID
-Feel The Nature HQ
-Wifi password
-••••••••••
-Admin access
-Access uid
-admin
-Access password
-•••••
-Action (use with caution):
- none  Sync with workstation time  Firmware update mode  Restart  Reset to factory defaults
+## Action
+
+Use these actions if you are sure what you a doing.
+####none
+No additional action, just save form data. Use this...
+#### Sync with workstation time
+If you have no internet connection to get time from NTP servers but you have an optional Real-Time Clock (RTC) installed, you can sync the clock of your device.
+#### Firmware update mode  
+Restart your device in update mode. When the device is in update mode you can find the upload form in address `http://192.168.1.100/update`(use your device IP address). On the form, you can upload new firmware (application software) or files (file system image). When the update is finished go to `http://192.168.1.100/` and restart if needed.
+
+#### Restart
+Restarts the device and clear energy counters.
+
+#### Reset to factory defaults
+Reset the device to factory settings / initial settings. Before you decide to do that, write down all your settings.
 
