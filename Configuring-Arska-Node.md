@@ -31,22 +31,27 @@ Enter IP address and user id and password of the Shelly 3EM, in the form: `admin
 Enter the IP address of your Fronius inverter, in the form: `192.168.1.100` (replace the IP address with the actual address of your device). Enter estimated baseload of your property in watts. Production exceeding the baseload is considered to be "extra power" - local state 1010 is activated and can be used in channel condition rows.
 
 #### SMA Modbus TCP 
-Enter the IP address of your SMA inverter, in the form: `192.168.1.100`. The default port is 502 and the default unit id is 3. Check that setting match your inverter settings and Modbus TCP service is enabled.
+Enter the IP address of your SMA inverter, in the form: `192.168.1.100`. The default port is 502 and the default unit id is 3. Check that settings match your inverter settings and Modbus TCP service is enabled.
 
 
-Arska Server
-host:
-arska.netgalleria.fi:8080
-max cache age:
-7200
-API key:
-353f55d5-ca07-4d50-a790-2f2079c6e
-lat:
-60.27
-lon:
-24.92
-forecast location:
-Espoo
+## Arska Server
+Arska Server provides processed price and energy forecast data to Arska Node instances. It generates additional state info [regional states](https://github.com/Netgalleria/arska-node/wiki/State-numbering--example-schema) which can be used in channel condition rows. For example state 11111 will be active if the current day-ahead spot price is cheapest within 24 hours window (24 hours from the current time if there is enough market information, otherwise 24 h window can contain also past hours). 
+
+You can install your own [Arska Server](https://github.com/Netgalleria/arska-server) or use a shared server. 
+
+#### Host
+Enter the hostname or IP address and optional port of Arska Server used. For example: `192.168.1.100` (internal server in port 80), `arska.netgalleria.fi:8080` (external shared server in port). Leave empty if state queries to Arska Server are disabled.
+
+#### API key
+Acces key given by your Arska Server providers, e.g. ´353f55d5-ca07-4d50-a780-2f4079c6e´ .
+
+#### Coordinates
+Latitude, and longitude of your location, e.g `64.96` for latitude and `27.59` for longitude. Currently, location information is used to calculate solar times.
+
+#### Forecast location:
+Enter the name of the nearest location with BCDC energy forecasts (only in Finland), e.g. `Espoo`. [See locations and more info](http://www.bcdcenergia.fi/).
+
+
 State list
 WiFi
 Wifi SSID
@@ -61,4 +66,3 @@ Access password
 Action (use with caution):
  none  Sync with workstation time  Firmware update mode  Restart  Reset to factory defaults
 
-Program version: Mar 24 2022 12:54:20
