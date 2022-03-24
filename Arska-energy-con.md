@@ -3,8 +3,8 @@
 ## Power metrics from energy meters and inverters
 
 
-1 [Configuring Shelly 3EM for Arska Node](https://github.com/Netgalleria/arska-node/wiki/Configure-Shelly-3EM-for-Arska-Node)
-1 [Read production data from Fronius Inverter with Solar API More ](https://github.com/Netgalleria/arska-node/wiki/Configure-Fronius-Solar-API-inverter-connection)
+1. [Configuring Shelly 3EM for Arska Node](https://github.com/Netgalleria/arska-node/wiki/Configure-Shelly-3EM-for-Arska-Node)
+1. [Read production data from Fronius Inverter with Solar API More ](https://github.com/Netgalleria/arska-node/wiki/Configure-Fronius-Solar-API-inverter-connection)
 
 
 ### Inverter with SMA Modbus TCP
