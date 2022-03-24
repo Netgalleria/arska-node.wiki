@@ -1,5 +1,9 @@
 
-![Power consumption, solar production and grid purchases on a sunny day in late March is Southern Finland](https://github.com/Netgalleria/arska-node/blob/main/docs/img/Arska-Day-Graph-Example-1.png?raw=true)
+![Power consumption, solar production and grid purchases on a sunny day in late March is Southern Finland]
+
+
+(![imge](https://github.com/Netgalleria/arska-node/blob/main/docs/img/Arska-Day-Graph-Example-1.png?raw=true))
+
 
 ![Example channel configuration](https://github.com/Netgalleria/arska-node/blob/main/docs/img/ArskaNode-channelconfig.png?raw=true)
 
