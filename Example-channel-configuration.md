@@ -1,12 +1,12 @@
 
-![Power consumption, solar production and grid purchases on a sunny day in late March is Southern Finland](https://github.com/Netgalleria/arska-node/blob/main/docs/img/Arska-Day-Graph-Example-1.png?raw=true)
+![Power consumption, solar production and grid purchases on a rather sunny day in late March is Southern Finland](https://github.com/Netgalleria/arska-node/blob/main/docs/img/Arska-Day-Graph-Example-1.png?raw=true)
 
-Graph description: Power consumption, solar production, and grid purchases on a sunny day in late March in Southern Finland. 
+Graph description: Power consumption, solar production, and grid purchases on a rather sunny day in late March in Southern Finland. 
 Violet - grid import (+) and export (-), Red - solar production, Yellow - power consumption (production+export).  Notes:
-* It was sunny except about 8-9 it was cloudy. Most of the own consumption was used by two water heaters controlled by Arska Node, but there is also some consumption started by humans.
+* It was pretty sunny except about 8-9 it was cloudy, with some varying cloudiness in the afternoon. Most of the own consumption was used by two water heaters controlled by Arska Node, but there is also some consumption started by humans.
 * Spot price was over 15c/kWh on 8:00-9:00 and 10:00-11:00. During these times boilers are not heated, so sales is maximized. 
 * One water heater (channel 1) is heated only during the afternoon (solar time afternoon starts about 12:20). That heater was not yet hot, so consumption rises about 12:00.
-* Consumption goes down about 14:00. Probably because both heaters a hot and switched of by thermostat in the heaters.
+* Consumption goes down about 14:00. Probably because both heaters a hot and switched off by a thermostat in the heaters.
   
 
 
