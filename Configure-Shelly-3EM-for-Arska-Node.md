@@ -1,4 +1,4 @@
-To read grid data from Shelly 3EM energy meter it should be connected to the local wifi. Read Shelly documentation and use professionals to make installations to the main current. Check that Shelly gets a fixed IP address. Use Shelly configuration or fix it on your wifi router. 
+Arska Node reads consumed and sold energy information from the meter (HTTP query) and calculates net consumption for the current period.  To read grid data from Shelly 3EM energy meter it should be connected to the local wifi. Read Shelly documentation and use professionals to make installations to the main current. Check that Shelly gets a fixed IP address. Use Shelly configuration or get a fixed IP address from your wifi router. 
 
 ## Shelly 3EM configuration
 
