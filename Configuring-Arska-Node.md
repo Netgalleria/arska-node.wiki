@@ -3,21 +3,20 @@
 Short description, e.g. "CARCHARGE". 
 
 ### Minimum uptime
-Minimum time (in seconds) the channel stays up even if conditions change before that time. Channels with the longest uptime get "better priority" because they are dropped last.
+Minimum time (in seconds) the channel stays up even if conditions change before that time. Channels with the longest uptime get "better priority" because they are dropped last - valid especially if the channels use "excess" solar power.
 ### Channel type
 * **GPIO ON/OFF** -  Internal relay in the ESP8266 control unit. Channel UP/DOWN status depends only on state definitions (not the temperature sensor)
-* ** GPIO target ** -  Internal relay in the ESP8266 control unit. Channel UP/DOWN status depends on state definitions and temperature sensor value. If the target value is reached the channel will be down even if target states are enabled.
-* ** Shelly ON/OFF ** - External (from the ESP8266 control unit) relay in Shelly 3EM. Channel UP/DOWN status depends only on state definitions (not the temperature sensor)
+* **GPIO target** -  Internal relay in the ESP8266 control unit. Channel UP/DOWN status depends on state definitions and temperature sensor value. If the target value is reached the channel will be down even if target states are enabled.
+* **Shelly ON/OFF** - External (from the ESP8266 control unit) relay in Shelly 3EM. Channel UP/DOWN status depends only on state definitions (not the temperature sensor)
 * ** Shelly target. ** - External (from the ESP8266 control unit) relay in Shelly 3EM. Channel UP/DOWN status depends on state definitions and temperature sensor value.
 
+### Channel states 
+There are typically 3 or 4 levels of condition rows that are checked in order. For example, if the states of the first row match (one of the listed states are currently active) the subsequent (#2, #3...) are not checked. 
+If the channel type is **ON/OFF** the channel will be up, if the "ON" check box is checked on the matching condition row. 
+
+If the channel type is **Target**  the channel will be up, if the target value is not reached on the matching condition row. 
 
 
-
-#2 states 
-on:
-
-#3 states 
-on:
 
 Energy meter
 
