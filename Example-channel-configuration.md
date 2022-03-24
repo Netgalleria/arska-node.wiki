@@ -1,6 +1,6 @@
 
 Power consumption, solar production, and grid purchases on a rather sunny day in late March in Southern Finland. 
-Violet - grid import (+) and export (-), Red - solar production, Yellow - power consumption (production+export). 
+Violet - grid import (+) and export (-), Red - solar production, Yellow - power consumption (production+export). Two water heaters (ca. 3 kW/each) are controlled by Arska Node.
 ![Power consumption, solar production and grid purchases on a rather sunny day in late March is Southern Finland](https://github.com/Netgalleria/arska-node/blob/main/docs/img/Arska-Day-Graph-Example-1.png?raw=true)
 
 Notes:
