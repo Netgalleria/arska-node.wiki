@@ -6,45 +6,13 @@ Short description, e.g. "CARCHARGE".
 Minimum time (in seconds) the channel stays up even if conditions change before that time. Channels with the longest uptime get "better priority" because they are dropped last.
 
 ### Channel type
-* GPIO ON/OFF
-* GPIO target
+* ** GPIO ON/OFF ** -  Internal relay in the ESP8266 control unit. Channel UP/DOWN status depends only on state definitions (not the temperature sensor)
+* ** GPIO target ** -  Internal relay in the ESP8266 control unit. Channel UP/DOWN status depends on state definitions and temperature sensor value. If the target value is reached the channel will be down even if target states are enabled.
+* ** Shelly ON/OFF ** - External (from the ESP8266 control unit) relay in Shelly 3EM. Channel UP/DOWN status depends only on state definitions (not the temperature sensor)
+* ** Shelly target. ** - External (from the ESP8266 control unit) relay in Shelly 3EM. Channel UP/DOWN status depends on state definitions and temperature sensor value.
 
-type:
-GPIO ON/OFF
-#1 states 
-on:
 
-#2 states 
-on:
 
-#3 states 
-on:
-
-Channel 2
-Current status: down
-id: 
-channel 2
-mininum up (sec): 
-60
-type:
-GPIO ON/OFF
-#1 states 
-on:
-
-#2 states 
-on:
-
-#3 states 
-on:
-
-Channel 3
-Current status: down
-id: 
-channel 3
-type:
-undefined
-#1 states 
-on:
 
 #2 states 
 on:
