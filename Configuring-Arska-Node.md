@@ -25,11 +25,15 @@ Current three energy/production meters are supported. [Shelly 3EM](https://shell
 ### Shelly 3EM
 
 #### Host
-Enter IP address and user id and password of the Shelly 3EM, in the form: `admin:password@192.168.1.100`.
+Enter IP address and user id and password of the Shelly 3EM, in the form: `admin:password@192.168.1.100` (replace password and IP address with actual info of your device).
 
-Shelly 3EM
-host:
-admin:figaro2016@feelthenature.fi:56936
+#### Fronius Solar API inverter
+Enter the IP address of your Fronius inverter, in the form: `192.168.1.100` (replace the IP address with the actual address of your device). Enter estimated baseload of your property in watts. Production exceeding the baseload is considered to be "extra power" - local state 1010 is activated and can be used in channel condition rows.
+
+#### SMA Modbus TCP 
+Enter the IP address of your SMA inverter, in the form: `192.168.1.100`. The default port is 502 and the default unit id is 3. Check that setting match your inverter settings and Modbus TCP service is enabled.
+
+
 Arska Server
 host:
 arska.netgalleria.fi:8080
