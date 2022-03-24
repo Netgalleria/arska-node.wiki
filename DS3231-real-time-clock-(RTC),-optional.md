@@ -1,0 +1,1 @@
+ESP8266 microcontroller does not have an integrated real-time clock (RTC) and typically it gets accurate time from internet time servers (NTP) after startup. If your installation should run also without an internet connection, the microcontroller should have a battery-secured RTC module (DS3231).
