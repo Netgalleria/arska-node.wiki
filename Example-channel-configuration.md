@@ -9,8 +9,9 @@ Minimum uptime of 120 seconds means that the channel stays up at least 120 secon
 
 ### Channel 2 
 Channel 2 is connected to a super-heater boiler (tulistusvaraaja). Type GPIO ON/OFF means that the channel is on if one or more states listed in the states field (comma separated, no-spaces) is enabled and the temperature measured by the sensor is below target. Target levels are checked in order and first matching is used. 
-1. Condition row: State 11021 (as channel 1), target 0 C means that channel will be down.
-1. Condition row: If there is "excess" production, we keep the target temperature high. In practice, the boiler thermostat will switch off heating before it reaches 90C
- State 1005meanIn this case, target is 90C if there is more (solar) production than consumption(state 1005). Target is 50C is spot price is below 2c/kWh (state 11010). Otherwise, target is 40C (state 1 is always on)
+Condition rows:
+1. State 11021 (as channel 1), target 0 C means that channel will be down.
+1. If there is "excess" production, we keep the target temperature high. In practice, the boiler thermostat will switch off heating before it reaches 90C.
+1. Target is 50C if it is night tariff in transfer (state 131) or spot price is below 2c/kWh (state 11010).
 
 [Read more about configuration](https://github.com/Netgalleria/arska-node/wiki/Configuring-Arska-Node)
