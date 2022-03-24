@@ -52,7 +52,7 @@ Latitude, and longitude of your location, e.g `64.96` for latitude and `27.59` f
 Enter the name of the nearest location with BCDC energy forecasts (only in Finland), e.g. `Espoo`. [See locations and more info](http://www.bcdcenergia.fi/).
 
 ### Admin access
-Here you can change the administrator (id : `admin`)  password. 
+Here you can change the administrator (id: `admin`)  password. Please note that password protection of your device is not strong and the passwords are stored in clear text in the memory of the device. So, never use your most secret password here and protect your network from the public internet with a firewall/router.
 ## Wifi
 
 ## Action
