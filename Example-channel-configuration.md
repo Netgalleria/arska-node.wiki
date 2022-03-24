@@ -7,7 +7,7 @@ Notes:
 * It was pretty sunny except about 8-9 it was cloudy, with some varying cloudiness in the afternoon. Most of the own consumption was used by two water heaters controlled by Arska Node, but there is also some consumption started by humans.
 * Spot price was over 15c/kWh on 8:00-9:00 and 10:00-11:00. During these times boilers are not heated, so sales is maximized. 
 * One water heater (channel 1) is heated only during the afternoon (solar time afternoon starts about 12:20). That heater was not yet hot, so consumption rises about 12:00.
-* Consumption goes down about 14:00. Probably because both heaters a hot and switched off by a thermostat in the heaters.
+* Consumption is down about 14:00-15:00. Probably because both heaters are hot and switched off by a thermostat in the heaters.
   
 
 ### Channel 1
