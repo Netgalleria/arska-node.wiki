@@ -1,1 +1,2 @@
-aaa
+# Hardware Configuration
+Example 2+1 channel configuration with ESP8266  based 2 channel relay module and temperature sensor. With this configuration you can control for example 12VDC (or 24VDC) controlled AC relays or a water-based underfloor heating system (select between pre-programmed temperature levels). A waterproof temperature sensor can be attached to a hot water pipeline or a water boiler, to sensor water temperature.
