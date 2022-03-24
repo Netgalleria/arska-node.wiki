@@ -3,7 +3,7 @@
 ## Power metrics from energy meters and inverters
 
 ### Shelly 3EM energy meter
-Reads consumed and sold energy information from the meter (HTTP query) and calculate net consumption for the current period. [More info](https://github.com/Netgalleria/arska-node/wiki/Configure-Shelly-3EM-for-Arska-Node)
+1 [More info](https://github.com/Netgalleria/arska-node/wiki/Configure-Shelly-3EM-for-Arska-Node)
 
 ### Inverter with Fronius Solar API
 Solar power production values energy (cumulated) and current power can be read from a Fronius inverter (Solar API). Tested with FRONIUS Eco 27.0-3-S . [More info](https://github.com/Netgalleria/arska-node/wiki/Configure-Fronius-Solar-API-inverter-connection)
