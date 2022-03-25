@@ -15,6 +15,9 @@ Example 2+1 channel configuration with ESP8266  based 2 channel relay module and
 - ≅ 5kΩ resistor for 1-wire pull-up resistor, between data and voltage connector
 - Electric cables (3 wire) for connecting the sensor
 
+## DS3231 real time clock (RTC), optional
+ESP8266 microcontroller does not have an integrated real-time clock (RTC) and typically it gets accurate time from internet time servers (NTP) after startup. If your installation should run also without an internet connection, the microcontroller should have a battery-secured RTC module (DS3231).
+
 ### 12V wiring:
 - 12V power supply, supplying power to ESP8266 module and pulling external relays
 - Electric wires for 12V connection (two color, e.g. red and black recommended)
