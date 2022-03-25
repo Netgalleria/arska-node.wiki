@@ -8,7 +8,7 @@ Example 2+1 channel configuration with ESP8266  based 2 channel relay module and
 - female-female Dupont Dupont jumper lines for TTL connector, 4 pcs, [e.g.](https://www.aliexpress.com/item/1005003007413890.html)
 - Optional DS3231 real time clock (RTC). Without RTC clock sync from internet or manual clock sync is needed after restart (including power breaks).
 ## DS18B20 temperature sensor 
-Currently, one sensor is supported per one Arska Node device. The sensor is optional but needed if you want to have multiple target temperature levels depending on conditions. For example, a water heater temperature target could be 90 °C, when there is extra solar power, 60 °C when cheap electricity is available and 45 °C otherwise. The sensor must be in contact with the boiler, hot water pipeline, or another object you are measuring. [Read more](https://github.com/Netgalleria/arska-node/wiki/Adding-DS18B20-temperature-sensor)
+ [Read more](https://github.com/Netgalleria/arska-node/wiki/Adding-DS18B20-temperature-sensor)
 
 ### Temperature sensor DS18B20
 - DS18B20 waterproof temperature sensor, [Aliexpress](https://www.aliexpress.com/item/4000550061662.html)
