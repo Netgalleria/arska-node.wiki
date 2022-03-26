@@ -1,6 +1,9 @@
 ## Imported and exported energy metrics from Shelly 3EM
-Arska Node reads consumed and sold energy information from the meter (HTTP query) and calculates net consumption for the current period.  To read grid data from Shelly 3EM energy meter it should be connected to the local wifi. Read Shelly documentation and use professionals to make installations to the main current. Check that Shelly gets a fixed IP address. Use Shelly configuration or get a fixed IP address from your wifi router. 
+Arska Node reads consumed and sold energy information from the meter (HTTP query) and calculates net consumption for the current period.  To read grid data from Shelly 3EM energy meter it should be connected to the local wifi. More information you can find on Shelly's documentation. Leave installation of the meter to the main current to certified electrician professionals. 
 
+Check that Shelly gets a fixed IP address. Use Shelly configuration or get a fixed IP address from your wifi router. 
+
+![Power consumption, solar production and grid purchases on a rather sunny day in late March is Southern Finland](https://github.com/Netgalleria/arska-node/blob/main/docs/img/Arska-Day-Graph-Example-1.png?raw=true)
 ### Shelly 3EM configuration
 
 * Set NTP time server, e.g. time.google.com
