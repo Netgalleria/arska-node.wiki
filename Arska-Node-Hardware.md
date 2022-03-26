@@ -36,19 +36,4 @@ This board we are using in the first Arska Node installation.
 ## DS3231 real time clock (RTC), optional
 ESP8266 microcontroller does not have an integrated real-time clock (RTC) and typically it gets accurate time from internet time servers (NTP) after startup. If your installation should run also without an internet connection, the microcontroller should have a battery-secured RTC module (DS3231).
 
-### 12V wiring:
-- 12V power supply, supplying power to ESP8266 module and pulling external relays
-- Electric wires for 12V connection (two color, e.g. red and black recommended)
-- female and male connecters for 12V, optional [Aliexpress](https://www.aliexpress.com/item/4000085878441.html)
-- Screw terminal blocks, optional [Aliexpress](https://www.aliexpress.com/item/32939185688.html)
-
-
-
-
-
-- 
- 
- Tools:
- - Soldering iron, soldering tin
- - Tin suction gun (optional) for desoldering
 
