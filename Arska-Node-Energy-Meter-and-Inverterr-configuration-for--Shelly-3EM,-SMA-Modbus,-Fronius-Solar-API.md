@@ -3,7 +3,7 @@ Arska Node reads consumed and sold energy information from the meter (HTTP query
 
 Check that Shelly gets a fixed IP address. Use Shelly configuration or get a fixed IP address from your wifi router. 
 
-![Power consumption, solar production and grid purchases on a rather sunny day in late March is Southern Finland](https://github.com/Netgalleria/arska-node/blob/main/docs/img/Arska-Day-Graph-Example-1.png?raw=true)
+![Shelly 3EM 3 Phase Energy Meter and Contactor Control, Image: https://shop.shelly.cloud/](https://github.com/Netgalleria/arska-node/blob/main/docs/img/Shelly-3EM-Photo-by-Shelly.JPG?raw=true)
 ### Shelly 3EM configuration
 
 * Set NTP time server, e.g. time.google.com
