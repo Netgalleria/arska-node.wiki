@@ -25,7 +25,7 @@ External Communication / Modbus:
 * TCP Server Activated
 * Port (default 502)
 
-## Arska Node configuration
+### Arska Node configuration
 * Energy Meter: SMA Modbus TCP
 * Host: IP-address of the inverter (wifi/WLAN), just numbers and dots
 * Port: 502 (should match inverter settings)
@@ -34,8 +34,9 @@ External Communication / Modbus:
 
 Tested with STP8.0-3AV-40 (Sunny Tripower 8.0).
 
+## SMA Inverter with Modbus TCP interface
 
-
+## Fronius Solar API 
 Solar power production values energy (cumulated) and current power can be read from a Fronius inverter (Solar API).  To read production data from Fronius Solar API inverter and Arska Node should be connected (WLAN/Wifi). Arska Node reads production data with an HTTP/JSON queries
 
 ###Arska Node configuration
