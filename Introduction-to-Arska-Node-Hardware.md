@@ -25,7 +25,7 @@ This board we are using in the first Arska Node installation.
 
 * [Aliexpress](https://www.aliexpress.com/item/1005001908708140.html)
 
-## Optional modules
+## Supported optional modules
 ### Temperature sensor DS18B20
 - DS18B20 waterproof temperature sensor, [Aliexpress](https://www.aliexpress.com/item/4000550061662.html)
 - ≅ 5kΩ resistor for 1-wire pull-up resistor, between data and voltage connector
