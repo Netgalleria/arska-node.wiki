@@ -1,17 +1,13 @@
 ## Running Arska Node on ESP8266 microcontroller
 
-## Power metrics from energy meters and inverters
+### Power metrics from energy meters and inverters
+[Energy Meter and Inverter configuration Shelly 3EM, SMA Modbus, Fronius Solar API](https://github.com/Netgalleria/arska-node/wiki/Energy-Meter-and-Inverter-configuration---Shelly-3EM,-SMA-Modbus,-Fronius-Solar-API)
 
-
-1. [Configuring Shelly 3EM for Arska Node](https://github.com/Netgalleria/arska-node/wiki/Configure-Shelly-3EM-for-Arska-Node)
-1. [Read production data from Fronius Inverter with Solar API More ](https://github.com/Netgalleria/arska-node/wiki/Configure-Fronius-Solar-API-inverter-connection)
-
-
-### Inverter with SMA Modbus TCP
-Solar power production values energy (cumulated) and current power can be read from an SMA Inverter via Modbus TCP interface. [More info](https://github.com/Netgalleria/arska-node/wiki/Configure-SMA-inverter-Modbus-connection)
 
 ## Hardware
-1. [ESP8266 microcontroller](https://github.com/Netgalleria/arska-node/wiki/ESP8266-microcontroller)
+1. Running Arska Node on [ESP8266 microcontroller](https://github.com/Netgalleria/arska-node/wiki/ESP8266-microcontroller)
+1. Sample hardware configuration, 4 channel ESP8266-12EF relay board
+1. 
 1. [DS18B20 temperature sensor](https://github.com/Netgalleria/arska-node/wiki/DS18B20-temperature-sensor)
 
 ## Configuring Arska Node
