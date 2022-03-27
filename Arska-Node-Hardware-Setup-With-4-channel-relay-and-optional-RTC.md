@@ -1,5 +1,5 @@
 # Hardware Configuration
-Example 4+1 channel configuration with ESP8266 based 4 channel relay module and a real-time clock (optional). With this configuration you can control for example 12VDC (or 24VDC) controlled AC relays or a water-based underfloor heating system (select between pre-programmed temperature levels). [More about the board at Aliexpress](https://www.aliexpress.com/item/1005003516399175.html)
+Example 4+1  channel  (4 GPIO channels and an optional Shelly connected)configuration runs on ESP8266 based relay board and a real-time clock (optional). With this configuration you can control for example 12VDC (or 24VDC) controlled AC relays or a water-based underfloor heating system (select between pre-programmed temperature levels). [More about the board at Aliexpress](https://www.aliexpress.com/item/1005003516399175.html)
 ![esp8266-12f-wired.png](https://github.com/Netgalleria/arska-node/blob/main/docs/img/esp8266-12f-wired.png)
 1. IO pins for console/ initial firmware upload
 1. IO pins for connecting the real-time clock
@@ -11,13 +11,14 @@ Example 4+1 channel configuration with ESP8266 based 4 channel relay module and 
 1. Sample wiring (channel 1) for 12VDC controlled external relay. COM <-> 12 VDC (terminal block), NO1 <-> External relay +, GND (terminal block) <-> External relay
 1. Sample wiring (channel 4)  for potential-free (Normally Connected NC) control of floor heating, heat pumps, etc. Red wire <->COM, white NC4. When the channel is up, the connection is opened. If you want to have opposite logic, connect to NO4 instead of NC4.
 
+## Wiring the board and modules
 ### Soldering header pins
-Solder all header pins. Check that all pins are well connected and there are no shortcuts.   
+Solder all header pins. Check that all pins are well connected and there are no shortcuts because of excess tin. You can use a multimeter to check wiring.
 
 ### Connecting relays
 Connect relays to default IO pins with the jumper connectors included (yellow in the picture). GPIO numbers must match first 4 numbers in platformio.ini build flags: -DCH_GPIOS='"16,14,12,13,255"' .
 
-| Arska channel | Relay connector |Board IO (gpio)  |
+| Arska channel | Relay connector |Board IO (gpio)|
 | ------------- |---|------------- |
 | 1 |RY1 | IO16 (16)| 
 | 2 |RY2 | IO14 (14)| 
@@ -25,6 +26,7 @@ Connect relays to default IO pins with the jumper connectors included (yellow in
 | 4 |RY4 | IO13 (13)| 
 
 ### Real-Time Clock installation (optional)
+ESP86266 does not have an in-build real-time clock and it has to get time updates from the internet after restart. If there is no internet connection or you
 Connect RTC module pins to IO pins. IO numbers should match GPIO numbers in platformio.ini build flags:-DI2CSDA_GPIO=5 -DI2CSCL_GPIO=4
 
 | Board IO (gpio)     | DS3231RTC  |
@@ -41,7 +43,7 @@ If you do not like soldering that much, you should consider [wire wrapping](http
 
 
 ### Connect firmware upload port
-This board does not have USB port, so you need to have a USB to TTL Serial connector with, for example [this on Aliexpress](https://www.aliexpress.com/item/32943414281.html) should work. Connect IO0 of the board to GND when uploading new firmware or file system image and keep disconnected normally (if you use serial console).
+This board does not have a USB port, so you need to have a USB to TTL Serial connector with, for example [this on Aliexpress](https://www.aliexpress.com/item/32943414281.html) should work. Connect IO0 of the board to GND when uploading new firmware or file system image and keep disconnected normally (if you use serial console).
 
 | Board IO (gpio)     | CP2102 UART-TTL/ upload connect  |
 | ------------- |------------- |
