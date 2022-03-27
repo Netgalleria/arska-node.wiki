@@ -1,18 +1,16 @@
-Arska Node runs on the ESP8266 microcontroller. The ESP8266 is a low-cost Wi-Fi microchip, with built-in TCP/IP networking software, and microcontroller capability, produced by Espressif Systems. Optional components supported by Arska Node are the DS18B20 temperature sensor and DS3231 real-time clock  (RTC).
+Arska Node runs on the ESP8266 microcontroller. The ESP8266 is a low-cost WiFi microchip, with built-in TCP/IP networking software, and microcontroller capability, produced by Espressif Systems.  .Optional components supported by Arska Node are the DS18B20 temperature sensor and DS3231 real-time clock  (RTC).
 
 For initial
 
 Arska Node support [selected energy meters and inverters](https://github.com/Netgalleria/arska-node/wiki/Energy-Meter-and-Inverter-configuration---Shelly-3EM,-SMA-Modbus,-Fronius-Solar-API).
 
 
+## ESP8266
+There are many ESP8266 board variables available. You can start to test the software with a basic ESP8266 development board, for example, ESP8266 NodeMCU or ESP8266 D1 Mini. Development boards typically have integrated USB ports so you need just a USB cable to upload firmware to your board. These boards do not have integrated relays, but it is possible to connect external relay modules to the GPIO pins of the board. Supported Shelly 3EM energy meter has one relay port, so if you need only one channel and use a Shelly 3EM meter, you do not need additional relay modules on the ESP8266 board. 
 
-### ESP8266 D1 Mini
-This board we are using in software testing.
-* Tiny and affordable board to start testing with.
-* Integrated USB port. Only a cable, no converters, is needed for firmware upload.
-* No integrated relay switches. Shelly 3EM - if used - has one relay port, so this board can be used in simple installations.
+disadvantage - no usb 
 
-* [Partco](https://www.partco.fi/fi/kehityskortit/esp/23256-wemos-d1mini310.html), [Aliexpress, one example](https://www.aliexpress.com/item/32649549788.html)
+For a production environment with several channels, an ESP8266 board with integrated relays is recommended. Our first Arska Node is running on a 2-channel board [Aliexpress](https://www.aliexpress.com/item/1005001908708140.html) and example configuration runs on a similar 4-channel board.
 
 ### ESP8266 board with 2 integrated relays
 This board we are using in the first Arska Node installation.
