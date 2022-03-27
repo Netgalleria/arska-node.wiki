@@ -61,10 +61,14 @@ This board does not have a USB port, so you need to have a USB to TTL Serial con
 - Electric wires for 12V connection (two-color, e.g. red and black)
 - female and male connecters for 12V, optional [Aliexpress](https://www.aliexpress.com/item/4000085878441.html)
 
-
+### Ruuvit ja asennus
+vaneri
+ruuvit
+pull eliminator * vedonpoistin
 
 Visual Studio code
 PlatformIO (tästä oli jossakin tekstiä)
+
 
 config.json
 
