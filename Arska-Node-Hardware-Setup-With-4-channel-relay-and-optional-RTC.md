@@ -4,7 +4,7 @@ Example 4+1  channel  (4 GPIO channels and an optional Shelly connected)configur
 1. IO pins for console/ initial firmware upload
 1. IO pins for connecting the real-time clock
 1. IO pins for relays. 4 relays are connected with jumpers.
-1  Real Time Clock DS3231 (hot glued to the board)
+1.  Real Time Clock DS3231 (hot glued to the board)
 1. 12 VDC from the power supply 
 1. 12 VDC and Ground (GND) terminal blocks 
 1. 12 VDC and GND input. The input supports 7 - 30 VDC, so you can use 24 VDC instead of 12 VDC.
