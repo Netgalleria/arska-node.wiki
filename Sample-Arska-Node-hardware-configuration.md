@@ -18,7 +18,9 @@ config.json
 Jos wifi katoaa - ap mode
 Päivitys / OTA browserilla
 
-Upload
+## Build and Upload 
+[Instructions](https://github.com/Netgalleria/arska-node/wiki/Getting-started-with-Arska-Node-Software-Installation)
+
 - 
 
 
