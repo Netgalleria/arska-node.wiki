@@ -37,8 +37,7 @@ Connect RTC module pins to IO pins. IO numbers should match GPIO numbers in plat
 You can fix the RTC module and wires to the board with a hot glue gun.
 RTC https://www.aliexpress.com/item/1005003499298680.html 
 
-https://www.aliexpress.com/item/33014834163.html
-
+If you do not like soldering that much, you should consider [wire wrapping](https://www.youtube.com/watch?v=L-463vchW0o) wires on the boards.
 
 
 ### Connect firmware upload port
