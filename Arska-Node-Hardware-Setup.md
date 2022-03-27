@@ -42,6 +42,14 @@ https://www.aliexpress.com/item/33014834163.html
 
 
 ### Connect firmware upload port
+| Board IO (gpio)     | CP2102 UART-TTL/ upload connect  |
+| ------------- |------------- |
+| GND| CP2102 GND|
+| GND| connect to IO0 on upload|
+| IO0 (0)| connect to GND on upload|
+| RXD (13)| CP2102 TX0|
+| TXD (12)| CP2102 RX|
+| 5V|  CP2102 VCC|
 ...
 
 ### 12V wiring:
