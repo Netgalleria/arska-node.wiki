@@ -13,7 +13,7 @@ Example 4+1  channel  (4 GPIO channels and an optional Shelly connected)configur
 
 ## Wiring the board and modules
 ### Soldering header pins
-Solder all header pins. Check that all pins are well connected and there are no shortcuts because of excess tin. You can use a multimeter to check wiring.
+Solder all header pins. Check that all pins are well connected and there are no shortcuts because of excess tin. You can use a multimeter to check the wiring.
 
 ### Connecting relays
 Connect relays to default IO pins with the jumper connectors included (yellow in the picture). GPIO numbers must match first 4 numbers in platformio.ini build flags: -DCH_GPIOS='"16,14,12,13,255"' .
@@ -26,7 +26,8 @@ Connect relays to default IO pins with the jumper connectors included (yellow in
 | 4 |RY4 | IO13 (13)| 
 
 ### Real-Time Clock installation (optional)
-ESP86266 does not have an in-build real-time clock and it has to get time updates from the internet after restart. If there is no internet connection or you
+ESP86266 does not have an in-build real-time clock and it has to get a time update from the internet after a restart. If there is no internet connection at all or you want the system to recover from power failure with a longer loss of internet connection, installation of optional RTC is recommended. [DS3231 Mini](https://www.aliexpress.com/item/1005003495387519.html) is used in the example configuration.
+
 Connect RTC module pins to IO pins. IO numbers should match GPIO numbers in platformio.ini build flags:-DI2CSDA_GPIO=5 -DI2CSCL_GPIO=4
 
 | Board IO (gpio)     | DS3231RTC  |
@@ -37,13 +38,12 @@ Connect RTC module pins to IO pins. IO numbers should match GPIO numbers in plat
 | GND| -GND|
 
 You can fix the RTC module and wires to the board with a hot glue gun.
-RTC https://www.aliexpress.com/item/1005003499298680.html 
 
 If you do not like soldering that much, you should consider [wire wrapping](https://www.youtube.com/watch?v=L-463vchW0o) wires on the boards.
 
 
 ### Connect firmware upload port
-This board does not have a USB port, so you need to have a USB to TTL Serial connector with, for example [this on Aliexpress](https://www.aliexpress.com/item/32943414281.html) should work. Connect IO0 of the board to GND when uploading new firmware or file system image and keep disconnected normally (if you use serial console).
+This board does not have a USB port, so you need to have a USB to TTL Serial connector with, for example [this on Aliexpress](https://www.aliexpress.com/item/32943414281.html) should work. Connect IO0 of the board to GND when uploading new firmware or file system image and keep disconnected normally (if you use the serial console).
 
 | Board IO (gpio)     | CP2102 UART-TTL/ upload connect  |
 | ------------- |------------- |
