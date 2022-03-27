@@ -27,10 +27,10 @@ Connect relays to default IO pins with the jumper connectors included (yellow in
 ### Real-Time Clock installation (optional)
 Connect RTC module pins to IO pins. IO numbers should match GPIO numbers in platformio.ini build flags:-DI2CSDA_GPIO=5 -DI2CSCL_GPIO=4
 
-| Board      | DS3231RTC  |
+| Board IO (gpio)     | DS3231RTC  |
 | ------------- |------------- |
-| IO4| SDA|
-| IO5| SCL|
+| IO4 (4)| SDA|
+| IO5 (5)| SCL|
 | 3.3V| +VCC|
 | GND| -GND|
 
