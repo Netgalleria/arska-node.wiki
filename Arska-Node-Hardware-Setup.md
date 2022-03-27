@@ -45,19 +45,19 @@ https://www.aliexpress.com/item/33014834163.html
 | Board IO (gpio)     | CP2102 UART-TTL/ upload connect  |
 | ------------- |------------- |
 | GND| CP2102 GND|
-| GND| connect to IO0 on upload|
-| IO0 (0)| connect to GND on upload|
+| GND| connect to IO0 when uploading|
+| IO0 (0)| connect to GND when uploading|
 | RXD (13)| CP2102 TX0|
 | TXD (12)| CP2102 RX|
 | 5V|  CP2102 VCC|
-...
+
 
 ### 12V wiring:
 - 12V/24V power supply, supplying power to an ESP8266 module and pulling external relays
 - Female jack, DC 5.5*2.1mm
 - Electric wires for 12V connection (two-color, e.g. red and black)
 - female and male connecters for 12V, optional [Aliexpress](https://www.aliexpress.com/item/4000085878441.html)
-- Screw terminal blocks, optional [Aliexpress](https://www.aliexpress.com/item/32939185688.html)
+
 
 
 Visual Studio code
