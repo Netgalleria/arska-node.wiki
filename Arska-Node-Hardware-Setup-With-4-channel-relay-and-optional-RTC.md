@@ -9,7 +9,7 @@ Example 4+1  channel  (4 GPIO channels and an optional Shelly connected)configur
 1. 12 VDC and Ground (GND) terminal blocks 
 1. 12 VDC and GND input. The input supports 7 - 30 VDC, so you can use 24 VDC instead of 12 VDC.
 1. Sample wiring (channel 1) for 12VDC controlled external relay. COM <-> 12 VDC (terminal block), NO1 <-> External relay +, GND (terminal block) <-> External relay
-1. Sample wiring (channel 4)  for potential-free (Normally Connected NC) control of floor heating, heat pumps, etc. Red wire <->COM, white NC4. When the channel is up, the connection is opened. If you want to have opposite logic, connect to NO4 instead of NC4.
+1. Sample wiring (channel 4)  for potential-free (Normally Connected NC) control of floor heating, heat pumps, etc. Red wire <-> COM, white wire <--> NC4. By default connection is closet, but when the channel is up, the connection is opened. If you want to have opposite logic, connect the white wire to NO4 instead of NC4.
 
 ## Wiring the board and modules
 ### Soldering header pins
