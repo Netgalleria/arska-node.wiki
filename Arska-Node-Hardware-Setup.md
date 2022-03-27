@@ -15,13 +15,14 @@ Example 4+1 channel configuration with ESP8266 based 4 channel relay module and 
 Solder all header pins. Check that all pins are well connected and there are no shortcuts.   
 
 ### Connecting relays
-Connect relays to default IO pins with the jumper connectors included (yellow in the picture). IO16  <-> RY1, IO14 <-> RY2, IO12 <-> RY3, IO13 <-> RY4 . 
+Connect relays to default IO pins with the jumper connectors included (yellow in the picture). GPIO numbers must match first 4 numbers in platformio.ini build flags: -DCH_GPIOS='"16,14,12,13,255"' .
+
 | Arska channel | Relay connector |Board IO (gpio)  |
 | ------------- |---|------------- |
-| 1 |RY1 | IO16| 
-| 2 |RY2 | IO14| 
-| 3 |RY3 | IO12| 
-| 4 |RY4 | IO13| 
+| 1 |RY1 | IO16 (16)| 
+| 2 |RY2 | IO14 (14)| 
+| 3 |RY3 | IO12 (12)| 
+| 4 |RY4 | IO13 (13)| 
 
 ### Real-Time Clock installation (optional)
 Connect RTC module pins to IO pins. IO numbers should match GPIO numbers in platformio.ini build flags:-DI2CSDA_GPIO=5 -DI2CSCL_GPIO=4
