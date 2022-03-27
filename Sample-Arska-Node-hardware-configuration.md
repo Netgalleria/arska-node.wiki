@@ -8,6 +8,13 @@ Example 4+1 channel configuration with ESP8266  based 2 channel relay module and
 - female and male connecters for 12V, optional [Aliexpress](https://www.aliexpress.com/item/4000085878441.html)
 - Screw terminal blocks, optional [Aliexpress](https://www.aliexpress.com/item/32939185688.html)
 
+Visual Studio code
+PlatformIO (tästä oli jossakin tekstiä)
+
+config.json
+
+Jos wifi katoaa - ap mode
+Päivitys / OTA browserilla
 
 Upload
 - 
