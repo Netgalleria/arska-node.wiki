@@ -1,5 +1,6 @@
 # Hardware Configuration
 Example 4+1 channel configuration with ESP8266  based 2 channel relay module and temperature sensor. With this configuration you can control for example 12VDC (or 24VDC) controlled AC relays or a water-based underfloor heating system (select between pre-programmed temperature levels). A waterproof temperature sensor can be attached to a hot water pipeline or a water boiler, to sensor water temperature.
+![esp8266-12f-wired.png](esp8266-12f-wired.png)
 ### RTC installation
 
 ### 12V wiring:
@@ -31,5 +32,5 @@ Päivitys / OTA browserilla
 - Hot glue gun for RTC
 - UART - TTL converter for initial firmware and file system upload, extra wires...
 - 12V/24V cables, 
-- Wire warapping tool and wire
+- Wire wrapping tool and wire
 
