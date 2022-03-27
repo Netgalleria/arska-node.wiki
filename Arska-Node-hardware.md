@@ -1,4 +1,4 @@
-Arska Node runs on the ESP8266 microcontroller. The ESP8266 is a low-cost Wi-Fi microchip, with built-in TCP/IP networking software, and microcontroller capability, produced by Espressif Systems.
+Arska Node runs on the ESP8266 microcontroller. The ESP8266 is a low-cost Wi-Fi microchip, with built-in TCP/IP networking software, and microcontroller capability, produced by Espressif Systems. Optional components supported by Arska Node are  DS18B20 temperature sensor and DS3231 real-time clock  (RTC).
 
 
 ### ESP8266 D1 Mini
