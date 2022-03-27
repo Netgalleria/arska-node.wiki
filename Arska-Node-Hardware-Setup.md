@@ -1,5 +1,5 @@
 # Hardware Configuration
-Example 4+1 channel configuration with ESP8266  based 2 channel relay module and temperature sensor. With this configuration you can control for example 12VDC (or 24VDC) controlled AC relays or a water-based underfloor heating system (select between pre-programmed temperature levels). A waterproof temperature sensor can be attached to a hot water pipeline or a water boiler, to sensor water temperature.
+Example 4+1 channel configuration with ESP8266 based 4 channel relay module and a real-time clock (optional). With this configuration you can control for example 12VDC (or 24VDC) controlled AC relays or a water-based underfloor heating system (select between pre-programmed temperature levels). [More about the board at Aliexpress](https://www.aliexpress.com/item/1005003516399175.html)
 ![esp8266-12f-wired.png](https://github.com/Netgalleria/arska-node/blob/main/docs/img/esp8266-12f-wired.png)
 1. IO pins for console/ initial firmware upload
 1. IO pins for connecting the real-time clock
@@ -10,8 +10,32 @@ Example 4+1 channel configuration with ESP8266  based 2 channel relay module and
 1. 12 VDC and GND input. The input supports 7 - 30 VDC, so you can use 24 VDC instead of 12 VDC.
 1. Sample wiring (channel 1) for 12VDC controlled external relay. COM <-> 12 VDC (terminal block), NO1 <-> External relay +, GND (terminal block) <-> External relay
 1. Sample wiring (channel 4)  for potential-free (Normally Connected NC) control of floor heating, heat pumps, etc. Red wire <->COM, white NC4. When the channel is up, the connection is opened. If you want to have opposite logic, connect to NO4 instead of NC4.
-    
-### RTC installation
+
+### Soldering header pins
+Solder all header pins. Check that all pins are well connected and there are no shortcuts.   
+
+### Connecting relays
+Connect relays to default IO pins with the jumper connectors included (yellow in the picture). IO16  <-> RY1, IO14 <-> RY2, IO12 <-> RY3, IO13 <-> RY4 . 
+
+### Real-Time Clock installation (optional)
+Connect RTC module pins to IO pins: 
+-DI2CSDA_GPIO=5 -DI2CSCL_GPIO=4
+| Board      | DS3231RTC  |
+| ------------- |------------- |
+| IO4| SDA|
+| IO5| SCL|
+| 3.3V| +VCC|
+| GND| -GND|
+
+You can fix the RTC module and wires to the board with a hot glue gun.
+RTC https://www.aliexpress.com/item/1005003499298680.html 
+
+https://www.aliexpress.com/item/33014834163.html
+
+
+
+### Connect firmware upload port
+...
 
 ### 12V wiring:
 - 12V/24V power supply, supplying power to an ESP8266 module and pulling external relays
@@ -39,6 +63,7 @@ Päivitys / OTA browserilla
  
  Tools:
 - Soldering iron, soldering tin
+- multimeter
 - Hot glue gun for RTC
 - UART - TTL converter for initial firmware and file system upload, extra wires...
 - 12V/24V cables, 
