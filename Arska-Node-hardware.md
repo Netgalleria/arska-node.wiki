@@ -8,9 +8,8 @@ Arska Node support [selected energy meters and inverters](https://github.com/Net
 ## ESP8266
 There are many ESP8266 board variables available. You can start to test the software with a basic ESP8266 development board, for example, ESP8266 NodeMCU or ESP8266 D1 Mini. Development boards typically have integrated USB ports so you need just a USB cable to upload firmware to your board. These boards do not have integrated relays, but it is possible to connect external relay modules to the GPIO pins of the board. Supported Shelly 3EM energy meter has one relay port, so if you need only one channel and use a Shelly 3EM meter, you do not need additional relay modules on the ESP8266 board. 
 
-disadvantage - no usb 
 
-For a production environment with several channels, an ESP8266 board with integrated relays is recommended. Our first Arska Node is running on a 2-channel board [Aliexpress](https://www.aliexpress.com/item/1005001908708140.html) and example configuration runs on a similar 4-channel board.
+For a production environment with several channels, an ESP8266 board with integrated relays is recommended. Our first Arska Node is running on a 2-channel board [Aliexpress](https://www.aliexpress.com/item/1005001908708140.html) and example configuration runs on a similar 4-channel board. Because these relay boards do not a USB port, you need to use a USB to TTL Serial cable connector when uploading the first version of firmware or file system images to the board. Later updates can be done with a web browser connection. Mentioned boards with integrated relays accept 7-30 VDC power input and you can use the same power source (12 VDC or 24 VDC) for controlling connected mains current relays, [12 VDC relay example](https://www.mittarit.com/sivut/tuote/valirele-ff-12v-ac-dc/)
 
 ### ESP8266 board with 2 integrated relays
 This board we are using in the first Arska Node installation.
