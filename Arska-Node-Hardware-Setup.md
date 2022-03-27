@@ -42,6 +42,8 @@ https://www.aliexpress.com/item/33014834163.html
 
 
 ### Connect firmware upload port
+This board does not have USB port, so you need to have a USB to TTL Serial connector with, for example [this on Aliexpress](https://www.aliexpress.com/item/32943414281.html) should work. Connect IO0 of the board to GND when uploading new firmware or file system image and keep disconnected normally (if you use serial console).
+
 | Board IO (gpio)     | CP2102 UART-TTL/ upload connect  |
 | ------------- |------------- |
 | GND| CP2102 GND|
