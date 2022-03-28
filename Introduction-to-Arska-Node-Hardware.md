@@ -10,26 +10,24 @@ Example 2+1 channel configuration with ESP8266  based 2 channel relay module and
 Arska Node runs on the ESP8266 microcontroller. The ESP8266 is a low-cost Wi-Fi microchip, with built-in TCP/IP networking software, and microcontroller capability, produced by Espressif Systems.
 
 
-### ESP8266 D1 Mini
-This board we are using in software testing.
-* Tiny and affordable board to start testing with.
-* Integrated USB port. Only a cable, no converters, is needed for firmware upload.
-* No integrated relay switches. Shelly 3EM - if used - has one relay port, so this board can be used in simple installations.
+### Using ESP8266 development boards
+You can use any ESP8266 development board with sufficient memory (D1 Mini, NodeMCU, etc) to get acquainted with the software. Development boards have integrated USB ports which makes it is easy to upload firmware and monitor the application during development via the serial console. Development boards do not have integrated relay switches, but it is possible to connect one or more to the GPIO header pins. 🛶
 
-* [Partco](https://www.partco.fi/fi/kehityskortit/esp/23256-wemos-d1mini310.html), [Aliexpress, one example](https://www.aliexpress.com/item/32649549788.html)
 
-### ESP8266 board with 2 integrated relays
-This board we are using in the first Arska Node installation.
-* Input voltage 7-80 VDC, so, if the mains current is controlled with 12VDC or 24 VDC relays, the same power adapter can be used to power the microcontroller and the relays.
-* No integrated USB port. For initial firmware upload a UART - TTL converter (and wires) are needed.
+### ESP8266 board with 2 or 4 integrated relays
+We are using the 2 channel board in the first Arska Node installation and 4 channel board in [sample installation](https://github.com/Netgalleria/arska-node/wiki/Arska-Node-Hardware-Setup-With-4-channel-relay-and-optional-RTC).
+* Input voltage of the boards is 7-30 VDC. If the mains current is controlled with 12VDC or 24 VDC relays, the same power adapter can be used to power the microcontroller and the relays.
+* No integrated USB port. For initial firmware upload a UART - TTL converter (and wires) are needed. After first upload you can make subsequent updates with a web browser.
 
-* [Aliexpress](https://www.aliexpress.com/item/1005001908708140.html)
+* [2 channel boatd, Aliexpress](https://www.aliexpress.com/item/1005001908708140.html)
+* [4 channel boatd, Aliexpress](https://www.aliexpress.com/item/1005003516399175.html)
+
 
 ## Supported optional modules
 ### Temperature sensor DS18B20
 - DS18B20 waterproof temperature sensor, [Aliexpress](https://www.aliexpress.com/item/4000550061662.html)
 - ≅ 5kΩ resistor for 1-wire pull-up resistor, between data and voltage connector
-- Electric cables (3 wire) for connecting the sensor
+- Electric cables (3 wires) for connecting the sensor
 
 ### DS3231 real time clock (RTC), optional
 ESP8266 microcontroller does not have an integrated real-time clock (RTC) and typically it gets accurate time from internet time servers (NTP) after startup. If your installation should run also without an internet connection, the microcontroller should have a battery-secured RTC module (DS3231).
