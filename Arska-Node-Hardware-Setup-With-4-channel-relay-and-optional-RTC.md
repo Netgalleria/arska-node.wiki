@@ -27,7 +27,7 @@ Connect relays to default IO pins with the jumper connectors included (yellow in
 | 4 |RY4 | IO13 (13)| 
 
 ### Real-Time Clock installation (optional)
-ESP86266 does not have an in-build real-time clock and it syncs the internal clock from internet time servers (NTP) after a restart. If there is no internet connection at all or you want the system to recover from power failure even if there is no internet connection, installation of optional RTC is recommended (battery backup of the ESP8266 controller is a secondary option). [DS3231 Mini real-time clock module ](https://www.aliexpress.com/item/1005003495387519.html) is used in the example configuration.
+ESP86266 does not have an in-build real-time clock and it syncs the internal clock from internet time servers (NTP) after a restart. If there is no internet connection at all or you want the system to recover from power failure before your internet connection is up again, installation of optional RTC is recommended (A battery backup of the ESP8266 controller is a secondary option). [DS3231 Mini real-time clock module ](https://www.aliexpress.com/item/1005003495387519.html) is used in the example configuration.
 
 Wire RTC module pins to IO header pins, 3.3 V power, and GND of the board. IO numbers should match GPIO numbers in platformio.ini build flags:-DI2CSDA_GPIO=5 -DI2CSCL_GPIO=4
 
@@ -69,7 +69,7 @@ This board does not have a USB port, so you need to have a USB to TTL Serial con
 ### Enclosure for the microcontroller
 You can use for example [an electrical connection box](https://www.biltema.fi/en-fi/construction/electrical-installations/electrical-connection-boxes/) (metal would block wifi signals) for the controller and mount first the microcontroller board with spacer screws to a thin plywood or plastic board, which is fixed with screws to the box.
  
-Make holes for the wires and 
+Make holes and prepare strain relief (strain relief connector, clamps, cable tie, knots...) for the wires, so that pulling accidentally a wire does not harm the connections.
 
 
 ### Tools
@@ -84,7 +84,7 @@ Optional tools:
 ### Ruuvit ja asennus
 vaneri
 ruuvit
-strain relief * vedonpoistin
+ * vedonpoistin
 
 Visual Studio code
 PlatformIO (tästä oli jossakin tekstiä)
