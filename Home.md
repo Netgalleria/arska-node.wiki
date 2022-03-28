@@ -1,3 +1,5 @@
+# Arska Wiki
+## The Concept
 Arska Node saves on your energy bill by demand-side flexibility, i.e. maximizing usage of self-produced (solar) energy and shifting energy purchase to cheapest hours.
 
 Arska Node is a microcontroller (ESP8266) based application for reading energy meters, sensors, and controlling switches based on price, energy forecast and grid (consumption and production) information. Arska Node gets processes market and energy forecast data from Arska Server. 
