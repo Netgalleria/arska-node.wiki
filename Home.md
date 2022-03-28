@@ -11,9 +11,8 @@ Arska Node is a microcontroller (ESP8266) based application for reading energy m
 [Energy Meter and Inverter configuration Shelly 3EM, SMA Modbus, Fronius Solar API](https://github.com/Netgalleria/arska-node/wiki/Energy-Meter-and-Inverter-configuration---Shelly-3EM,-SMA-Modbus,-Fronius-Solar-API)
 
 ## Hardware
-1. Running Arska Node on [Introduction to Arska Node Hardware](https://github.com/Netgalleria/arska-node/wiki/Introduction-to-Arska-Node-Hardware)
+1. [Introduction to Arska Node Hardware](https://github.com/Netgalleria/arska-node/wiki/Introduction-to-Arska-Node-Hardware)
 1. [Sample hardware configuration, 4 channel ESP8266-12EF relay board](https://github.com/Netgalleria/arska-node/wiki/Arska-Node-Hardware-Setup-With-4-channel-relay-and-optional-RTC)
-1. 
 
 ## Installing Arska Node software
 1. [How to build and upload Arska Node to ESP8266 controller](https://github.com/Netgalleria/arska-node/wiki/Getting-started-with-Arska-Node-Software-Installation)
