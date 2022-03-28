@@ -1,5 +1,5 @@
 # Hardware Configuration
-Example 4+1  channel  (4 GPIO channels and an optional Shelly connected)configuration runs on ESP8266 based relay board and a real-time clock (optional). With this configuration, you can control for example 12 VDC (or 24VDC) controlled AC relays by switching power on and off. Or you can select between pre-programmed temperature levels of a heat pump or a floor heating system by simulating a manual away/home switch. [More about the board at Aliexpress](https://www.aliexpress.com/item/1005003516399175.html)
+Example 4+1  channel  (4 GPIO channels and an optional Shelly 3EM connected really) configuration runs on ESP8266 based relay board and a real-time clock (optional). With this configuration, you can control for example 12 VDC-controlled AC relays by switching power on and off. Or you can select between pre-programmed temperature levels of a heat pump or a floor heating system by simulating a manual away/home switch. [More about the board at Aliexpress](https://www.aliexpress.com/item/1005003516399175.html)
 
 ![esp8266-12f-wired.png](https://github.com/Netgalleria/arska-node/blob/main/docs/img/esp8266-12f-wired.png)
 1. IO pins for console/ initial firmware upload
@@ -54,54 +54,39 @@ This board does not have a USB port, so you need to have a USB to TTL Serial con
 | 5V|  CP2102 VCC|
 
 
-### 12 V wiring:
-- 12V/24V power supply, supplying power to an ESP8266 module and pulling external relays
-- Electric wires for 12V connection (two-color, e.g. red and black)
-- Terminal blocks for +12 VDC and GND
+
 
 ## Components and Tools used in this sample
 ### Components
 * ESP8266 12F board with integrated relays 
 * 12 VDC (or 24 VDC) power supply, supplying power to an ESP8266 module and pulling external relays
-* Female jack DC 5.5*2.1mm for the power supply [AliExpress](https://www.aliexpress.com/item/4000353876165.html)
+* Female jack DC 5.5*2.1mm for connecting a 12 VDC power supply with a male jack [AliExpress](https://www.aliexpress.com/item/4000353876165.html)
 * Optional: DS3231 RTC, wires for connecting RTC to the header pins 
+
+### 12 V wiring:
+- 12V/24V power supply, supplying power to an ESP8266 module and pulling external relays
+- Electric wires for 12V connection (two-color, e.g. red and black)
+- Terminal blocks for +12 VDC and GND
 
 ### Enclosure for the microcontroller
 You can use for example [an electrical connection box](https://www.biltema.fi/en-fi/construction/electrical-installations/electrical-connection-boxes/) (metal would block wifi signals) for the controller and mount first the microcontroller board with spacer screws to a thin plywood or plastic board, which is fixed with screws to the box.
  
-Make holes and prepare strain relief (strain relief connector, clamps, cable tie, knots...) for the wires, so that pulling accidentally a wire does not harm the connections.
-
+Make holes and prepare strain relief (strain relief connector, clamps, cable tie, knots...) for the wires, so that pulling accidentally a wire does not harm the connections. Make sure that there is ventilation/airflow through the box so that the controller (with wifi) does not run too hot, which could shorten its life expectancy.
 
 ### Tools
 * Soldering iron, soldering tin for header pins
 * UART - TTL converter for initial firmware and file system upload
+* Cutter, crimping tools
+* Screwdriver(s)
+
 Optional tools:
 * multimeter for checking wiring and connections
 * Hot glue gun for fixing RTC to the board
- extra wires...
-- 12V/24V cables, 
-- Wire wrapping tool and wire
-### Ruuvit ja asennus
-vaneri
-ruuvit
- * vedonpoistin
+* Wire wrapping tool and wire
 
-Visual Studio code
-PlatformIO (tästä oli jossakin tekstiä)
-
-
-config.json
-
-Jos wifi katoaa - ap mode
-Päivitys / OTA browserilla
-
-## Build and Upload 
+## Build and Upload Software
 [Instructions](https://github.com/Netgalleria/arska-node/wiki/Getting-started-with-Arska-Node-Software-Installation)
 
-- 
-
-
-- 
- 
+## Connect to Arska Node with your browses
 
 
