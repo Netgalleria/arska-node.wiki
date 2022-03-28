@@ -1,5 +1,6 @@
 # Hardware Configuration
-Example 4+1  channel  (4 GPIO channels and an optional Shelly connected)configuration runs on ESP8266 based relay board and a real-time clock (optional). With this configuration you can control for example 12VDC (or 24VDC) controlled AC relays or a water-based underfloor heating system (select between pre-programmed temperature levels). [More about the board at Aliexpress](https://www.aliexpress.com/item/1005003516399175.html)
+Example 4+1  channel  (4 GPIO channels and an optional Shelly connected)configuration runs on ESP8266 based relay board and a real-time clock (optional). With this configuration, you can control for example 12 VDC (or 24VDC) controlled AC relays by switching power on and off. Or you can select between pre-programmed temperature levels of a heat pump or a floor heating system by simulating a manual away/home switch. [More about the board at Aliexpress](https://www.aliexpress.com/item/1005003516399175.html)
+
 ![esp8266-12f-wired.png](https://github.com/Netgalleria/arska-node/blob/main/docs/img/esp8266-12f-wired.png)
 1. IO pins for console/ initial firmware upload
 1. IO pins for connecting the real-time clock
@@ -26,9 +27,9 @@ Connect relays to default IO pins with the jumper connectors included (yellow in
 | 4 |RY4 | IO13 (13)| 
 
 ### Real-Time Clock installation (optional)
-ESP86266 does not have an in-build real-time clock and it has to get a time update from the internet after a restart. If there is no internet connection at all or you want the system to recover from power failure with a longer loss of internet connection, installation of optional RTC is recommended. [DS3231 Mini](https://www.aliexpress.com/item/1005003495387519.html) is used in the example configuration.
+ESP86266 does not have an in-build real-time clock and it syncs the internal clock from internet time servers (NTP) after a restart. If there is no internet connection at all or you want the system to recover from power failure even if there is no internet connection, installation of optional RTC is recommended (battery backup of the ESP8266 controller is a secondary option). [DS3231 Mini real-time clock module ](https://www.aliexpress.com/item/1005003495387519.html) is used in the example configuration.
 
-Connect RTC module pins to IO pins. IO numbers should match GPIO numbers in platformio.ini build flags:-DI2CSDA_GPIO=5 -DI2CSCL_GPIO=4
+Wire RTC module pins to IO header pins, 3.3 V power, and GND of the board. IO numbers should match GPIO numbers in platformio.ini build flags:-DI2CSDA_GPIO=5 -DI2CSCL_GPIO=4
 
 | Board IO (gpio)     | DS3231RTC  |
 | ------------- |------------- |
@@ -37,13 +38,11 @@ Connect RTC module pins to IO pins. IO numbers should match GPIO numbers in plat
 | 3.3V| +VCC|
 | GND| -GND|
 
-You can fix the RTC module and wires to the board with a hot glue gun.
-
-If you do not like soldering that much, you should consider [wire wrapping](https://www.youtube.com/watch?v=L-463vchW0o) wires on the boards.
+You can fix the RTC module and wires to the board with a hot glue gun. If you do not like soldering that much, you should consider [wire wrapping](https://www.youtube.com/watch?v=L-463vchW0o) wires on the boards.
 
 
 ### Connect firmware upload port
-This board does not have a USB port, so you need to have a USB to TTL Serial connector with, for example [this on Aliexpress](https://www.aliexpress.com/item/32943414281.html) should work. Connect IO0 of the board to GND when uploading new firmware or file system image and keep disconnected normally (if you use the serial console).
+This board does not have a USB port, so you need to have a USB to TTL Serial connector with, for example [this on Aliexpress](https://www.aliexpress.com/item/32943414281.html) should work. Connect IO0 of the board to GND when uploading a new firmware version or file system image and keep disconnected normally (when using for serial monitor).
 
 | Board IO (gpio)     | CP2102 UART-TTL/ upload connect  |
 | ------------- |------------- |
@@ -55,12 +54,37 @@ This board does not have a USB port, so you need to have a USB to TTL Serial con
 | 5V|  CP2102 VCC|
 
 
-### 12V wiring:
+### 12 V wiring:
 - 12V/24V power supply, supplying power to an ESP8266 module and pulling external relays
-- Female jack, DC 5.5*2.1mm
+
 - Electric wires for 12V connection (two-color, e.g. red and black)
 - female and male connecters for 12V, optional [Aliexpress](https://www.aliexpress.com/item/4000085878441.html)
 
+## Components and Tools used in this sample
+### Components
+* ESP8266 12F board with integrated relays 
+* 12 VDC (or 24 VDC) power supply, supplying power to an ESP8266 module and pulling external relays
+* Female jack DC 5.5*2.1mm for the power supply [AliExpress](https://www.aliexpress.com/item/4000353876165.html)
+* Wires for 12 VDC connections
+* Optional: DS3231 RTC, wires for connecting RTC to the header pins 
+
+### Enclosure for the microcontroller
+You can use for example [an electrical connection box](https://www.biltema.fi/en-fi/construction/electrical-installations/electrical-connection-boxes/) (metal would block wifi signals) for the controller and mount first the microcontroller board with spacer screws to a thin plywood or plastic board, which is fixed with screws to the box.
+
+* 
+
+
+spacer screw
+
+### Tools
+* Soldering iron, soldering tin for header pins
+* UART - TTL converter for initial firmware and file system upload
+Optional tools:
+* multimeter for checking wiring and connections
+* Hot glue gun for fixing RTC to the board
+ extra wires...
+- 12V/24V cables, 
+- Wire wrapping tool and wire
 ### Ruuvit ja asennus
 vaneri
 ruuvit
@@ -83,11 +107,5 @@ Päivitys / OTA browserilla
 
 - 
  
- Tools:
-- Soldering iron, soldering tin
-- multimeter
-- Hot glue gun for RTC
-- UART - TTL converter for initial firmware and file system upload, extra wires...
-- 12V/24V cables, 
-- Wire wrapping tool and wire
+
 
