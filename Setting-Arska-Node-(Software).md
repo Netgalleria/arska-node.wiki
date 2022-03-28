@@ -35,7 +35,7 @@ Enter the IP address of your SMA inverter, in the form: `192.168.1.100`. The def
 
 
 ## Arska Server
-Arska Server provides processed price and energy forecast data to Arska Node instances. It generates additional state info [regional states](https://github.com/Netgalleria/arska-node/wiki/State-numbering--example-schema) which can be used in channel condition rows. For example state 11111 will be active if the current day-ahead spot price is cheapest within 24 hours window (24 hours from the current time if there is enough market information, otherwise 24 h window can contain also past hours). 
+Arska Server provides processed price and energy forecast data to Arska Node instances. It generates additional state info (in addition to node specific and local states created by Arska Node) [regional states](https://github.com/Netgalleria/arska-node/wiki/State-numbering--example-schema) which can be used in channel condition rows. For example state 11111 will be active if the current day-ahead spot price is cheapest within 24 hours window (24 hours from the current time if there is enough market information, otherwise 24 h window can contain also past hours). 
 
 You can install your own [Arska Server](https://github.com/Netgalleria/arska-server) or use a shared server. 
 
