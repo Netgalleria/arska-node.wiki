@@ -6,11 +6,11 @@ Example 4+1  channel  (4 GPIO channels and an optional Shelly connected)configur
 1. IO pins for connecting the real-time clock
 1. IO pins for relays. 4 relays are connected with jumpers.
 1.  Real Time Clock DS3231 (hot glued to the board)
-1. 12 VDC from the power supply 
+1. 12 VDC from the power supply, a female jack DC 5.5*2.1mm 
 1. 12 VDC and Ground (GND) terminal blocks 
 1. 12 VDC and GND input. The input supports 7 - 30 VDC, so you can use 24 VDC instead of 12 VDC.
 1. Sample wiring (channel 1) for 12VDC controlled external relay. COM <-> 12 VDC (terminal block), NO1 <-> External relay +, GND (terminal block) <-> External relay
-1. Sample wiring (channel 4)  for potential-free (Normally Connected NC) control of floor heating, heat pumps, etc. Red wire <-> COM, white wire <--> NC4. By default connection is closet, but when the channel is up, the connection is opened. If you want to have opposite logic, connect the white wire to NO4 instead of NC4.
+1. Sample wiring (channel 4)  for potential-free (Normally Connected NC) control of floor heating, heat pumps, etc. Red wire <-> COM, white wire <--> NC4. By default, the connection is closed, and when the channel is up, the connection is opened. If you want to have the opposite logic, connect the white wire to NO4 instead of NC4.
 
 ## Wiring the board and modules
 ### Soldering header pins
@@ -19,7 +19,7 @@ Solder all header pins. Check that all pins are well connected and there are no 
 ### Connecting relays
 Connect relays to default IO pins with the jumper connectors included (yellow in the picture). GPIO numbers must match first 4 numbers in platformio.ini build flags: -DCH_GPIOS='"16,14,12,13,255"' .
 
-| Arska channel | Relay connector |Board IO (gpio)|
+| Arska channel | Relay connector |Board IO (GPIO)|
 | ------------- |---|------------- |
 | 1 |RY1 | IO16 (16)| 
 | 2 |RY2 | IO14 (14)| 
@@ -56,25 +56,21 @@ This board does not have a USB port, so you need to have a USB to TTL Serial con
 
 ### 12 V wiring:
 - 12V/24V power supply, supplying power to an ESP8266 module and pulling external relays
-
 - Electric wires for 12V connection (two-color, e.g. red and black)
-- female and male connecters for 12V, optional [Aliexpress](https://www.aliexpress.com/item/4000085878441.html)
+- Terminal blocks for +12 VDC and GND
 
 ## Components and Tools used in this sample
 ### Components
 * ESP8266 12F board with integrated relays 
 * 12 VDC (or 24 VDC) power supply, supplying power to an ESP8266 module and pulling external relays
 * Female jack DC 5.5*2.1mm for the power supply [AliExpress](https://www.aliexpress.com/item/4000353876165.html)
-* Wires for 12 VDC connections
 * Optional: DS3231 RTC, wires for connecting RTC to the header pins 
 
 ### Enclosure for the microcontroller
 You can use for example [an electrical connection box](https://www.biltema.fi/en-fi/construction/electrical-installations/electrical-connection-boxes/) (metal would block wifi signals) for the controller and mount first the microcontroller board with spacer screws to a thin plywood or plastic board, which is fixed with screws to the box.
+ 
+Make holes for the wires and 
 
-* 
-
-
-spacer screw
 
 ### Tools
 * Soldering iron, soldering tin for header pins
@@ -88,7 +84,7 @@ Optional tools:
 ### Ruuvit ja asennus
 vaneri
 ruuvit
-pull eliminator * vedonpoistin
+strain relief * vedonpoistin
 
 Visual Studio code
 PlatformIO (tästä oli jossakin tekstiä)
