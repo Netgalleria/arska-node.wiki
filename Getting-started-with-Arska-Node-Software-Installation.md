@@ -7,9 +7,13 @@ Prerequisites - development environment (Windows, MacOS or Linux):
 When the development environment is installed you can clone (Source Control function the left menu bar) Arska Node repository  `git@github.com:Netgalleria/arska-node.git`.
 |
 
-The actual source code you can find in file `src/main.cpp`. The basic configuration is done by selecting the right build environment and editing `build_flags` options in `platformio.ini` file. Build process creates a fresh version of `firmware.bin` file. After changing wifi and other required custom parameters in `data/config.json`, you should build filesystem image `littlefs.bin` containing files in `data` folder of PlatformIO. To install and update a version of Arska Node application both files should be uploaded to the microcontroller.
+The actual source code you can find in the file `src/main.cpp`. The basic configuration is done by selecting the right build environment and editing `build_flags` options in `platformio.ini` file. Build process creates a fresh version of `firmware.bin` file. After changing wifi and other required custom parameters in `data/config.json`, you should build filesystem image `littlefs.bin` containing files in `data` folder of PlatformIO. To install and update a version of Arska Node application both files should be uploaded to the microcontroller.
 
-If your ESP8266 development board has a USB connection, you can upload the built binary file directly via USB cable. Many ESP8266 boards with integrated relay modules, for example, [2-channel module used in the pilot installation](https://www.aliexpress.com/item/1005001908708140.html), do not have USB port and you need a UART TTL module with wires [for example](https://www.aliexpress.com/item/4000120687489.html) to connect USB port of your computer and the ESP8266 board. When you have uploaded  Arska Node to the ESP8266 board you can upgrade the software through the OTA web interface and cables are not needed for upload process.
+![PlatformIO build menu](https://github.com/Netgalleria/arska-node/blob/main/docs/img/platformio-build-menu.png?raw=true)
+PlatformIO build menu
+
+
+If your ESP8266 development board has a USB connection, you can upload the built binary file directly via USB cable. Many ESP8266 boards with integrated relay modules, for example, [2-channel module used in the pilot installation](https://www.aliexpress.com/item/1005001908708140.html), do not have a USB port and you need a UART TTL module with wires [for example](https://www.aliexpress.com/item/4000120687489.html) to connect the USB port of your computer and the ESP8266 board. When you have uploaded  Arska Node to the ESP8266 board you can upgrade the software through the OTA web interface and cables are not needed for the upload process.
 
 Parameters in `data/config.json` file. Parameters marked with an asterisk (*) cannot be changed in the admin web interface. Check first that these parameters and wifi settings are correct. Other parameters you can easily change later in the web admin. [See also.](https://github.com/Netgalleria/arska-node/wiki/Setting-Arska-Node-(Software))
 |Parameter name | Description|
