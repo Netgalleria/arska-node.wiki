@@ -80,13 +80,12 @@ Make holes and prepare strain relief (strain relief connector, clamps, cable tie
 * Screwdriver(s)
 
 Optional tools:
-* multimeter for checking wiring and connections
+* Multimeter for checking wiring and connections
 * Hot glue gun for fixing RTC to the board
 * Wire wrapping tool and wire
 
 ## Build and Upload Software
 [Instructions](https://github.com/Netgalleria/arska-node/wiki/Getting-started-with-Arska-Node-Software-Installation)
 
-## Connect to Arska Node with your browses
 
 
