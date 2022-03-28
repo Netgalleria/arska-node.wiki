@@ -1,6 +1,6 @@
-The development version of Arska Node does not have binaries for installation, so you need to build and install the application from source code with PlatformimIO IDE which is built on the top Visual Studio Code (Windows, macOS, and Linux versions available). 
+The development version of Arska Node does not necassarily have build binaries for your installation, so you need to build and install the application from source code with PlatformimIO IDE which is built on the top Visual Studio Code (Windows, macOS, and Linux versions available). 
 
-Prerequisites - development environment:
+Prerequisites - development environment (Windows, MacOS or Linux):
 * [Visual Studio Code](https://code.visualstudio.com/)
 * [PlatformIO installation](https://platformio.org/install/ide?install=vscode)
 
@@ -11,7 +11,7 @@ The actual source code you can find in file `src/main.cpp`. The basic configurat
 
 If your ESP8266 development board has a USB connection, you can upload the built binary file directly via USB cable. Many ESP8266 boards with integrated relay modules, for example, [2-channel module used in the pilot installation](https://www.aliexpress.com/item/1005001908708140.html), do not have USB port and you need a UART TTL module with wires [for example](https://www.aliexpress.com/item/4000120687489.html) to connect USB port of your computer and the ESP8266 board. When you have uploaded  Arska Node to the ESP8266 board you can upgrade the software through the OTA web interface and cables are not needed for upload process.
 
-Parameters in `data/config.json`file. Parameters marked with an asterisk (*) cannot be changed in the admin web interface. So, check that these parameters and wifi settings are correct. Other parameters you can easily change later in the web admin. [See also.](https://github.com/Netgalleria/arska-node/wiki/Setting-Arska-Node-(Software))
+Parameters in `data/config.json` file. Parameters marked with an asterisk (*) cannot be changed in the admin web interface. Check first that these parameters and wifi settings are correct. Other parameters you can easily change later in the web admin. [See also.](https://github.com/Netgalleria/arska-node/wiki/Setting-Arska-Node-(Software))
 |Parameter name | Description|
 | - | - |
 |wifi_ssid | WiFi SSID |
@@ -27,15 +27,25 @@ Parameters in `data/config.json`file. Parameters marked with an asterisk (*) can
 |energy_meter_id|  valid for SMA Modbus, default 3|
 |lat, lon| coordinates |
 |forecast_loc| Forecast location, e.g. Espoo|
-|timezone_info| Time zone info, for EET: "EET-2EEST,M3.5.0/3,M10.5.0/4", cor CET: "CET-1CEST,M3.5.0/02,M10.5.0/03" |
-| ntp_server| internet NTP time server, default "europe.pool.ntp.org"|
-| price_area| NordPool price area, "FI" for Finland|
+|* timezone_info| Time zone info, for EET: "EET-2EEST,M3.5.0/3,M10.5.0/4", cor CET: "CET-1CEST,M3.5.0/02,M10.5.0/03" |
+|* ntp_server| internet NTP time server, default "europe.pool.ntp.org"|
+|* price_area| NordPool price area, "FI" for Finland|
 
  
 If connection parameters are not defined or existing wifi cannot be connected, Arska Node creates its own AP mode wifi for configuration. Connect to that network (name ARSKANODE-483fda77e35d ending with the mac address of the ESP8266 board) and when connected go with your browser to URL http://192.168.4.1/ for configuration screen (userid: admin, password: arska!). Configure wifi parameters:  check "Connect to existing wifi network" and edit Wifi SSID  and Wifi password to match your local wifi network. After saving and restarting your ESP8266 should be connected to local Wifi. Check the IP address allocated to your ESP board from  PlatformIO serial monitor or your Wifi router.
 
-Now you can start configuring your Arska Node with your browser at `http://123.123.123.123` . Instead of `123.123.123.123` use the newly allocated IP address for ESP8266 board, which you can get from your Wifi router or Serial monitor of the ESP8266 board. Make the IP address fixed in your wifi router settings.
+Now you can start configuring your Arska Node with your browser at `http://123.123.123.123`. Instead of `123.123.123.123` use the newly allocated IP address for ESP8266 board, which you can get from your Wifi router or Serial monitor of the ESP8266 board. Make the IP address fixed in your wifi router settings.
 
 [Continue with settings](https://github.com/Netgalleria/arska-node/wiki/Setting-Arska-Node-(Software))
+
+## Updating Arska Node via OTA web interface
+When you have Arska Node up and running you can update it with your browser. To make a full update of Arska Node, upload new versions of both `firmware.bin` (program) and `littlefs.bin` (data and config).
+*  Restart the controller in "Firmware update mode"
+*  Wait and go to http://123.123.123.123/update
+* Select firmware to upload `firmware.bin`
+* Select File system to upload `littlefs.bin`
+* After files are updated, go to  http://123.123.123.123/ and restart the controller in normal mode. 
+
+
 
 
