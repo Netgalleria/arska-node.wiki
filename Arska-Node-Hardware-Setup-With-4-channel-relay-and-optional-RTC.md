@@ -13,8 +13,8 @@ Example 4+1  channel  (4 GPIO channels and an optional Shelly 3EM connected real
 1. Sample wiring (channel 4)  for potential-free (Normally Connected NC) control of floor heating, heat pumps, etc. Red wire <-> COM, white wire <--> NC4. By default, the connection is closed, and when the channel is up, the connection is opened. If you want to have the opposite logic, connect the white wire to NO4 instead of NC4.
 
 ## Wiring the board and modules
-### Soldering header pins
-Solder all header pins. Check that all pins are well connected and there are no shortcuts because of excess tin. You can use a multimeter to check the wiring.
+### Soldering pin header
+Solder all pin headers (included). Check that all pins are well connected and there are no shortcuts because of excess tin. You can use a multimeter to check the wiring.
 
 ### Connecting relays
 Connect relays to default IO pins with the jumper connectors included (yellow in the picture). GPIO numbers must match first 4 numbers in platformio.ini build flags: -DCH_GPIOS='"16,14,12,13,255"' .
@@ -29,7 +29,7 @@ Connect relays to default IO pins with the jumper connectors included (yellow in
 ### Real-Time Clock installation (optional)
 ESP86266 does not have an in-build real-time clock and it syncs the internal clock from internet time servers (NTP) after a restart. If there is no internet connection at all or you want the system to recover from power failure before your internet connection is up again, installation of optional RTC is recommended (A battery backup of the ESP8266 controller is a secondary option). [DS3231 Mini real-time clock module ](https://www.aliexpress.com/item/1005003495387519.html) is used in the example configuration.
 
-Wire RTC module pins to IO header pins, 3.3 V power, and GND of the board. IO numbers should match GPIO numbers in platformio.ini build flags:-DI2CSDA_GPIO=5 -DI2CSCL_GPIO=4
+Wire RTC module pins to IO pins, 3.3 V power, and GND of the board. IO numbers should match GPIO numbers in platformio.ini build flags:-DI2CSDA_GPIO=5 -DI2CSCL_GPIO=4
 
 | Board IO (gpio)     | DS3231RTC  |
 | ------------- |------------- |
@@ -55,13 +55,12 @@ This board does not have a USB port, so you need to have a USB to TTL Serial con
 
 
 
-
 ## Components and Tools used in this sample
 ### Components
-* ESP8266 12F board with integrated relays 
+* ESP8266 12F board with integrated relays, headers and jumpers included
 * 12 VDC (or 24 VDC) power supply, supplying power to an ESP8266 module and pulling external relays
 * Female jack DC 5.5*2.1mm for connecting a 12 VDC power supply with a male jack [AliExpress](https://www.aliexpress.com/item/4000353876165.html)
-* Optional: DS3231 RTC, wires for connecting RTC to the header pins 
+* Optional: DS3231 RTC, wires for connecting RTC to the ping header 
 
 ### 12 V wiring:
 - 12V/24V power supply, supplying power to an ESP8266 module and pulling external relays
@@ -74,7 +73,7 @@ You can use for example [an electrical connection box](https://www.biltema.fi/en
 Make holes and prepare strain relief (strain relief connector, clamps, cable tie, knots...) for the wires, so that pulling accidentally a wire does not harm the connections. Make sure that there is ventilation/airflow through the box so that the controller (with wifi) does not run too hot, which could shorten its life expectancy.
 
 ### Tools
-* Soldering iron, soldering tin for header pins
+* Soldering iron, soldering tin for pin headers
 * UART - TTL converter for initial firmware and file system upload
 * Cutter, crimping tools
 * Screwdriver(s)
