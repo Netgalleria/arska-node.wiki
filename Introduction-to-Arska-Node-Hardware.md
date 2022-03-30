@@ -11,17 +11,17 @@ We are using the 2 channel board in our first pilot Arska Node installation and 
 * Input voltage of the boards is 7-30 VDC. If the mains current is controlled with 12VDC or 24 VDC relays, the same power adapter can be used to power the microcontroller and the relays.
 * No integrated USB port. For initial firmware upload a UART - TTL converter (and wires) are needed. After the first upload, you can make subsequent updates with a web browser as Over The Air (OTA) Update.
 
-* [2 channel boatd, Aliexpress](https://www.aliexpress.com/item/1005001908708140.html)
-* [4 channel boatd, Aliexpress](https://www.aliexpress.com/item/1005003516399175.html)
+* [2 channel board, Aliexpress](https://www.aliexpress.com/item/1005001908708140.html)
+* [4 channel board, Aliexpress](https://www.aliexpress.com/item/1005003516399175.html)
 
 
 ## Supported optional modules
 ### Temperature sensor DS18B20
 - DS18B20 waterproof temperature sensor, [Aliexpress](https://www.aliexpress.com/item/4000550061662.html)
-- ≅ 5kΩ resistor for 1-wire pull-up resistor, between data and voltage connector
+- Connect ≅ 5kΩ resistor for 1-wire pull-up resistor, between data and voltage connector
 - Electric cables (3 wires) for connecting the sensor
 
 ### DS3231 real time clock (RTC), optional
-ESP8266 microcontroller does not have an integrated real-time clock (RTC) and normally it gets accurate time from internet time servers (NTP) after startup. If your installation should run also without an internet connection, the microcontroller should have a battery-secured RTC module (DS3231).
+ESP8266 microcontroller does not have an integrated real-time clock (RTC) and normally it gets accurate time from internet time servers (NTP) after startup. If your installation should run also without an internet connection, the microcontroller should have a battery-secured RTC module (DS3231) installed.
 
 
