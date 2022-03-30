@@ -73,9 +73,9 @@ You can use for example [an electrical connection box](https://www.biltema.fi/en
 Make holes and prepare strain relief (strain relief connector, clamps, cable tie, knots...) for the wires, so that pulling accidentally a wire does not harm the connections. Make sure that there is ventilation/airflow through the box so that the controller (with wifi) does not run too hot, which could shorten its life expectancy.
 
 ### Tools
-* Soldering iron, soldering tin for pin headers
+* Soldering iron and soldering tin for pin headers
 * UART - TTL converter for initial firmware and file system upload
-* Cutter, crimping tools
+* Cutters, crimping tools
 * Screwdriver(s)
 
 Optional tools:
