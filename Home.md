@@ -1,4 +1,6 @@
 # Arska Wiki
+
+[Muutama sananen suomeksi 🇫🇮 A few words in Finnish](https://github.com/Netgalleria/arska-node/wiki/%F0%9F%87%AB%F0%9F%87%AEArska-Node-ja-Arska-Server-yleiskuvaus)
 ## The Concept
 Arska Node saves on your energy bill by demand-side flexibility, i.e. maximizing usage of self-produced (solar) energy and shifting energy purchase to the cheapest hours.
 
@@ -26,4 +28,4 @@ To be updated...
 1. [States used by Arska Node and Arska Server](https://github.com/Netgalleria/arska-node/wiki/State-numbering--example-schema)
 1. [Telegraf configuration for Arska Server](https://github.com/Netgalleria/arska-node/wiki/Installing-and-configuring-Telegraf-for-Arska-Server-and-analysis)
 
-[Muutama sananen suomeksi 🇫🇮 A few words in Finnish](https://github.com/Netgalleria/arska-node/wiki/%F0%9F%87%AB%F0%9F%87%AEArska-Node-ja-Arska-Server-yleiskuvaus)
+
