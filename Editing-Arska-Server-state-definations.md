@@ -4,9 +4,7 @@
 |mmdd|Date: month and day||
 |solar6h, solar12h,solar18h,solar24h|Cumulated solar forecast value, next 6, 12, 18 and 24 hours||
 |energyPriceSpot|Current energy price, c/kWh|Energy price is below 2 cents/kWh:`energyPriceSpot<2`|
-|spotPriceRank6h|cheapest 1 h in 24 h||
-|spotPriceRank12h|||
-|spotPriceRank18h|||
-|spotPriceRank24h|||
+|spotPriceRank6h,spotPriceRank12h, spotPriceRank18h, spotPriceRank24h|cheapest 1 h in 24 h|cheapest 2 hours of following 6 hours:`spotPriceRank24h<=2`|
+
 
 
