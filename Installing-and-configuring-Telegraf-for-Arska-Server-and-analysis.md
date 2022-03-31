@@ -66,7 +66,7 @@ Following plugins are not required by Arska Server, but you can use them to upda
 Telegraf configuration (check plugin path):
 ```
 [[inputs.exec]]
-## Read energy from Shelly 3em ith a Python script
+## Read energy from Shelly 3em with a Python script
  	commands = [ "/usr/bin/python3 /home/pi/arska-server/shelly_telegraf_pl.py"]
   	timeout = "30s"
   	interval = "60s"
