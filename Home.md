@@ -26,4 +26,4 @@ To be updated...
 1. [States used by Arska Node and Arska Server](https://github.com/Netgalleria/arska-node/wiki/State-numbering--example-schema)
 1. [Telegraf configuration for Arska Server](https://github.com/Netgalleria/arska-node/wiki/Installing-and-configuring-Telegraf-for-Arska-Server-and-analysis)
 
-[Muutama sananen suomeksi 🇫🇮 A few words in Finnish](Arska Node ja Arska Server yleiskuvaus)
+[Muutama sananen suomeksi 🇫🇮 A few words in Finnish](https://github.com/Netgalleria/arska-node/wiki/%F0%9F%87%AB%F0%9F%87%AEArska-Node-ja-Arska-Server-yleiskuvaus)
