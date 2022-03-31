@@ -25,6 +25,8 @@ Arska Node is a microcontroller (ESP8266) based application for reading energy m
 
 # Arska Server
 To be updated...
+Find Arska Server software repository at[GitHub](https://github.com/Netgalleria/arska-server).
+
 1. [States used by Arska Node and Arska Server](https://github.com/Netgalleria/arska-node/wiki/State-numbering--example-schema)
 1. [Telegraf configuration for Arska Server](https://github.com/Netgalleria/arska-node/wiki/Installing-and-configuring-Telegraf-for-Arska-Server-and-analysis)
 
