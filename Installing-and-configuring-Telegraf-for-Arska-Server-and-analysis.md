@@ -15,7 +15,7 @@ In Linux installation default configuration file is `/etc/telegraf/telegraf.conf
 ### Output plugin to Arska Server
 ```
 [[outputs.http]]
-# Output sensor data to Arsk Server process (with http server)
+# Output sensor data to Arska Server process (with http server)
   url = "http://127.0.0.1:8080/telegraf"
   data_format = "json"
  ## Additional HTTP headers
@@ -35,7 +35,7 @@ The easiest way to start with time-series data is to use a cloud-based service, 
   ## Organization is the name of the organization you wish to write to; must exist.
   organization = "your@domain.com"
 
-  ## Destination bucket to write into. Create this one manualla
+  ## Destination bucket to write into. Create this one manually
   bucket = "arska"
 
 ```
@@ -45,12 +45,13 @@ The easiest way to start with time-series data is to use a cloud-based service, 
 
 [Input plugin code for energy forecast from BCDC-energia](https://github.com/Netgalleria/arska-server/blob/main/bcdc_telegraf_pl.py)  Only for selected locations in Finland.
 
-Add following plugin configuration to Telegraf config files (check paths):
+Add the following plugin configuration to Telegraf config files (check paths):
 ```
 [[inputs.exec]]
 # Fetch energy spot prices (Entsoe) and solar forecast (BCDC Energia)
   	commands = [ "/usr/bin/python3 /home/pi/arska-server/bcdc_telegraf_pl.py" ,"/usr/bin/python3 /home/pi/arska-server/entsoe_telegraf_pl.py"]
   	timeout = "30s"
+# get update once in 4 hours
 	interval = "4h"
   	data_format = "influx"
   	precision = "0s"
