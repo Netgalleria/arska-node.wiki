@@ -12,6 +12,7 @@ Ohjelmiston ensimmäinen versio on ollut käytössä vuoden 2020 kesästä alkae
 Arskan tärkeimmät ominaisuudet lyhyesti
 * Oman (aurinkovoimalan) tuotannon fiksu ohjaus ensisijaisesti omaan käyttöön tai myyntiin kalliin energian aikana.
 * Sähkön oston ajoittaminen edullisimmille tunneille erityisesti, jos käytössä on pörssisähkö (tai yösähkö).
+* Ohjauksessa paikallista mittaustietoa (myynti/osto verkosta tai aurinkosähkön tuotanto), spot-hintatietoa (EntsoE) ja energiasääennustetta (BCDC-energia)
 * Tuntitinetotuksen ja vuonna 2023 käyttöönotettavan varttinetotuksen hyödyntäminen.
 
 ### Oman käytön maksimointi ja myynnin ajoitus
