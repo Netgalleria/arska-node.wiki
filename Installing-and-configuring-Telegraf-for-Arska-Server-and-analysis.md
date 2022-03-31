@@ -1,6 +1,6 @@
-TO BE UPDATED...
 
-Telegraf is a plugin-driven server agent for collecting & reporting metrics. Telegraf is required by Arska Server or if you like store statistical data e.g. from energy production and consumption.
+Telegraf is a plugin-driven server agent for collecting & reporting metrics. Telegraf is required by Arska Server or if you like store statistical data e.g. from energy production and consumption. Telegraf gets metrics from sensors and other data sources through input plugins and forwards them to Arska Server and influxDB analytics database (optional) through output plugins. In addition to standard Telegraf plugins, custom Arska Telegraf input plugins are used.
+
 
 ## Installing
 
