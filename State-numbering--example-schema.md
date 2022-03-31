@@ -68,7 +68,7 @@ Price area specific states  depend on spot prices on the specific price area. FI
 | 11156 | Spot price is low and now it is one of 6 cheapest hour in 24 h | energyPriceSpot<4.0 and spotPriceRank24h<=6 |
 
 ## Editing regional states
-State definitions ofArska Server are located in file `settings/states.json`. The following variables can be used in regional state definitions.
+State definitions of Arska Server are located in file `settings/states.json`. The following variables can be used in regional state definitions. Arska Server must be restarted to get new settings into effect.
 
 |varible name|description| example of "enabledIf" variable|
 |---|--| --|
