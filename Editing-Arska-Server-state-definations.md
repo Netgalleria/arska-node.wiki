@@ -1,6 +1,6 @@
-|varible name|description| example|
+|varible name|description| example of "enabledIf" variable|
 |---|--| --|
-|hhmm|||
+|hhmm|Time,hours ans minutes|first 6 hours of a day: hhmm >= '0000' and hhmm <'0700'|
 |mmdd|||
 |solar6h|||
 |solar12h|||
