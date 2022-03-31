@@ -1,6 +1,8 @@
 
 Telegraf is a plugin-driven server agent for collecting & reporting metrics. Telegraf is required by Arska Server or if you like store statistical data e.g. from energy production and consumption. Telegraf gets metrics from sensors and other data sources through input plugins and forwards them to Arska Server and influxDB analytics database (optional) through output plugins. In addition to standard Telegraf plugins, custom Arska Telegraf input plugins are used.
 
+[InfluxDB](https://www.influxdata.com/) is an open-source time-series database .  Analytics of collected metrics and data is optional. A cloud-based service, e.g. [InfluxDB Cloud](https://www.influxdata.com/products/influxdb-cloud/) is probably the easiest to start with if you like to store and analyze your time series.
+
 
 ## Installing
 
@@ -78,6 +80,7 @@ Reads current power and cumulative day energy from SMA inverter. Check variables
 ``` 
 [[inputs.modbus]]
 name = "sma_production"
+# Put your inverter ip address here, 502 is default port
 controller = "tcp://192.168.254.3:502"
 slave_id = 3 
 transmission_mode = "TCP"
