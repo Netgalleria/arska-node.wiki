@@ -23,9 +23,8 @@ Arska Node is a microcontroller (ESP8266) based application for reading energy m
 1. [Sample Arska Node channel configuration](https://github.com/Netgalleria/arska-node/wiki/Example-channel-configuration)
 1. [Energy meter configuration](https://github.com/Netgalleria/arska-node/wiki/Energy-Meter-and-Inverter-configuration---Shelly-3EM,-SMA-Modbus,-Fronius-Solar-API)
 
-# Arska Server
-To be updated...
-Find Arska Server software repository at[GitHub](https://github.com/Netgalleria/arska-server).
+# Arska Server - optional
+Arska Server provides processed market and energy forecast information. Arska Node can use a local Arska Server instance or a public instance in the cloud. If there is no Arska Server available, Arska Node uses only local info (energy meters, temperature sensor, and time) in optimization. Find Arska Server software repository at [GitHub](https://github.com/Netgalleria/arska-server).
 
 1. [States used by Arska Node and Arska Server](https://github.com/Netgalleria/arska-node/wiki/State-numbering--example-schema)
 1. [Telegraf configuration for Arska Server](https://github.com/Netgalleria/arska-node/wiki/Installing-and-configuring-Telegraf-for-Arska-Server-and-analysis)
