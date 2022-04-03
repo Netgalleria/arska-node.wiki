@@ -35,10 +35,10 @@ Parameters in `data/config.json` file. Parameters marked with an asterisk (*) ca
 |* ntp_server| internet NTP time server, default "europe.pool.ntp.org"|
 |* price_area| NordPool price area, "FI" for Finland|
 
- 
-If wifi connection parameters are not defined or existing wifi cannot be connected with a given SSID and password, Arska Node creates its own AP mode wifi for configuration. Connect to that network (name ARSKANODE-483fda77e35d ending with the mac address of the ESP8266 board) and when connected go with your browser to URL http://192.168.4.1/ for configuration screen (userid: admin, password: arska!). Configure wifi parameters:  check "Connect to existing wifi network" and edit Wifi SSID  and Wifi password to match your local wifi network. After saving and restarting the ESP8266 should be connected to local Wifi. Check the IP address allocated to your ESP board from  PlatformIO serial monitor or your Wifi router.
+### Connecting to Arska Node without connection to local wifi
+If wifi connection parameters are not defined or existing wifi cannot be connected with a given SSID and password, Arska Node creates its own AP mode wifi for configuration. Connect to that network (name ARSKANODE-483fda77e35d ending with the mac address of the ESP8266 board) and when connected go with your browser to URL `http://192.168.4.1/` for the configuration screen (user id: admin, password: arska!). Configure wifi parameters, Wifi SSID, and Wifi password to match your local wifi network. After saving and restarting the ESP8266 should be connected to local Wifi. Check the IP address allocated to your ESP board from  PlatformIO serial monitor or your Wifi router.
 
-Now you can start configuring your Arska Node with your browser at `http://123.123.123.123`. Instead of `123.123.123.123` use the newly allocated IP address for ESP8266 board, which you can get from your Wifi router or Serial monitor of the ESP8266 board. Make the IP address fixed in your wifi router settings.
+Now you can start configuring your Arska Node with your browser at `http://123.123.123.123`. Instead of `123.123.123.123` use the newly allocated IP address for the ESP8266 board, which you can get from your Wifi router or Serial monitor of the ESP8266 board. Make the IP address fixed in your wifi router settings.
 
 [Continue with settings](https://github.com/Netgalleria/arska-node/wiki/Setting-Arska-Node-(Software))
 
