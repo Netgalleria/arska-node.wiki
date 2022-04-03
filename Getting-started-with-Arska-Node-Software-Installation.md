@@ -5,7 +5,7 @@ Prerequisites - development environment (Windows, MacOS or Linux):
 * [PlatformIO installation](https://platformio.org/install/ide?install=vscode)
 
 When the development environment is installed you can clone (Source Control function the left menu bar) Arska Node repository  `git@github.com:Netgalleria/arska-node.git`.
-|
+
 
 The actual source code you can find in the file `src/main.cpp`. The basic configuration is done by selecting the right build environment and editing `build_flags` options in `platformio.ini` file. The build process creates a fresh version of `firmware.bin` file. After changing wifi and other required custom parameters in `data/config.json`, build filesystem image `littlefs.bin` containing files in `data` folder of PlatformIO. To install and update a version of Arska Node application both files should be uploaded to the microcontroller.
 
