@@ -18,12 +18,15 @@ Shelly 3EM 3 Phase Energy Meter and Contactor Control, Image: https://shop.shell
 * Port: 80
 
 ## SMA Inverter with Modbus TCP interface
-To read production data from a SMA inverter and Arska Node should be connected (WLAN recommended or Wifi). Arska Node reads production data with Modbus TCP from Ethernet or Wifi of the inverter:
+To read production data from an SMA inverter and Arska Node should be connected (WLAN recommended or Wifi). Arska Node reads production data with Modbus TCP from Ethernet or Wifi of the inverter:
 ### On the SMA inverter enable Modbus TCP
-External Communication / Modbus:
-* Unit Id (default 3)
-* TCP Server Activated
-* Port (default 502)
+#### External Communications / Ethernet / Modbus:
+* Unit Id: 3 (default 3)
+* P-settings at input 2: On
+
+#### External Communications / Ethernet / TCP server
+* Activated: Yes
+* Port: (default 502)
 
 ### Arska Node configuration
 * Energy Meter: SMA Modbus TCP
