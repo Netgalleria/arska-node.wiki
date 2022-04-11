@@ -39,7 +39,6 @@ Local states can depend on local conditions, e.g. local power production/consump
 ## Regional states 10000-65535
 Price area specific states  depend on spot prices on the specific price area. FI-Finland is one price are, e.g. Norway and Sweden are divided to several price areas. These states are maintained by   [Arska Server instance](https://github.com/Netgalleria/arska-server/)(local or cloud based). Day-ahead price data is loaded from EntsoE transparency platform https://transparency.entsoe.eu/. Energy forecast from [BCDC-energia](http://www.bcdcenergia.fi/).
 
-
 | State      | Description  | Rule |
 |----------|--------- |----|
 | **10100-**  | States solar power forecast |  |
@@ -74,9 +73,10 @@ Price area specific states  depend on spot prices on the specific price area. FI
 | 12104 | 4 cheapest hours of the night | spotPriceRank9h<=4 and (hhmm >= '2200' or hhmm <'0700') |
 | 12106 | 6 cheapest hours of the night | spotPriceRank9h<=6 and (hhmm >= '2200' or hhmm <'0700') |
 | **12200-**  | cheapest night (22-07) periods, dark day coming |  |
-| 12202 | 2 cheapest hours of the night | spotPriceRank9h<=2 and (hhmm >= '2200' or hhmm <'0700') and solar24h<5 |
-| 12204 | 4 cheapest hours of the night | spotPriceRank9h<=4 and (hhmm >= '2200' or hhmm <'0700') and solar24h<5 |
-| 12206 | 6 cheapest hours of the night | spotPriceRank9h<=6 and (hhmm >= '2200' or hhmm <'0700') and solar24h<5 |
+| 12202 | 2 cheapest hours of the night, dark day coming | spotPriceRank9h<=2 and (hhmm >= '2200' or hhmm <'0700') and solar24h<5 |
+| 12204 | 4 cheapest hours of the night, dark day coming | spotPriceRank9h<=4 and (hhmm >= '2200' or hhmm <'0700') and solar24h<5 |
+| 12206 | 6 cheapest hours of the night, dark day coming | spotPriceRank9h<=6 and (hhmm >= '2200' or hhmm <'0700') and solar24h<5 |
+
 ## Editing regional states
 State definitions of Arska Server are located in file `settings/states.json`. The following variables can be used in regional state definitions. Arska Server must be restarted to get new settings into effect.
 
