@@ -2,6 +2,9 @@ You can copy the ruleset code (copy button on right top corner) and paste it to 
 
 Note that you can also force a channel up for a specified duration on the dashboard.
  
+![Copy and paste ruleset code](https://github.com/Netgalleria/arska-node/blob/main/docs/img/ruleset-copypaste.png?raw=true)
+_How to copy and paste ruleset code to channel configuration._
+
 [List of all states supported by current Arska Server ](https://github.com/Netgalleria/arska-node/wiki/State-numbering--example-schema)
 
 ## 1 - Use excess solar power only and sell when the price is high
