@@ -1,3 +1,5 @@
+[List of states supported by current by Arska Server ](https://github.com/Netgalleria/arska-node/wiki/State-numbering--example-schema)
+
 ## 1 - Use excess solar power only and sell when the price is high
 |#|Description|
 |-|-|
@@ -40,4 +42,3 @@ Ruleset code:
 }
 ```
 
-[Default state numering schema](https://github.com/Netgalleria/arska-node/wiki/State-numbering--example-schema)
