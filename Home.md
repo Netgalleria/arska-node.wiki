@@ -21,6 +21,7 @@ Arska Node is a microcontroller (ESP8266) based application for reading energy m
 
 1. [Arska Node Settings - Admin UI](https://github.com/Netgalleria/arska-node/wiki/Setting-Arska-Node-(Software))
 1. [Sample Arska Node channel configuration](https://github.com/Netgalleria/arska-node/wiki/Example-channel-configuration)
+1. [Importing rulesets to channel rules](/Netgalleria/arska-node/wiki/Sample-Arska-Node-Rulesets) 
 1. [Energy meter configuration](https://github.com/Netgalleria/arska-node/wiki/Energy-Meter-and-Inverter-configuration---Shelly-3EM,-SMA-Modbus,-Fronius-Solar-API)
 1. [Manually switching channels up](https://github.com/Netgalleria/arska-node/wiki/Manually-switching-channels-up)
 
