@@ -70,6 +70,11 @@ Price area specific states  depend on spot prices on the specific price area. FI
 | 11145 | Cheapest 5 hours in 24 h window | spotPriceRank24h<=5 |
 | 11146 | Cheapest 6 hours in 24 h window | spotPriceRank24h<=6 |
 | 11156 | Spot price is low and now it is one of 6 cheapest hour in 24 h | energyPriceSpot<4.0 and spotPriceRank24h<=6 |
+| **12000-**  | price and time dependant states |  |
+| **12100-**  | cheapest night (22-07) periods |  |
+| 12102 | 2 cheapest hours of the night | spotPriceRank9h<=2 and (hhmm >= '2200' or hhmm <'0700') |
+| 12104 | 4 cheapest hours of the night | spotPriceRank9h<=4 and (hhmm >= '2200' or hhmm <'0700') |
+| 12106 | 6 cheapest hours of the night | spotPriceRank9h<=6 and (hhmm >= '2200' or hhmm <'0700') |
 
 ## Editing regional states
 State definitions of Arska Server are located in file `settings/states.json`. The following variables can be used in regional state definitions. Arska Server must be restarted to get new settings into effect.
@@ -79,9 +84,9 @@ State definitions of Arska Server are located in file `settings/states.json`. Th
 |---|--| --|
 |'hhmm'|Time:hours and minutes. Current netting period is 1 hour, so minutes has no effect|solar forecast is low and first 6 hours of a day: `solar24h<5 and hhmm >= '0000' and hhmm <'0700'`|
 |'mmdd'|Date: month and day|Winter months Dec-March:`'mmdd' >= '1201' or 'mmdd' <= '0331'`|
-|solar6h, solar12h,solar18h,solar24h|Cumulated solar forecast value, next 6, 12, 18 and 24 hours|See example for 'hhmm'|
+|solar6h, solar12h,solar24h|Cumulated solar forecast value, next 6, 12 and 24 hours|See example for 'hhmm'|
 |energyPriceSpot|Current energy price, c/kWh|Energy price is below 2 cents/kWh:`energyPriceSpot<2`|
-|spotPriceRank6h,spotPriceRank12h, spotPriceRank18h, spotPriceRank24h|Price rank (1 = lowest price) of current spot price within given time window (6, 12, 18, 24 hours) |Enabled during heapest 2 hours of following 6 hours:`spotPriceRank24h<=2`|
+|spotPriceRank6h,spotPriceRank9h, spotPriceRank12h, spotPriceRank24h|Price rank (1 = lowest price) of current spot price within given time window (6, 9, 12, 24 hours) |Enabled during heapest 2 hours of following 6 hours:`spotPriceRank24h<=2`|
 
 ### How price windows are defined
 24 hour spot price window is from the current hour (included) to 24 h in the future. If there is not yet that much price data available in the future, the window starts from the past to the newest hour available, so that that window is 24 his long
