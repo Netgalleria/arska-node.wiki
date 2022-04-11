@@ -21,10 +21,10 @@ Ruleset code:
 }
 ```
 
-## 2 - Use excess solar power and sell when the price is high
+## 2 - Sell when the price is high, use excess solar and charge if the price is low
 |#|Description|
 |-|-|
-|2|The ruleset uses excess solar power if the electricity price is not high. If there is no excess solar power channel is down _, but you can switch it on manually like all channels._ <ol><li>Electricity price is high -> off</li><li></li>Excess solar energy on the period -> on</ol> _States used in the ruleset: **11021** - electricity price is above 15 c/kWh, **1005** - excess measured from a grid energy meter, **1010** - excess measured from a inverter (production-baseload)_|
+|2|The ruleset uses excess solar power if the electricity price is not high. If there is no excess solar power channel is down _, but you can switch it on manually like all channels._ <ol><li>Electricity price is high -> off</li><li>Excess solar energy on the period -> on</li><li>Dark day is coming and the price is low on the night time -> up</li></ol> _States used in the ruleset: **11021** - electricity price is above 15 c/kWh, **1005** - excess measured from a grid energy meter, **1010** - excess measured from a inverter (production-baseload), **12104** - 4 cheapest hours of the night, dark day coming_|
 
 Ruleset code:
 ```
@@ -36,6 +36,10 @@ Ruleset code:
 		},
 		{
 			"states": [1005, 1010],
+			"on": true
+		},
+		{
+			"states": [12104],
 			"on": true
 		}
 	]
