@@ -1,4 +1,8 @@
-[List of states supported by current by Arska Server ](https://github.com/Netgalleria/arska-node/wiki/State-numbering--example-schema)
+You can copy the ruleset code (copy button on right top corner) and paste it to the channel configuration of Arska Node. After your confirmation that will replace existing channel rules. You can tune rules manually and then save the configuration.
+
+Note that you can also force a channel up for a specified duration on the dashboard.
+ 
+[List of all states supported by current Arska Server ](https://github.com/Netgalleria/arska-node/wiki/State-numbering--example-schema)
 
 ## 1 - Use excess solar power only and sell when the price is high
 |#|Description|
