@@ -44,7 +44,7 @@ Price area specific states  depend on spot prices on the specific price area. FI
 |----------|--------- |----|
 | **10100-**  | States solar power forecast |  |
 | 10101 | dark day coming (heat the boilers, there will be no cheap energy today) | solar24h<5 and hhmm >= '0000' and hhmm <'0700' |
-| 10105 | pretty sunny day coming | solar24h>5 and hhmm >= '0000' and hhmm <'0700' |
+| 10105 | pretty sunny day coming  | solar24h>5 and hhmm >= '0000' and hhmm <'0700' |
 | 10111 | sunny coming (do not overheat the boilers) | solar24h>10 and hhmm >= '0000' and hhmm <'0700' |
 | **11000-**  | States based on day-ahead spot prices, fixed limits |  |
 | 11010 | spot very low < 2 c/kWh | energyPriceSpot<2 |
@@ -55,27 +55,28 @@ Price area specific states  depend on spot prices on the specific price area. FI
 | 11022 | spot very expensive > 30 c/kWh | energyPriceSpot>30 |
 | **11100-**  | best spot price ranks in various windows |  |
 | **11110-**  | best spot price ranks in 6 h window |  |
-| 11111 | cheapest 1 hours in coming 6 h | spotPriceRank24h==1 |
-| 11112 | cheapest 2 hours coming 6 h | spotPriceRank24h<=2 |
-| 11113 | cheapest 3 hour in coming 6 h | spotPriceRank6h<=3 |
-| **11120-**  | best spot price ranks in 12 h window |  |
-| 11121 | cheapest 1 h in 12 h | spotPriceRank12h==1 |
-| 11122 | cheapest 2 h in 12 h | spotPriceRank12h<=2 |
-| 11123 | cheapest 3 h in 12 h | spotPriceRank12h<=3 |
-| 11124 | cheapest 4 h in 12 h | spotPriceRank12h<=4 |
+| 11111 | cheapest 1 hours in coming 24 h | spotPriceRank24h==1 |
+| 11112 | cheapest 2 hours coming 24 h | spotPriceRank24h<=2 |
+| **11120-**  | best spot price ranks in 9 h window |  |
+| 11121 | cheapest 1 h in 9 h | spotPriceRank9h==1 |
+| 11122 | cheapest 2 h in 9 h | spotPriceRank9h<=2 |
+| 11124 | cheapest 4 h in 9 h | spotPriceRank9h<=4 |
+| 11126 | cheapest 6 h in 9 h | spotPriceRank9h<=6 |
+| **11140-**  | best spot price ranks in 24 h window |  |
 | 11141 | Cheapest spot price in 24 h window | spotPriceRank24h==1 |
 | 11142 | Cheapest 2 hours in 24 h window | spotPriceRank24h<=2 |
-| 11143 | Cheapest 3 hours in 24 h window | spotPriceRank24h<=3 |
 | 11144 | Cheapest 4 hours in 24 h window | spotPriceRank24h<=4 |
-| 11145 | Cheapest 5 hours in 24 h window | spotPriceRank24h<=5 |
 | 11146 | Cheapest 6 hours in 24 h window | spotPriceRank24h<=6 |
 | 11156 | Spot price is low and now it is one of 6 cheapest hour in 24 h | energyPriceSpot<4.0 and spotPriceRank24h<=6 |
-| **12000-**  | price and time dependant states |  |
+| **12000-**  | price, solar forecast and time dependant states |  |
 | **12100-**  | cheapest night (22-07) periods |  |
 | 12102 | 2 cheapest hours of the night | spotPriceRank9h<=2 and (hhmm >= '2200' or hhmm <'0700') |
 | 12104 | 4 cheapest hours of the night | spotPriceRank9h<=4 and (hhmm >= '2200' or hhmm <'0700') |
 | 12106 | 6 cheapest hours of the night | spotPriceRank9h<=6 and (hhmm >= '2200' or hhmm <'0700') |
-
+| **12200-**  | cheapest night (22-07) periods, dark day coming |  |
+| 12202 | 2 cheapest hours of the night | spotPriceRank9h<=2 and (hhmm >= '2200' or hhmm <'0700') and solar24h<5 |
+| 12204 | 4 cheapest hours of the night | spotPriceRank9h<=4 and (hhmm >= '2200' or hhmm <'0700') and solar24h<5 |
+| 12206 | 6 cheapest hours of the night | spotPriceRank9h<=6 and (hhmm >= '2200' or hhmm <'0700') and solar24h<5 |
 ## Editing regional states
 State definitions of Arska Server are located in file `settings/states.json`. The following variables can be used in regional state definitions. Arska Server must be restarted to get new settings into effect.
 
