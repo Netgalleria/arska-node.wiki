@@ -1,4 +1,4 @@
-# Importing rulesets to channel rules 
+# Importing sample rulesets to channel rules 
 You can copy the ruleset code (copy button on right top corner) and paste it to the channel configuration of Arska Node. After your confirmation that will replace existing channel rules. You can tune rules manually and then save the configuration. [List of all states supported by current Arska Server ](https://github.com/Netgalleria/arska-node/wiki/State-numbering--example-schema)
 
 Note that you can also force a channel up for a specified duration on the dashboard.
