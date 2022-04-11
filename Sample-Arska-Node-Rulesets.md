@@ -7,7 +7,7 @@ Note that you can also force a channel up for a specified duration on the dashbo
 ## 1 - Use excess solar power only and sell when the price is high
 |#|Description|
 |-|-|
-|1|The ruleset uses excess solar power if the electricity price is not high. If there is no excess solar power channel is down _, but you can switch it on manually like all channels._ <ol><li>Electricity price is high -> off</li><li></li>Excess solar energy on the period -> on</ol> _States used in the ruleset: **11021** - electricity price is above 15 c/kWh, **1005** - excess measured from a grid energy meter, **1010** - excess measured from a inverter (production-baseload)_|
+|1|The ruleset uses excess solar power if the electricity price is not high. If there is no excess solar power the channel is down. <ol><li>Electricity price is high -> off</li><li></li>Excess solar energy on the period -> on</ol> _States used in the ruleset: **11021** - electricity price is above 15 c/kWh, **1005** - excess measured from a grid energy meter, **1010** - excess measured from a inverter (production-baseload)_|
 
 Ruleset code:
 ```
@@ -28,7 +28,7 @@ Ruleset code:
 ## 2 - Sell when the price is high, use excess solar and charge if the price is low
 |#|Description|
 |-|-|
-|2|The ruleset uses excess solar power if the electricity price is not high. If there is no excess solar power channel is down _, but you can switch it on manually like all channels._ <ol><li>Electricity price is high -> off</li><li>Excess solar energy on the period -> on</li><li>Dark day is coming and the price is low on the night time -> up</li></ol> _States used in the ruleset: **11021** - electricity price is above 15 c/kWh, **1005** - excess measured from a grid energy meter, **1010** - excess measured from a inverter (production-baseload), **12104** - 4 cheapest hours of the night, dark day coming_|
+|2|The ruleset uses excess solar power if the electricity price is not high. If there is no excess solar power channel is down daytime. If the coming day will be dark, the channel will be up for the cheapest 4 hours at the night. <ol><li>Electricity price is high -> off</li><li>Excess solar energy on the period -> on</li><li>Dark day is coming and the price is low on the night time -> up</li></ol> _States used in the ruleset: **11021** - electricity price is above 15 c/kWh, **1005** - excess measured from a grid energy meter, **1010** - excess measured from a inverter (production-baseload), **12104** - 4 cheapest hours of the night, dark day coming_|
 
 Ruleset code:
 ```
