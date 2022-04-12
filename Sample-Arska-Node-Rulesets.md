@@ -32,7 +32,7 @@ Ruleset code:
 ## 2 - Sell when the price is high, use excess solar and charge if the price is low
 |#|Description|
 |-|-|
-|2|The ruleset uses excess solar power if the electricity price is not high. If there is no excess solar power channel is down daytime. If the coming day will be dark, the channel will be up for the cheapest 4 hours at the night. <ol><li>Electricity price is high -> off</li><li>Excess solar energy on the period -> on</li><li>Dark day is coming and the price is low on the night time -> up</li></ol> _States used in the ruleset: **11021** - electricity price is above 15 c/kWh, **1005** - excess measured from a grid energy meter, **1010** - excess measured from a inverter (production-baseload), **12104** - 4 cheapest hours of the night, dark day coming_|
+|2|The ruleset uses excess solar power if the electricity price is not high. If there is no excess solar power channel is down daytime. If the coming day will be dark, the channel will be up for the cheapest 4 hours at the night. <ol><li>Electricity price is high -> off</li><li>Excess solar energy on the period -> on</li><li>Dark day is coming and the price is low on the night time -> up</li></ol> The ruleset has also target values, which can be utilized if a temperature sensor mounted to a heater is connected to Arska Node. _States used in the ruleset: **11021** - electricity price is above 15 c/kWh, **1005** - excess measured from a grid energy meter, **1010** - excess measured from a inverter (production-baseload), **12104** - 4 cheapest hours of the night, a dark day coming_|
 
 Ruleset code:
 ```
@@ -40,15 +40,19 @@ Ruleset code:
 	"rulesetId": 1,
 	"rules": [{
 			"states": [11021],
-			"on": false
+			"on": false,
+			"target": -1
 		},
 		{
 			"states": [1005, 1010],
-			"on": true
+			"on": true,
+			"target": 90
 		},
 		{
 			"states": [12104],
-			"on": true
+			"on": true,
+			"target": 60
+
 		}
 	]
 }
