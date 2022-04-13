@@ -37,7 +37,6 @@ To read production data from an SMA inverter and Arska Node should be connected 
 
 Tested with STP8.0-3AV-40 (Sunny Tripower 8.0).
 
-## SMA Inverter with Modbus TCP interface
 
 ## Fronius Solar API 
 Solar power production values energy (cumulated) and current power can be read from a Fronius inverter (Solar API).  To read production data from Fronius Solar API inverter and Arska Node should be connected (WLAN/Wifi). Arska Node reads production data with an HTTP/JSON queries
