@@ -1,4 +1,9 @@
-The development version of Arska Node does not have build binaries for your installation, so you need to build and install the application from the source code. Arska Node is built with PlatformIO IDE which is built on the top Visual Studio Code (Windows, macOS, and Linux versions available). 
+## Install or upgrade Arska Node from the installation web page
+ Installation from the web page does not necessarily include latest
+[https://iot.netgalleria.fi/arska-install/](https://iot.netgalleria.fi/arska-install/) . This option is under development, the first tests started 2022-04-14.
+
+## Build Arska Node from source code
+You can build and install the application from the source code. Arska Node is built with PlatformIO IDE which is built on the top Visual Studio Code (Windows, macOS, and Linux versions available). 
 
 ### Prerequisites - development environment (Windows, MacOS or Linux):
 * [Visual Studio Code](https://code.visualstudio.com/)
