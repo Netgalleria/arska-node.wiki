@@ -26,6 +26,7 @@ You can update Arska Node via Wifi (no cable connection needed). [Read more](htt
 
 ## Configuring Arska Node
 
+1. [Connecting to WiFi created by Arska Node to fix WiFi settings](https://github.com/Netgalleria/arska-node/wiki/Connecting-to-WiFi-created-by-Arska-Node-to-fix-WiFi-settings)
 1. [Arska Node Settings - Admin UI](https://github.com/Netgalleria/arska-node/wiki/Setting-Arska-Node-(Software))
 1. [Sample Arska Node channel configuration](https://github.com/Netgalleria/arska-node/wiki/Example-channel-configuration)
 1. [Importing rulesets to channel rules](/Netgalleria/arska-node/wiki/Sample-Arska-Node-Rulesets) 
