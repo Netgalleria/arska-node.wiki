@@ -15,14 +15,15 @@ Arska Node is a microcontroller (ESP8266) based application for reading energy m
 1. [Sample hardware configuration, 4 channel ESP8266-12EF relay board with optional RTC](https://github.com/Netgalleria/arska-node/wiki/Arska-Node-Hardware-Setup-With-4-channel-relay-and-optional-RTC)
 
 ## Installing and updating Arska Node software to ESP8266 microcontroller
+For initial installation, you need to have a cable connection to your ESP8266 microcontroller. You can install software directly from the installation web page (simplest) or build it from source code with PlatformIO development environment. After initial installation you can update software over WiFi without a cable connection.
 ### Install and update Arska Node software from the install web page 
-If you have a cable connection to your ESP8266 microcontroller and are happy with prebuild software you can install and update Arska Node software from [the installation web page](https://iot.netgalleria.fi/arska-install/). This option is under development, the first tests started 2022-04-14.
+If you have a cable connection to your ESP8266 microcontroller and are happy with prebuild software you can install and update Arska Node software from [the installation web page](https://iot.netgalleria.fi/arska-install/). This option is under development. Please report problems in the discussion. Published 2022-04-14.
 
 ### Build Arska Node from source code
 [How to build and upload Arska Node to ESP8266 microcontroller](https://github.com/Netgalleria/arska-node/wiki/Getting-started-with-Arska-Node-Software-Installation)
 
-### Update Arska Node via OTA web interface (WiFi, no )
-You can update Arska Node via Wifi (no cable connection needed). [Read more](https://github.com/Netgalleria/arska-node/wiki/Update-Arska-Node-via-OTA-web-interface-(WiFi))
+### Update Arska Node via OTA web interface (WiFi)
+You can update Arska Node over Wifi (no cable needed). [Read more](https://github.com/Netgalleria/arska-node/wiki/Update-Arska-Node-via-OTA-web-interface-(WiFi))
 
 ## Configuring Arska Node
 
