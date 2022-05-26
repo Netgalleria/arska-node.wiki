@@ -3,7 +3,7 @@ Arska reads consumed and sold energy information from the meter (HTTP query) and
 
 Check that Shelly gets a fixed IP address. Use Shelly configuration or get a fixed IP address from your wifi router. 
 
-![Shelly 3EM 3 Phase Energy Meter and Contactor Control, Image: https://shop.shelly.cloud/](https://github.com/Netgalleria/arska-no/blob/main/docs/img/Shelly-3EM-Photo-by-Shelly.JPG?raw=true)
+![Shelly 3EM 3 Phase Energy Meter and Contactor Control, Image: https://shop.shelly.cloud/](https://github.com/Netgalleria/arska-node/blob/main/docs/img/Shelly-3EM-Photo-by-Shelly.JPG?raw=true)
 Shelly 3EM 3 Phase Energy Meter and Contactor Control, Image: https://shop.shelly.cloud/
 
 ### Shelly 3EM configuration
