@@ -1,43 +1,37 @@
 # Arska Wiki
+## THIS WIKI MATERIAL IS CURRENTLY UNDER UPDATE PROCESS!
 
-[Muutama sananen suomeksi 🇫🇮 A few words in Finnish](https://github.com/Netgalleria/arska-node/wiki/%F0%9F%87%AB%F0%9F%87%AEArska-Node-ja-Arska-Server-yleiskuvaus)
 ## The Concept
-Arska Node saves on your energy bill by demand-side flexibility, i.e. maximizing usage of self-produced (solar) energy and shifting energy purchase to the cheapest hours.
+Arska saves on your energy bill by demand-side flexibility, i.e. maximizing usage of self-produced (solar) energy and shifting energy purchases to the cheapest hours.
 
-Arska Node is a microcontroller (ESP8266) based application for reading energy meters, sensors, and controlling switches based on price, energy forecast, and grid (consumption and production) information. Arska Node gets market and energy forecast data from Arska Server which preprocess data from EntsoE and BCDC. 
+Arska is a microcontroller (primarily ESP32) based application for reading energy meters, sensors, and controlling switches based on price, energy forecast, and grid (consumption and production) information. Arska gets market and energy forecast data from EntsoE and BCDC Energia. 
 
-![Data flow diagram](https://github.com/Netgalleria/arska-node/blob/main/docs/img/Arska%20Node%20and%20Server%20all-in-one%20diagram.png?raw=true)
-
-# Arska Node 
+![Arska Data flow diagram](https://github.com/Netgalleria/arska-node/blob/79d89b4199ff8ba2a68ee57a98ffe23350096ca5/docs/img/Arska%20Node%20ESP32%20diagram.drawio.png)
+# Arska 
 
 ## Hardware
-1. [Introduction to Arska Node Hardware - ESP8266 and additional modules](https://github.com/Netgalleria/arska-node/wiki/Introduction-to-Arska-Node-Hardware)
-1. [Sample hardware configuration, 4 channel ESP8266-12EF relay board with optional RTC](https://github.com/Netgalleria/arska-node/wiki/Arska-Node-Hardware-Setup-With-4-channel-relay-and-optional-RTC)
+1. [Introduction to Arska Hardware - ESP32 and additional modules](https://github.com/Netgalleria/arska-node/wiki/Introduction-to-Arska-Hardware)
+1. [Sample hardware configuration, 4 channel relay board- COMING SOON]()
 
 ## Installing and updating Arska Node software to ESP8266 microcontroller
-For initial installation, you need to have a cable connection to your ESP8266 microcontroller. You can install software directly from the installation web page (simplest) or build it from source code with PlatformIO development environment. After initial installation you can update software over WiFi without a cable connection.
-### Install and update Arska Node software from the install web page 
-If you have a cable connection to your ESP8266 microcontroller and are happy with prebuild software you can install and update Arska Node software from [the installation web page](https://iot.netgalleria.fi/arska-install/). This option is under development. Please report problems in the discussion. Published 2022-04-14.
+For initial installation, you need to have a cable connection to your ESP32 relay board. You can install software directly from the installation web page (simplest) or build it from source code with PlatformIO development environment. After initial installation, you can update software over WiFi without a cable connection.
+### Install and update Arska software from the install web page 
+If you have a cable connection to your ESP32 microcontroller and are happy with prebuild software you can install and update Arska software from [the installation web page](https://iot.netgalleria.fi/arska-install/). This option is under development. Please report problems in the discussion. Published 2022-04-14.
 
-### Build Arska Node from source code
-[How to build and upload Arska Node to ESP8266 microcontroller](https://github.com/Netgalleria/arska-node/wiki/Getting-started-with-Arska-Node-Software-Installation)
+### Build Arska from source code
 
-### Update Arska Node via OTA web interface (WiFi)
-You can update Arska Node over Wifi (no cable needed). [Read more](https://github.com/Netgalleria/arska-node/wiki/Update-Arska-Node-via-OTA-web-interface-(WiFi))
+[How to build and upload Arska to ESP32 microcontroller](https://github.com/Netgalleria/arska-node/wiki/Getting-started-with-Arska-Software-Installation)
 
-## Configuring Arska Node
+### Update Arska via OTA web interface (WiFi)
+You can update Arska over Wifi (no cable needed).  - WILL BE UPDATED
 
-1. [Connecting to WiFi created by Arska Node to fix WiFi settings](https://github.com/Netgalleria/arska-node/wiki/Connecting-to-WiFi-created-by-Arska-Node-to-fix-WiFi-settings)
-1. [Arska Node Settings - Admin UI](https://github.com/Netgalleria/arska-node/wiki/Setting-Arska-Node-(Software))
-1. [Sample Arska Node channel configuration](https://github.com/Netgalleria/arska-node/wiki/Example-channel-configuration)
-1. [Importing rulesets to channel rules](/Netgalleria/arska-node/wiki/Sample-Arska-Node-Rulesets) 
-1. [Energy meter configuration](https://github.com/Netgalleria/arska-node/wiki/Energy-Meter-and-Inverter-configuration---Shelly-3EM,-SMA-Modbus,-Fronius-Solar-API)
+## Configuring Arska
+
+1. [Connecting to WiFi created by Arska to fix WiFi settings](https://github.com/Netgalleria/arska-node/wiki/Connecting-to-WiFi-created-by-Arska-Node-to-fix-WiFi-settings)
+1. [Arska Settings - Admin UI  - WILL BE UPDATED]
+1. [Sample Arska channel configuration - WILL BE UPDATED]
+1. [Energy meter configuration](https://github.com/Netgalleria/Arska/arska-node/Energy-Meter-and-Inverter-configuration-Shelly-3EM,-SMA-Modbus,-Fronius-Solar-API)
 1. [Manually switching channels up](https://github.com/Netgalleria/arska-node/wiki/Manually-switching-channels-up)
 
-# Arska Server - optional
-Arska Server provides processed market and energy forecast information. Arska Node can use a local Arska Server instance or a public instance in the cloud. If there is no Arska Server available, Arska Node uses only local info (energy meters, temperature sensor, and time) in optimization. Find Arska Server software repository at [GitHub](https://github.com/Netgalleria/arska-server).
-
-1. [States used by Arska Node and Arska Server](https://github.com/Netgalleria/arska-node/wiki/State-numbering--example-schema)
-1. [Telegraf configuration for Arska Server](https://github.com/Netgalleria/arska-node/wiki/Installing-and-configuring-Telegraf-for-Arska-Server-and-analysis)
 
 
