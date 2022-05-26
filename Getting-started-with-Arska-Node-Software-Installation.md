@@ -27,9 +27,8 @@ Parameters marked with an asterisk (*) cannot be changed in the admin web interf
 |energy_meter_id|  valid for SMA Modbus, default 3|
 |lat, lon| coordinates |
 |forecast_loc| Forecast location, e.g. Espoo|
-|* timezone_info| Time zone info, for EET: "EET-2EEST,M3.5.0/3,M10.5.0/4", cor CET: "CET-1CEST,M3.5.0/02,M10.5.0/03" |
+|* timezone| Time zone , for EET or CET |
 |* ntp_server| internet NTP time server, default "europe.pool.ntp.org"|
-|* price_area| NordPool price area, "FI" for Finland|
 
 
 ![PlatformIO build menu](https://github.com/Netgalleria/arska-node/blob/main/docs/img/platformio-build-menu.png?raw=true)
