@@ -6,7 +6,7 @@ Vain valtuutettu sähköalan ammattilainen saa tehdä verkkovirtaan kytkettyjen 
 ## Yleistä
 Arska on energian kulutuksen ja varastoinnin ohjausjärjestelmä on tarkoitettu optimoimaan kiinteistön (aurinkovoimalan) sähköntuotannon käyttöä sekä sähkön hankintaa edullisimmille tunneille. Automaattisen ohjauksen mahdollistamiseksi kiinteistössä on oltava yksi tai useampi energiavarasto, johon energiaa voidaan varastoida myöhempää käyttöä varten. Tyypillisesti energiaa voidaa varastoida lämpönä esim. vesivaraajiin tai rakenteisiin lattialämmityksen avulla tai sähköauton akkuun tai kiinteään kotiakkuun. 
 
-Ohjelmiston ensimmäinen versio on ollut käytössä vuoden 2020 kesästä alkaen ohjaamassa eteläsuomalaisen maatilan 30 kWp aurinkovoimalan tuotannon käyttöä. Tästä kehitetty uusi versio on otettu testikäyttöön kevättalvella 2022. Ohjelmiston lähdekoodi ja perusohjeistus on vapaasti saatavilla [Githubissa](https://github.com/Netgalleria/arska-node). Arska Node sovellus toimii ESP32-mikrokontrollerille, johon kytketään tarvittavat lisälaitteet tietojen lukemiseksi ja laitteiden ohjaamiseksi. Lisäksi Arska Server palvelulta saadaan hinta- ja energiasääennusteisiin perustuvia ohjaustietoja
+Ohjelmiston ensimmäinen versio on ollut käytössä vuoden 2020 kesästä alkaen ohjaamassa eteläsuomalaisen maatilan 30 kWp aurinkovoimalan tuotannon käyttöä. Tästä kehitetty uusi versio on otettu testikäyttöön kevättalvella 2022. Ohjelmiston lähdekoodi ja perusohjeistus on vapaasti saatavilla [Githubissa](https://github.com/Netgalleria/arska-node). Arska Node sovellus toimii ESP32-mikrokontrollerille, johon kytketään tarvittavat lisälaitteet tietojen lukemiseksi ja laitteiden ohjaamiseksi. 
 
 ## Ominaisuudet
 Arskan tärkeimmät ominaisuudet lyhyesti
