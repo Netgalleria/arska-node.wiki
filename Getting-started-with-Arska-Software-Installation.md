@@ -1,0 +1,42 @@
+## Build Arska from source code
+You can build and install the application from the source code. Arska is built with PlatformIO IDE which is built on the top Visual Studio Code (Windows, macOS, and Linux versions available). 
+
+### Prerequisites - development environment (Windows, MacOS or Linux):
+* [Visual Studio Code](https://code.visualstudio.com/)
+* [PlatformIO installation](https://platformio.org/install/ide?install=vscode)
+
+### Preparations for building
+When the development environment is installed you can clone (Source Control function on the left menu bar) Arska repository  `git@github.com:Netgalleria/Arska.git`.
+
+The actual source code you can find in the file `src/main.cpp`. The basic configuration is done by selecting the right build environment and editing `build_flags` options in `platformio.ini` file. The build process creates a fresh version of `firmware.bin` file. After changing wifi and other required custom parameters in `data/config.json`, build filesystem image `littlefs.bin` containing files in `data` folder of PlatformIO. To install and update a new version of Arska application both files should be uploaded to the microcontroller.
+
+### Parameters in `data/config.json` file.  (Will be changed in the future.)
+Parameters marked with an asterisk (*) cannot be changed in the admin web interface. Check first that these parameters and wifi settings are correct. Other parameters you can easily change later in the web admin. [See also.](https://github.com/Netgalleria/Arska/wiki/Setting-Arska-Node-(Software))
+|Parameter name | Description|
+| - | - |
+|wifi_ssid | WiFi SSID |
+|wifi_password | WiFi password |
+|http_password| Admin password id for the web ui , default "arska"|
+|baseload| baseload for inverter measurements|
+|energy_meter_type| 0 - none, 1 - Shelly 3 EM, 2 - Fronius Solar API, 3 - SMA Modbus|
+|energy_meter_host|energy_meter_host|
+|energy_meter_port| valid for SMA Modbus, default 503|
+|energy_meter_id|  valid for SMA Modbus, default 3|
+|lat, lon| coordinates |
+|forecast_loc| Forecast location, e.g. Espoo|
+|* timezone_info| Time zone info, for EET: "EET-2EEST,M3.5.0/3,M10.5.0/4", cor CET: "CET-1CEST,M3.5.0/02,M10.5.0/03" |
+|* ntp_server| internet NTP time server, default "europe.pool.ntp.org"|
+|* price_area| NordPool price area, "FI" for Finland|
+
+
+![PlatformIO build menu](https://github.com/Netgalleria/Arska/blob/main/docs/img/platformio-build-menu.png?raw=true)
+PlatformIO build menu
+
+### How to install or update a new version (cable connection to the board) 
+* After editing config.json, build file system: `Platform / Build Filesystem Image`
+* Upload file system: `Platform / Upload Filesystem Image`
+* Build and upload new system software (firmware.bin): `General / Upload and Monitor`
+
+If your ESP32 board has a USB connection, you can upload the built binary file directly via USB cable. Many ESP32 boards with integrated relay modules do not have a USB port and you need a UART TTL module to connect the USB port of your computer and the ESP32 board. When you have uploaded Arska to the ESP32 board you can upgrade the software through the OTA web interface and cables are not needed for the upload process.
+
+
