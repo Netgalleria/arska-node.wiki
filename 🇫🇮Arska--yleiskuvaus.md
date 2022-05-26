@@ -1,4 +1,4 @@
-# Arska Node - energian kulutuksen ja varastoinnin ohjausjärjestelmä
+# Arska - energian kulutuksen ja varastoinnin ohjausjärjestelmä
 
 **Sähköturvallisuudesta
 Vain valtuutettu sähköalan ammattilainen saa tehdä verkkovirtaan kytkettyjen laitteiden , kuten myöhemmin mainittujen energiamittareiden ja varaajien ohjaamiseen käytettyjen verkkovirtareleiden asennutöitä. Hän on myös vastuussa asennustöiden verkkovirtalaitteiden asennusten turvallisuudesta. JÄTÄ VERKKOVIRTALAITTEIDEN VALINNAT JA KYTKENNÄT AINA AMMATTILAISELLE!**
@@ -6,13 +6,13 @@ Vain valtuutettu sähköalan ammattilainen saa tehdä verkkovirtaan kytkettyjen 
 ## Yleistä
 Arska on energian kulutuksen ja varastoinnin ohjausjärjestelmä on tarkoitettu optimoimaan kiinteistön (aurinkovoimalan) sähköntuotannon käyttöä sekä sähkön hankintaa edullisimmille tunneille. Automaattisen ohjauksen mahdollistamiseksi kiinteistössä on oltava yksi tai useampi energiavarasto, johon energiaa voidaan varastoida myöhempää käyttöä varten. Tyypillisesti energiaa voidaa varastoida lämpönä esim. vesivaraajiin tai rakenteisiin lattialämmityksen avulla tai sähköauton akkuun tai kiinteään kotiakkuun. 
 
-Ohjelmiston ensimmäinen versio on ollut käytössä vuoden 2020 kesästä alkaen ohjaamassa eteläsuomalaisen maatilan 30 kWp aurinkovoimalan tuotannon käyttöä. Tästä kehitetty uusi versio on otettu testikäyttöön kevättalvella 2022. Ohjelmiston lähdekoodi ja perusohjeistus on vapaasti saatavilla [Githubissa](https://github.com/Netgalleria/arska-node). Arska Node sovellus toimii ESP8266-mikrokontrollerille, johon kytketään tarvittavat lisälaitteet tietojen lukemiseksi ja laitteiden ohjaamiseksi. Lisäksi Arska Server palvelulta saadaan hinta- ja energiasääennusteisiin perustuvia ohjaustietoja
+Ohjelmiston ensimmäinen versio on ollut käytössä vuoden 2020 kesästä alkaen ohjaamassa eteläsuomalaisen maatilan 30 kWp aurinkovoimalan tuotannon käyttöä. Tästä kehitetty uusi versio on otettu testikäyttöön kevättalvella 2022. Ohjelmiston lähdekoodi ja perusohjeistus on vapaasti saatavilla [Githubissa](https://github.com/Netgalleria/arska-node). Arska Node sovellus toimii ESP32-mikrokontrollerille, johon kytketään tarvittavat lisälaitteet tietojen lukemiseksi ja laitteiden ohjaamiseksi. Lisäksi Arska Server palvelulta saadaan hinta- ja energiasääennusteisiin perustuvia ohjaustietoja
 
 ## Ominaisuudet
 Arskan tärkeimmät ominaisuudet lyhyesti
 * Oman (aurinkovoimalan) tuotannon fiksu ohjaus ensisijaisesti omaan käyttöön tai myyntiin kalliin energian aikana.
-* Sähkön oston ajoittaminen edullisimmille tunneille erityisesti, jos käytössä on pörssisähkö (tai yösähkö).
-* Ohjauksessa paikallista mittaustietoa (myynti/osto verkosta tai aurinkosähkön tuotanto), spot-hintatietoa (EntsoE) ja energiasääennustetta (BCDC-energia)
+* Sähkön oston ajoittaminen edullisimmille tunneille erityisesti, jos käytössä on pörssisähkö (tai yö-/kausisähkö).
+* Ohjauksessa paikallista mittaustietoa (myynti/osto verkosta tai aurinkosähkön tuotanto), spot-hintatietoa (EntsoE) ja energiasääennustetta (BCDC Energia)
 * Tuntitinetotuksen ja vuonna 2023 käyttöönotettavan varttinetotuksen hyödyntäminen.
 
 ### Oman käytön maksimointi ja myynnin ajoitus
@@ -30,7 +30,7 @@ Arska tukee sähköverkon tuntinetotusta ja  myöhemmin käyttöönotettavaa 15-
 ### Energiasääennuste
 Arska osaa hyödyntää paikkakunnalle laadittua energiasääennustetta. Esimerkiksi jos ennusteessa on luvattu tulevalle päivällä korkeaa aurinkovoimalan tuottoa voidaan varaajien tai lattialämmityksen lämmitystä siirtää päivään lämmittämällä yöllä minimitasolle ja mahdollistamalla näin itsetuotetulle sähkölle käyttökohde päivällä. Mikäli tulossa onkin pimeä päivä (vähän omaa tuotantoa), niin lämmitys kannattaa tehdä halvemmalla yösähköllä tai tyypillisesti halvemmila spot-hinnoilla.
 
-Arska Nodeen kytketyltä releeltä saadaan ns. kärkitieto, jolla voidaan ohjata kärkitietoa hyödyntäviä lämpöpumppuja tai esim. vesikiertoista lattialämmitystä. Esim. tietyissä Ouman-lämmönsäätimissä on kotona/poissa-kytkin, joka voidaan myös liittää automaattiseen ohjaukseen. Näin lämpöä varataan betonilaattaan kytkemällä ohjain kotona-tilaan  (korkeampi lämpötila) kun energia edullista ja lämmitystä vastaavasti vähennetään kytkemällä Ouman poissa-tilaan. Käyttäjä voi säätää Oumaniin em. tilojen lämpötilat halutuiksi - mitä suurempi lämpötilaero sitä enemmän voidaan lämpöä tarvittaessa varastoida lattiarakenteeseen. 
+Arskaan kytketyltä releeltä saadaan ns. kärkitieto, jolla voidaan ohjata kärkitietoa hyödyntäviä lämpöpumppuja tai esim. vesikiertoista lattialämmitystä. Esim. tietyissä Ouman-lämmönsäätimissä on kotona/poissa-kytkin, joka voidaan myös liittää automaattiseen ohjaukseen. Näin lämpöä varataan betonilaattaan kytkemällä ohjain kotona-tilaan  (korkeampi lämpötila) kun energia edullista ja lämmitystä vastaavasti vähennetään kytkemällä Ouman poissa-tilaan. Käyttäjä voi säätää Oumaniin em. tilojen lämpötilat halutuiksi - mitä suurempi lämpötilaero sitä enemmän voidaan lämpöä tarvittaessa varastoida lattiarakenteeseen. 
 
 ### Tietolähteet
 Ohjelmisto kerää tietoa tarpeen mukaan valituista tietolähteistä. Tietolähteitä voivat olla:
