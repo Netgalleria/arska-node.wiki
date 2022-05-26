@@ -1,6 +1,6 @@
 # Arska - energian kulutuksen ja varastoinnin ohjausjärjestelmä
 
-** Sähköturvallisuudesta
+## Sähköturvallisuudesta
 Vain valtuutettu sähköalan ammattilainen saa tehdä verkkovirtaan kytkettyjen laitteiden , kuten myöhemmin mainittujen energiamittareiden ja varaajien ohjaamiseen käytettyjen verkkovirtareleiden asennutöitä. Hän on myös vastuussa asennustöiden verkkovirtalaitteiden asennusten turvallisuudesta. JÄTÄ VERKKOVIRTALAITTEIDEN VALINNAT JA KYTKENNÄT AINA AMMATTILAISELLE!**
 
 ## Yleistä
