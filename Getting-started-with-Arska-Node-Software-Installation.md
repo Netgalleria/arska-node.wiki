@@ -8,27 +8,7 @@ You can build and install the application from the source code. Arska Node is bu
 ### Preparations for building
 When the development environment is installed you can clone (Source Control function the left menu bar) Arska Node repository  `git@github.com:Netgalleria/arska-node.git`.
 
-The actual source code you can find in the file `src/main.cpp`. The basic configuration is done by selecting the right build environment and editing `build_flags` options in `platformio.ini` file. The build process creates a fresh version of `firmware.bin` file. After changing wifi and other required custom parameters in `data/config.json`, build filesystem image `littlefs.bin` containing files in `data` folder of PlatformIO. To install and update a new version of Arska Node application both files should be uploaded to the microcontroller.
-
-### Parameters in `data/config.json` file. 
-Parameters marked with an asterisk (*) cannot be changed in the admin web interface. Check first that these parameters and wifi settings are correct. Other parameters you can easily change later in the web admin. [See also.](https://github.com/Netgalleria/arska-node/wiki/Setting-Arska-Node-(Software))
-|Parameter name | Description|
-| - | - |
-|wifi_ssid | WiFi SSID |
-|wifi_password | WiFi password |
-|http_password| Admin password id for the web ui , default "arska"|
-|pg_host| Arska Server Name and optional port, e.g. arska.netgalleria.fi:8080 |
-|pg_cache_age| Max cache age for Arska server queries |
-|pg_api_key| API key for Arska Server queries |
-|baseload| baseload for inverter measurements|
-|energy_meter_type| 0 - none, 1 - Shelly 3 EM, 2 - Fronius Solar API, 3 - SMA Modbus|
-|energy_meter_host|energy_meter_host|
-|energy_meter_port| valid for SMA Modbus, default 503|
-|energy_meter_id|  valid for SMA Modbus, default 3|
-|lat, lon| coordinates |
-|forecast_loc| Forecast location, e.g. Espoo|
-|* timezone| Time zone , for EET or CET |
-|* ntp_server| internet NTP time server, default "europe.pool.ntp.org"|
+The actual source code you can find in the file `src/main.cpp`. The basic configuration is done by selecting the right build environment and editing `build_flags` options in `platformio.ini` file. The build process creates a fresh version of `firmware.bin` file. After changing wifi and other required custom parameters in `data/config.json`, build filesystem image `littlefs.bin` containing files in `data` folder of PlatformIO. To install and update a new version of Arska application both files should be uploaded to the microcontroller.
 
 
 ![PlatformIO build menu](https://github.com/Netgalleria/arska-node/blob/main/docs/img/platformio-build-menu.png?raw=true)
@@ -39,6 +19,6 @@ PlatformIO build menu
 * Upload file system: `Platform / Upload Filesystem Image`
 * Build and upload new system software (firmware.bin): `General / Upload and Monitor`
 
-If your ESP8266 board has a USB connection, you can upload the built binary file directly via USB cable. Many ESP8266 boards with integrated relay modules, for example, [2-channel module used in the pilot installation](https://www.aliexpress.com/item/1005001908708140.html), do not have a USB port and you need a UART TTL module to connect the USB port of your computer and the ESP8266 board. When you have uploaded Arska Node to the ESP8266 board you can upgrade the software through the OTA web interface and cables are not needed for the upload process.
+If your ESP32 board has a USB connection, you can upload the built binary file directly via USB cable. Many ESP32 boards with integrated relay modules, do not have a USB port and you need a UART TTL module to connect the USB port of your computer and the board. When you have uploaded Arska to the board you can upgrade the software through the OTA web interface and cables are not needed for the upload process.
 
 
