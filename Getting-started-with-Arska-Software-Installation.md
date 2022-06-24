@@ -10,24 +10,6 @@ When the development environment is installed you can clone (Source Control func
 
 The actual source code you can find in the file `src/main.cpp`. The basic configuration is done by selecting the right build environment and editing `build_flags` options in `platformio.ini` file. The build process creates a fresh version of `firmware.bin` file. After changing wifi and other required custom parameters in `data/config.json`, build filesystem image `littlefs.bin` containing files in `data` folder of PlatformIO. To install and update a new version of Arska application both files should be uploaded to the microcontroller.
 
-### Parameters in `data/config.json` file.  (Will be changed in the future.)
-Parameters marked with an asterisk (*) cannot be changed in the admin web interface. Check first that these parameters and wifi settings are correct. Other parameters you can easily change later in the web admin. [See also.](https://github.com/Netgalleria/Arska/wiki/Setting-Arska-Node-(Software))
-|Parameter name | Description|
-| - | - |
-|wifi_ssid | WiFi SSID |
-|wifi_password | WiFi password |
-|http_password| Admin password id for the web ui , default "arska"|
-|baseload| baseload for inverter measurements|
-|energy_meter_type| 0 - none, 1 - Shelly 3 EM, 2 - Fronius Solar API, 3 - SMA Modbus|
-|energy_meter_host|energy_meter_host|
-|energy_meter_port| valid for SMA Modbus, default 503|
-|energy_meter_id|  valid for SMA Modbus, default 3|
-|lat, lon| coordinates |
-|forecast_loc| Forecast location, e.g. Espoo|
-|* timezone_info| Time zone info, for EET: "EET-2EEST,M3.5.0/3,M10.5.0/4", cor CET: "CET-1CEST,M3.5.0/02,M10.5.0/03" |
-|* ntp_server| internet NTP time server, default "europe.pool.ntp.org"|
-|* price_area| NordPool price area, "FI" for Finland|
-
 
 ![PlatformIO build menu](https://github.com/Netgalleria/Arska/blob/main/docs/img/platformio-build-menu.png?raw=true)
 PlatformIO build menu
