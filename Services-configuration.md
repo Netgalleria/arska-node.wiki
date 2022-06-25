@@ -1,6 +1,6 @@
 
 # Energy meter configuration
-Read [about energy meter configuration](/Energy-Meter-and-Inverter-configuration-Shelly-3EM,-SMA-Modbus,-Fronius-Solar-API)
+Read [[about energy meter configuration|Energy Meter configuration]]
 
 # Data Sources configuration
 ## Entso-E API key for price data
