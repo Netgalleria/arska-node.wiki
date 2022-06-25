@@ -1,3 +1,5 @@
+[[Services|Services configuration]]
+Energy Meter and Inverter configuration Shelly 3EM, SMA Modbus, Fronius Solar API
 ## Imported and exported energy metrics from Shelly 3EM
 Arska reads consumed and sold energy information from the meter (HTTP query) and calculates net consumption for the current period.  To read grid data from Shelly 3EM energy meter it should be connected to the local wifi. More information you can find in Shelly's documentation. Leave installation of the meter to the main current to certified electrician professionals. 
 
