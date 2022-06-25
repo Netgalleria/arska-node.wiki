@@ -1,3 +1,5 @@
+# Getting started with Arska software installation
+
 ## Build Arska Node from source code
 You can build and install the application from the source code. Arska Node is built with PlatformIO IDE which is built on the top Visual Studio Code (Windows, macOS, and Linux versions available). 
 
