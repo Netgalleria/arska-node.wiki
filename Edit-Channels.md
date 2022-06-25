@@ -5,7 +5,7 @@ The channel rules and conditions define whether the channel is up or down. The c
 For each channel, the system checks periodically - by default once in a minute - whether the channel should be up or down. It checks the rules in order starting from the first rule and continues until it finds a matching rule or there are no more rules for the channels. If a matching rule is found, the **target state** of the rule defines whether the channel should be up or down. If there are no matching rules the channel will be down.
 
 Each rule has one or more conditions related to the current values of the **variables**. Variable values are generated based on price information, date and time, solar forecast, and measured energy and sensor (if attached) values. There are numeric and logical variables. The numeric variables are checked against constant values (e.g., price < 15 ). Logical variables are checked if they are true or not true (e.g., not day). By checking the box "Show details" at the top of the page you will get current variable values. 
-_For example, simple condition: price < 15 is true if the current energy price is below 15c/kWh._
+
 
 ## Channel attributes
 - **Id** - Short label of the channel, e.g., "CARCHARGE"
@@ -21,6 +21,8 @@ _For example, simple condition: price < 15 is true if the current energy price i
 ### Rule conditions
 - Select a variable from the list. If you want to delete an existing condition, select "delete condition".
 - Select comparison operator. Numeric variables have operators  =, >, >=, <=, <>. Logical variables have operators "is and "not".
-- Enter a constant value (numeric variable)
+- Enter a constant value for comparison(numeric variable)
 - The button "+" adds a new condition.
+
+_A simple condition for example: price  <  15 is true if the current energy price is below 15c/kWh._
 
