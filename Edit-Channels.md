@@ -9,4 +9,4 @@ Each rule has one or more conditions related to the current values of the variab
 ## Channel attributes
 - **Id** - Short label of the channel, e.g., "CARCHARGE"
 - **Minimum uptime** - Minimum uptime is the shortest duration to keep the channel up, even if conditions are changed. Giving long minimum uptime can give the channel more uptime (better "priority") than another channel with a shorter minimum uptime, even if they both depend on the same volatile parameter. For example, if 2 channels are up only if there is extra production (net sales), a channel with longer minimum uptime gets more cumulative uptime, because it stays longer up (on the average) when local consumption exceeds local production (net purchase)  
-- **Type** - Channel type, currently GPIO (internal relay module) and Shelly (Shelly 3EM relay port) are supported.
+- **Type** - Channel type, currently GPIO (internal relay module), and Shelly (Shelly 3EM relay port) are supported. Channels with **Undefined** type are not shown on the dashboard or processed.
