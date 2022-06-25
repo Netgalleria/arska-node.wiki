@@ -19,5 +19,8 @@ _For example, simple condition: price < 15 is true if the current energy price i
 - **Target state**: Channel state if all the rule conditions are matching.
 
 ### Rule conditions
-Each 
+- Select a variable from the list. If you want to delete an existing condition, select "delete condition".
+- Select comparison operator. Numeric variables have operators  =, >, >=, <=, <>. Logical variables have operators "is and "not".
+- Enter a constant value (numeric variable)
+- The button "+" adds a new condition.
 
