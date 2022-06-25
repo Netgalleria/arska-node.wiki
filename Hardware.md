@@ -1,6 +1,6 @@
-# Arska Hardware Configuration
+# Introduction to Arska Hardware Configuration
 
-Arska runs on the ESP32 microcontroller (limited functionality with ESP8266 projected). The ESP32 is a low-cost Wi-Fi microchip, with built-in TCP/IP networking software, and microcontroller capability, produced by Espressif Systems.
+Arska runs on the ESP32 microcontroller. The ESP32 is a low-cost Wi-Fi microchip, with built-in TCP/IP networking software, and microcontroller capability, produced by Espressif Systems.
 
 ### Using ESP32 development boards
 You can use any ESP32 development board with sufficient memory to get acquainted with the software. Development boards have integrated USB ports which makes it easy to upload firmware and monitor the application during development via the serial console. Development boards do not have integrated relay switches, but it is possible to connect one or more relays to the GPIO header pins. 
