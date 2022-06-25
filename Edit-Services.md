@@ -1,6 +1,6 @@
 
 ## Energy meter configuration
-Read [[about energy meter configuration|Energy Meter configuration]]
+Read [[about energy meter configuration|Edit Energy Meter]]
 
 ## Data Sources configuration
 ### Entso-E API key for price data
