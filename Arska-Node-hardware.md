@@ -1,6 +1,5 @@
 Arska Node runs on the ESP8266 microcontroller. The ESP8266 is a low-cost WiFi microchip, with built-in TCP/IP networking software, and microcontroller capability, produced by Espressif Systems.  .Optional components supported by Arska Node are the DS18B20 temperature sensor and DS3231 real-time clock  (RTC).
 
-For initial
 
 Arska Node support [selected energy meters and inverters](https://github.com/Netgalleria/arska-node/wiki/Energy-Meter-and-Inverter-configuration---Shelly-3EM,-SMA-Modbus,-Fronius-Solar-API).
 
