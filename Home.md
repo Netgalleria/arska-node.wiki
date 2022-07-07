@@ -20,7 +20,7 @@ If you have a cable connection to your ESP32 microcontroller and are happy with 
 
 ### Build Arska from source code
 
-[How to build and upload Arska to ESP32 microcontroller](https://github.com/Netgalleria/arska-node/wiki/Getting-started-with-Arska-Software-Installation)
+[How to build and upload Arska to ESP32 microcontroller](https://github.com/Netgalleria/arska-node/wiki/Build-System-from-source-code)
 
 ### Update Arska via OTA web interface (WiFi)
 You can update Arska over Wifi (no cable needed).  - WILL BE UPDATED
