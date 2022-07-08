@@ -1,5 +1,4 @@
 # Arska Wiki
-## THIS WIKI MATERIAL IS CURRENTLY UNDER UPDATE PROCESS!
 
 ## The Concept
 Arska saves on your energy bill by demand-side flexibility, i.e. maximizing usage of self-produced (solar) energy and shifting energy purchases to the cheapest hours.
@@ -7,6 +6,8 @@ Arska saves on your energy bill by demand-side flexibility, i.e. maximizing usag
 Arska is a microcontroller (primarily ESP32) based application for reading energy meters, sensors, and controlling switches based on price, energy forecast, and grid (consumption and production) information. Arska gets market and energy forecast data from EntsoE and BCDC Energia. 
 
 ![Arska Data flow diagram](https://github.com/Netgalleria/arska-node/blob/main/docs/img/Arska%20Node%20ESP32%20diagram.png)
+
+## THIS WIKI MATERIAL IS CURRENTLY UNDER UPDATE PROCESS!
 # Arska 
 
 ## Hardware
