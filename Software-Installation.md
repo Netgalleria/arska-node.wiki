@@ -1,5 +1,5 @@
 # Getting started with Arska software installation
-## Install from Installation Page
+## Install from The Installation Page
 For the first installation, you will need a cable connection, but later you can update the software over  WiFi. Basically, the easiest way to start is from [the installation web page](You can install https://iot.netgalleria.fi/arska-install/). For the web installation, you will need a Chrome or a Microsoft Edge browser.
 
 Select your MCU from the list and press the Connect button. After that - select the serial Port - and press connect. Then select Install Arska and press Next.  Then confirm the installation. You may need to push some buttons or connect pins on the MCU - it depends on the model. Sometimes it helps if you just disconnect and reconnect the cable.
