@@ -1,7 +1,21 @@
 # Getting started with Arska software installation
+## Install from Installation Page
+For the first installation, you will need a cable connection, but later you can update the software over  WiFi. Basically, the easiest way to start is from [the installation web page](You can install https://iot.netgalleria.fi/arska-install/). For the web installation, you will need a Chrome or a Microsoft Edge browser.
+
+Select your MCU from the list and press the Connect button. After that - select the serial Port - and press connect. Then select Install Arska and press Next.  Then confirm the installation. You may need to push some buttons or connect pins on the MCU - it depends on the model. Sometimes it helps if you just disconnect and reconnect the cable.
+
+If you get this “Installation Failed” message, it installation could still be ok. Press “back” and close the window.  Reconnect and press “logs and console”.  Then you can enter a number of your network from the list and enter the password.  Or to configure the network, you can connect to the temporary wifi, named Arska-12121212121 (the numbers in the end vary), and go with your browser to address [http://192.168.4.1](http://192.168.4.1) and enter your wifi id and password.
+
+Then the system will restart and you should see the IP address and configuration URL on the console. You can check the address also from your network router.
+## Upgrading over WiFi
+After the first software installation, you can upgrade the software without a cable. You need to update two files: firmware.bin is the actual software and littlefs.bin is the filesystem. 
+1 First download the latest files to your computer. 
+1 Then goto firmware update from the admin page and upload the downloaded firmware.bin 
+1 The system will restart and next, you do the same update process with the filesystem file 
+1 The device is now upgraded and you can check version numbers and dates from the bottom of the admin page.
 
 ## Build Arska Node from source code
-You can build and install the application from the source code. Arska Node is built with PlatformIO IDE which is built on the top Visual Studio Code (Windows, macOS, and Linux versions available). 
+You can build and install the application from the source code. Arska is built with PlatformIO IDE which is built on the top Visual Studio Code (Windows, macOS, and Linux versions available). 
 
 ### Prerequisites - development environment (Windows, MacOS or Linux):
 * [Visual Studio Code](https://code.visualstudio.com/)
