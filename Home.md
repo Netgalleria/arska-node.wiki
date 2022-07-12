@@ -12,10 +12,9 @@ Arska is a microcontroller (primarily ESP32) based application for reading energ
 
 ## Hardware
 1. [[Introduction to Arska Hardware - ESP32 and additional modules|Hardware]]
-1. [Sample hardware configuration, 4 channel relay board- COMING SOON]()
 
-## Installing and updating Arska Node software to ESP8266 microcontroller
-For initial installation, you need to have a cable connection to your ESP32 relay board. You can install software directly from the installation web page (simplest) or build it from source code with PlatformIO development environment. After initial installation, you can update software over WiFi without a cable connection.
+## Installing and updating Arska Node software to ESP32 microcontroller
+For initial installation, you need to have a cable connection to your ESP32 relay board. You can install software directly from the [installation web page](https://iot.netgalleria.fi/arska-install/) (simplest) or build it from source code with PlatformIO development environment. After initial installation, you can update software over WiFi without a cable connection.
 ### Install and update Arska software from the install web page 
 If you have a cable connection to your ESP32 microcontroller and are happy with prebuild software you can install and update Arska software from [the installation web page](https://iot.netgalleria.fi/arska-install/). This option is under development. Please report problems in the discussion. Published 2022-04-14.
 
