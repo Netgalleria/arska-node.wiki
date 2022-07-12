@@ -31,7 +31,7 @@ You can update Arska over Wifi (no cable needed).  - WILL BE UPDATED
 1. [Arska Settings - Admin UI  - WILL BE UPDATED]
 1. [Sample Arska channel configuration - WILL BE UPDATED]
 1. [Energy meter configuration](https://github.com/Netgalleria/arska-node/wiki/Energy-Meter-and-Inverter-configuration-Shelly-3EM,-SMA-Modbus,-Fronius-Solar-API)
-1. [Manually switching channels up](https://github.com/Netgalleria/arska-node/wiki/Manually-switching-channels-up)
+1. [Manually switching channels up](https://github.com/Netgalleria/arska-node/wiki/Dashboard)
 
 
 
