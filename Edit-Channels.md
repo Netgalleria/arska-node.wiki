@@ -26,3 +26,34 @@ Each rule has one or more conditions related to the current values of the **vari
 
 _A simple condition for example: price  <  15 is true if the current energy price is below 15c/kWh._
 
+## Variables
+| # | Id | Type |Description|
+| ----- |---|---|------------- |
+|0| price|numeric|current price c/kWh |
+|1| price rank 9h|numeric|price rank in 9 hours, (1-9) 1 lowest price, 9 highest |
+|2| price rank 24h|numeric|price rank in 24 hours, (1-24) 1 lowest price, 24 highest |
+|5| price avg 9h|numeric|average price in 9 hours sliding window, c/kWh |
+|6| price avg 24h|numeric|average price in 24 hours sliding window, c/kWh |
+|9| p diff to avg 9h|numeric|price difference to 9 hours average, positive if current price is higher than avg, c/kWh |
+|10| p diff to avg 24h|numeric|price difference to 24 hours average, positive if current price is higher than avg, c/kWh |
+|20| pv forecast 24 h|numeric|solar power forecast for next 24 hours, sample setup 2,5kWp panels, 0.. ca.25 |
+|21| pv value 24 h|numeric|value of future solar power, next 24 h, sample setup 2,5kWp panels, cents |
+|22| pv price avg 24 h|numeric|average price of future solar power, next 24 h, c/kWh |
+|23| future pv higher|numeric|amount future average solar power price is higher than current price, +- c/kWh |
+|100| extra production|logical|true if more export than import, measured from grid or inverter production|
+|101| production (per) W|numeric|average production in current period, W |
+|102| selling W|numeric|average power exported to the grid in current period, W|
+|103| selling Wh|numeric|energy exported to the grid in current period, Wh |
+|104| selling now|numeric|energy exported to the grid, momentary, W |
+|110| mm, month|numeric|current month, 1-12 |
+|111| mmdd|numeric|current month and day, e.g. 501 is first of May |
+|112| weekday (1-7)|numeric|weekday, 1-Monday...7-Sunday |
+|115| hh, hour|numeric|current hour, 01-23 |
+|116| hhmm|numeric|current hour and minute, e.g. 1200 - noon |
+|130| day|logical|true if day tariff (Finnish tariff, 0700-2200) effective |
+|140| winterday |logical|true if winter day tariff (Finnish) effective|
+|201| sensor 1|numeric|sensor 1 temperature, C|
+|202| sensor 2|numeric|sensor 2 temperature, C|
+|203| sensor 3|numeric|sensor 3 temperature, C|
+
+
