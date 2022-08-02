@@ -37,8 +37,8 @@ _A simple condition for example: price  <  15 is true if the current energy pric
 |9| p diff to avg 9h|numeric|price difference to 9 hours average, positive if the current price is higher than avg, c/kWh |
 |10| p diff to avg 24h|numeric|price difference to 24 hours average, positive if current price is higher than avg, c/kWh |
 |20| pv forecast 24 h|numeric|solar power forecast for next 24 hours, sample setup 2,5kWp panels, [see BCDC](http://www.bcdcenergia.fi/energiasaa/), 0.. ca.25 |
-|21| pv value 24 h|numeric|value of future solar power, next 24 h, sample BCDC setup, cents |
-|22| pv price avg 24 h|numeric|average price of future solar power, next 24 h, c/kWh |
+|21| pv value 24 h|numeric|value of future solar power, sum of (forecasted production* price per hour) , next 24 h, sample BCDC setup, cents |
+|22| pv price avg 24 h|numeric|average price of future solar power, average price weighted by forecasted production per hour, next 24 h, c/kWh |
 |23| future pv higher|numeric|amount future average solar power price is higher than the current price, +- c/kWh |
 |100| extra production|logical|true if more export than imports, measured from grid or inverter production|
 |101| production (per) W|numeric|average production in the current period, Watts |
