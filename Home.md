@@ -7,7 +7,6 @@ Arska is a microcontroller (primarily ESP32) based application for reading energ
 
 ![Arska Data flow diagram](https://github.com/Netgalleria/arska-node/blob/main/docs/img/Arska%20Node%20ESP32%20diagram.png)
 
-## THIS WIKI MATERIAL IS CURRENTLY UNDER UPDATE PROCESS!
 # Arska 
 
 ## Hardware
