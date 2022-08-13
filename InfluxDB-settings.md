@@ -16,6 +16,8 @@ InfluxDB is an open-source time series database developed by the company InfluxD
 
 - Open  [the dashboard definition file arska_graphs.json](https://raw.githubusercontent.com/Netgalleria/arska-node/main/docs/influxdb/arska_graphs.json), copy content to the clipboard, and past it as a new dashboard _Arska Graphs_.   ( Dashboards / + Create dashboard / Import dashboard / Paste JSON) 
 
+Now you should have the first dashboard with graph panels. Arska updates values once per hour (in the beginning of hours) so it would take a while before you have visible time series.
+
 This preliminary article will be updated with more detailed info.
 
 
