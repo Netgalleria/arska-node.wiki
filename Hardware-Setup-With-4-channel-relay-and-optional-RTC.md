@@ -1,4 +1,6 @@
 # !!! This document will be updated to the ESP32 version !!!
+See [the introduction video](https://youtu.be/MvDFJclwr6A) and its description for the latest ESP32 installation. This article can give you ideas on how to add optional external modules, sensors, and real-time clock.
+
 # Hardware Configuration
 Example 4+1  channel  (4 GPIO channels and an optional Shelly 3EM connected relay) configuration runs on ESP8266 based relay board and a real-time clock (optional). With this configuration, you can control for example 12 VDC-controlled AC relays by switching power on and off. Or you can select between pre-programmed temperature levels of a heat pump or a floor heating system by simulating a manual away/home switch. [More about the board at Aliexpress](https://www.aliexpress.com/item/1005003516399175.html)
 
