@@ -12,7 +12,7 @@ InfluxDB is an open-source time series database developed by the company InfluxD
 | Server URL |Server address, e.g. https://europe-west1-1.gcp.cloud2.influxdata.com | 
 | Token| Your new created access token, a long string with | 
 | Org | Your account name (typically email) | 
-| Bucket | **arska** Your newly created bucket name. Could be something else than Arska, but in this case, the example graph definitions must be modified. | 
+| Bucket | **`arska`** . Your newly created bucket name. Could be something else than `arska`, but in this case, the example graph definitions must be modified. | 
 
 - Open  [the dashboard definition file arska_graphs.json](https://raw.githubusercontent.com/Netgalleria/arska-node/main/docs/influxdb/arska_graphs.json), copy content to the clipboard, and past it as a new dashboard _Arska Graphs_.   ( Dashboards / + Create dashboard / Import dashboard / Paste JSON) 
 
