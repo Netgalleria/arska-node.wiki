@@ -10,7 +10,7 @@ InfluxDB is an open-source time series database developed by the company InfluxD
 | Parameter | Description|
 | ------------- |---|
 | Server URL |Server address, e.g. https://europe-west1-1.gcp.cloud2.influxdata.com | 
-| Token| Your new created access token, a long string with | 
+| Token| Your new created access token, very long string| 
 | Org | Your account name (typically email) | 
 | Bucket | **`arska`** . Your newly created bucket name. Could be something else than `arska`, but in this case, the example graph definitions must be modified. | 
 
