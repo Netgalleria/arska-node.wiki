@@ -1,4 +1,4 @@
-# How setup InfluxDB reporting in InfluxData cloud
+# How setup InfluxDB reporting to InfluxData.com cloud
 InfluxDB is an open-source time series database developed by the company InfluxData. With this very brief introduction, you get an idea of how to get started with InfluxData reporting in the InfluxData cloud, which offers free accounts with limited functionality (30 days retention, limited data). You can also use another InfluxDB instance or set up your own InfluxDB service.  
 
 - Go to [InfluxData](https://cloud2.influxdata.com/signup) and sign up for an account for you.
@@ -16,7 +16,21 @@ InfluxDB is an open-source time series database developed by the company InfluxD
 
 - Open  [the dashboard definition file arska_graphs.json](https://raw.githubusercontent.com/Netgalleria/arska-node/main/docs/influxdb/arska_graphs.json), copy content to the clipboard, and past it as a new dashboard _Arska Graphs_.   ( Dashboards / + Create dashboard / Import dashboard / Paste JSON) 
 
-Now you should have the first dashboard with graph panels. Arska updates values once per hour (in the beginning of hours) so it would take a while before you have visible time series.
+Now you should have the first dashboard with graph panels. Arska updates values once per hour (in the beginning an hour) so it would take a while before you have visible time series.
+
+## InfluxDB time series updated by Arska
+
+| measurement | field| time|description |
+|-------------|------|-----|------------|
+| `period_price`|  `price` | middle of the period| day-ahead price of the period |
+| `period_avg`| `sellingWh`| middle of the period | net sales during the period in kWh, negative if net purchase|
+| `period_avg`| `ch1`, `ch2`, ...| middle of the period  | channel utilization, between 0 and 1, 0 indicates that channel has been down whole period, 1 that up | 
+| `sensors`| `sensor1`, `sensor2`, ...| measurement time, in beginning of period| temperature sensor values, if installed | 
+| `sensors`| `uptime` |measurement time, at the beginning of period | debug info tells seconds since the last restart of the device| 
+
+All measurements have a tag `device` that is a unique identifier of the device. So, you can insert measurements to one bucket from multiple devices and separate devices in the queries based on the `device` tag.
+
+
 
 This preliminary article will be updated with more detailed info.
 
