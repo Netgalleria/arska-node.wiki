@@ -17,7 +17,5 @@ Set your price area from the list of available price areas. Some European are di
 Select the nearest available location for 24 hours solar power forecast. Forecasts are currently available only in Finland.
 
 ## InfluxDb Server (optional, under construction)
-InfluxDB is an open-source time-series database where Arska can store history data. The easiest way to start with InfluxDB is maybe to register a free service account on [InfluxData](https://www.influxdata.com/) . 
-
-[See instructions](https://github.com/Netgalleria/arska-node/wiki/InfluxDB-settings)
+InfluxDB is an open-source time-series database where Arska can store history data for reporting and analysis. [See instructions](https://github.com/Netgalleria/arska-node/wiki/InfluxDB-settings)
 
