@@ -11,7 +11,7 @@ Arska is a microcontroller (primarily ESP32) based application for reading energ
 
 ## Hardware
 1. [[Introduction to Arska Hardware - ESP32 and additional modules|Hardware]]
-1. [[Installing and upgrading the software|https://github.com/Netgalleria/arska-node/wiki/Software-Installation]]
+1. [[Installing and upgrading the software|https://github.com/Netgalleria/arska-node/wiki/Software-Installation]], [Installation page](https://iot.netgalleria.fi/arska-install/)
 
 ## Configuring Arska
 1. [[Edit admin setting (Wifi, password, and localization)|https://github.com/Netgalleria/arska-node/wiki/Edit-Admin]]
