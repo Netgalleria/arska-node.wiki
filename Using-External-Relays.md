@@ -14,9 +14,9 @@ This feature is tested with Shelly 3 EM (relay functionality), version v1.12-3EM
 [Shelly Gen 2 supported devices and API](https://shelly-api-docs.shelly.cloud/gen2/). Relay id is a number of connected relay port, starting from 0.
 
 This feature is tested with Shelly Pro 2, version: 0.11.0 . 
-_(Shelly Gen 2 relays support minimal set of Gen 1 functionality, so newer Gen 2 devices seem to work with Gen 1 relay type.)_
+_(Shelly Gen 2 relays support a minimal set of Gen 1 functionality, so newer Gen 2 devices seem to work also with Gen 1 relay type setting.)_
 
 ## Tasmota relays
 Tasmota is an open-source firmware for ESP devices. Relay id is a number of connected relay port, starting from 1.
 
-Tested with a ESP8266 relay board with [Tasmota 12.1.1](https://bit.ly/tasmota).
+Tested with an ESP8266 relay board with [Tasmota 12.1.1](https://bit.ly/tasmota).
