@@ -7,6 +7,8 @@ To define external relay, set relay type, IP address and relay id in the channel
 
 ## Shelly Gen 1 relays
 [Shelly Gen 1 supported devices and API](https://shelly-api-docs.shelly.cloud/gen1/#shelly-family-overview). Relay id is a number of connected relay port, starting from 0.
+<img width="842" alt="image" src="https://user-images.githubusercontent.com/1752838/188109850-5a5f368d-dc06-47f0-a553-d232628acb54.png">
+
 
 This feature is tested with Shelly 3 EM (relay functionality), version v1.12-3EM-gcf4f7c2
 
@@ -18,5 +20,7 @@ _(Shelly Gen 2 relays support a minimal set of Gen 1 functionality, so newer Gen
 
 ## Tasmota relays
 Tasmota is an open-source firmware for ESP devices. Relay id is a number of connected relay port, starting from 1.
+<img width="389" alt="Tasmota module configuration" src="https://user-images.githubusercontent.com/1752838/188110113-95aac233-78ea-4c69-b877-d7060d75e56e.png">
+
 
 Tested with an ESP8266 relay board with [Tasmota 12.1.1](https://bit.ly/tasmota).
