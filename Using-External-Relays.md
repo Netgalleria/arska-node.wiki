@@ -14,6 +14,8 @@ To define external relay, set relay type, IP address, and relay id in the channe
 This feature is tested with Shelly 3 EM (relay functionality), version v1.12-3EM-gcf4f7c2
 
 ## Shelly Gen 2 relays
+<img width="100" alt="Photo from https://shop.shelly.cloud/shelly-pro-2-wifi-smart-home-automation" src="https://user-images.githubusercontent.com/1752838/188111245-2b1d313e-599c-40d1-8705-68475ab9a138.png">
+
 [Shelly Gen 2 supported devices and API](https://shelly-api-docs.shelly.cloud/gen2/). Relay id is a number of connected relay port, starting from 0.
 
 This feature is tested with Shelly Pro 2, version: 0.11.0 . 
