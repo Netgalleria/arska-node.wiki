@@ -6,20 +6,17 @@ From version 0.92 Arska supports external relays in addition to GPIO relays conn
 To define external relay, set relay type, IP address and relay id in the channels definition page.
 
 ## Shelly Gen 1 relays
-1. [Shelly Gen 1 supported devices and API](https://shelly-api-docs.shelly.cloud/gen1/#shelly-family-overview)
-2. Relay id is a number of relay port, starting from 0
+[Shelly Gen 1 supported devices and API](https://shelly-api-docs.shelly.cloud/gen1/#shelly-family-overview). Relay id is a number of connected relay port, starting from 0.
 
 This feature is tested with Shelly 3 EM (relay functionality), version v1.12-3EM-gcf4f7c2
 
 ## Shelly Gen 2 relays
-1. [Shelly Gen 2 supported devices and API](https://shelly-api-docs.shelly.cloud/gen2/). 
-2. Relay id is a number of relay port, starting from 0
+[Shelly Gen 2 supported devices and API](https://shelly-api-docs.shelly.cloud/gen2/). Relay id is a number of connected relay port, starting from 0.
 
 This feature is tested with Shelly Pro 2, version: 0.11.0 . 
 _(Shelly Gen 2 relays support minimal set of Gen 1 functionality, so newer Gen 2 devices seem to work with Gen 1 relay type.)_
 
 ## Tasmota relays
-1. [Shelly Gen 2 supported devices and API](https://shelly-api-docs.shelly.cloud/gen2/)
-2. Relay id is a number of relay port, starting from 1
+Tasmota is an open-source firmware for ESP devices. Relay id is a number of connected relay port, starting from 1.
 
-Tested with [Tasmota 12.1.1](https://bit.ly/tasmota)
+Tested with a ESP8266 relay board with [Tasmota 12.1.1](https://bit.ly/tasmota).
