@@ -3,7 +3,7 @@
 **External relay connectivity is a new feature. Please provide feedback, if you have any findings/issues in your environment.**
 
 From version 0.92 Arska supports external relays in addition to GPIO relays connected to the ESP32 board. 
-To define external relay, set relay type, IP address and relay id in the channels definition page.
+To define external relay, set relay type, IP address, and relay id in the channels definition page. Relay configuration does not support password protection, so use relays only in a properly firewall-protected local network
 
 ## Shelly Gen 1 relays
 [Shelly Gen 1 supported devices and API](https://shelly-api-docs.shelly.cloud/gen1/#shelly-family-overview). Relay id is a number of connected relay port, starting from 0.
