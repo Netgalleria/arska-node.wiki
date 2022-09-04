@@ -20,7 +20,9 @@ Each rule has one or more conditions related to the current values of the **vari
 
 ### Rule conditions
 - Select a variable from the list. If you want to delete an existing condition, select "delete condition".
-- Select comparison operator/function. Numeric variables have operators  =, >, >=, <=, <>. Logical variables have operators "is and "not". All variables have additional functions "defined" and "undefined" show if a variable has a defined value (defined) or not (undefined or null in the variable list).
+- Select comparison operator/function. Numeric variables have operators  =, >, >=, <=, <>. 
+- Logical variables have operators "is and "not". 
+- All variables (from version 0.92) have additional functions "defined" and "undefined" show if a variable has a defined value (defined) or not (undefined or null in the variable list).
 - Enter a constant value for comparison(numeric variable)
 - The button "+" adds a new condition.
 
