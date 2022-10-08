@@ -10,6 +10,8 @@ This document shows how low-voltage (24 VDC and below in this case) wiring (powe
 
 
 ## Wiring the board and modules
+![LilyGo Relay- Arska 24VDC wiring drawio](https://user-images.githubusercontent.com/1752838/194699499-ac56464d-da16-4a74-a724-736955ed0f5e.png)
+
 ![LilyGo Relay- Arska 24VDC wiring](https://user-images.githubusercontent.com/1752838/191097727-a67e22ef-5ff0-460a-baa4-25f5dd163181.png)
 
 
