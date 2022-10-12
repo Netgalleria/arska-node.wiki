@@ -10,9 +10,12 @@ This document shows how low-voltage (24 VDC and below in this case) wiring (powe
 
 
 ## Wiring the board and modules
-![LilyGo Relay- Arska 24VDC wiring drawio](https://user-images.githubusercontent.com/1752838/194699499-ac56464d-da16-4a74-a724-736955ed0f5e.png)
+![LilyGo Relay- Arska 24VDC wiring drawio (1)](https://user-images.githubusercontent.com/1752838/195428418-837e37bf-7de3-4d01-a5ac-91df0f2811de.png)
 
-![LilyGo Relay- Arska 24VDC wiring](https://user-images.githubusercontent.com/1752838/191097727-a67e22ef-5ff0-460a-baa4-25f5dd163181.png)
+- Relay 1 has device 1 connected to a NO and COM terminals. If the relay does not get input voltage, the external relay is open and the dev 1 is not energized.
+- Relay 2 has a device connected to an NC and COM terminals. This is **failsafe wiring** i.e. even if the relay does not get input voltage, the external relay is closed and device 2 is energized. 
+- Relay 3 is connected to the dry contact of device 3 (NO+COM). In GPIO mode (relay type) the circuit is open when channel 3 is down and closed when it is up. In Inversed GPIO mode the circuit is open when channel 3 is up and open if it is down. Inversed GPIO mode is **failsafe** i.e. the circuit is closed when the channel is up as well as when the microcontroller is not energized (or faulty).
+- Relay 4 is connected to the dry contact of device 4 (NC+COM). In GPIO mode the circuit is closed when channel 4 is down and open if it is up. Inversed GPIO mode is **failsafe** i.e. the circuit is closed when the channel is up as well as when the microcontroller is not energized (or faulty).
 
 
 ## Components and Tools used in this sample configuration
