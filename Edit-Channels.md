@@ -9,8 +9,16 @@ Each rule has one or more conditions related to the current values of the **vari
 
 ## Channel attributes
 - **Id** - Short label of the channel, e.g., "CARCHARGE"
-- **Minimum uptime** - Minimum uptime is the shortest duration to keep the channel up, even if conditions are changed. Giving long minimum uptime can give the channel more uptime (better "priority") than another channel with a shorter minimum uptime, even if they both depend on the same volatile parameter. For example, if 2 channels are up only if there is extra production (net sales), a channel with longer minimum uptime gets more cumulative uptime, because it stays longer up (on the average) when local consumption exceeds local production (net purchase)  
-- **Type** - Channel type, currently GPIO (internal relay module), and Shelly (Shelly 3EM relay port) are supported. Channels with **Undefined** type are not shown on the dashboard or processed.
+- **Minimum uptime** - Minimum uptime is the shortest duration to keep the channel up, even if conditions are changed. Giving long minimum uptime can give the channel more uptime (better "priority") than another channel with a shorter minimum uptime, even if they both depend on the same volatile parameter. For example, if 2 channels are up only if there is extra production (net sales), a channel with longer minimum uptime gets more cumulative uptime, because it stays longer up (on average) when local consumption exceeds local production (net purchase)  
+- **Type** - Relay type: 
+   * **GPIO** , internal GPIO relay module
+   * **Shelly Gen 1**, [Shelly Gen 1](https://shelly-api-docs.shelly.cloud/gen1/#shelly-family-overview) external WiFi relays 
+   * **Shelly Gen 2**, [Shelly Gen 2](https://shelly-api-docs.shelly.cloud/gen2/) external WiFi relays 
+   * **Tasmota**, open source Tasmota external WiFi relays 
+   * **GPIO, inversed**, internal GPIO relay module with inversed output. Can be used for failsafe setup.
+   * **Undefined type** is not shown on the dashboard or processed.
+   * Read more about [connecting GPIO relays](https://github.com/Netgalleria/arska-node/wiki/Hardware-configuration-for-LILYGO-TTGO-ESP32-4-channel-relay-board) and [external WiFI-relays](https://github.com/Netgalleria/arska-node/wiki/Using-External-Relays)
+
 - **Rule mode** 
    * Rule mode **Template**: Select a predefined rule template for the channel and enter template parameters. 
    * Rule mode **Advanced**: Enter rules and conditions freely. You can use an earlier selected template as a skeleton.
