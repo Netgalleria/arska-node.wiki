@@ -15,7 +15,7 @@ Each rule has one or more conditions related to the current values of the **vari
    * **Shelly Gen 1**, [Shelly Gen 1](https://shelly-api-docs.shelly.cloud/gen1/#shelly-family-overview) external WiFi relays 
    * **Shelly Gen 2**, [Shelly Gen 2](https://shelly-api-docs.shelly.cloud/gen2/) external WiFi relays 
    * **Tasmota**, open source Tasmota external WiFi relays 
-   * **GPIO, inversed**, internal GPIO relay module with inversed output. Can be used for failsafe setup.
+   * **GPIO, inversed**, internal GPIO relay module with inversed output. Can be used for example in failsafe setups.
    * **Undefined type** is not shown on the dashboard or processed.
    * Read more about [connecting GPIO relays](https://github.com/Netgalleria/arska-node/wiki/Hardware-configuration-for-LILYGO-TTGO-ESP32-4-channel-relay-board) and [external WiFI-relays](https://github.com/Netgalleria/arska-node/wiki/Using-External-Relays)
 
