@@ -8,7 +8,7 @@ Day-ahead price data is fetched from [transparency.entsoe.eu](https://transparen
 
 To read data from Entso-E transparency API you need a free API key. To get a key:
 1. Register first on the [ENTSO-E transparency platform](https://transparency.entsoe.eu/homepageLogin)
-2. Request an API key by sending an email to [transparency@entsoe.eu (press this link)](mailto:transparency@entsoe.eu?subject=Restful%20API%20access&body=Hi,%0AI%20have%20registered%20to%20ENTSO-E%20transparency%20platform%20with%20the%20email%20address:%20MYEMAIL@GMAIL.COM.%0ACould%20you%20send%20meAPI%20key,%20please.%0A.Best%20regards,%0A) with **“Restful API access”** in the subject line. In the email, state your registered email address. You will receive an email when you have been provided with the API key. Enter the new API key to the field "EntsoE API key". If you control multiple devices you can use the same key on all devices.
+2. Request an API key by sending an email to [transparency@entsoe.eu (press this link)](mailto:transparency@entsoe.eu?subject=Restful+API+access&to=transparency@entsoe.eu&body=Hi,%0AI+have+registered+to+ENTSO-E+transparency+platform+with+the+email+address:+MYEMAIL@GMAIL.COM.%0ACould+you+send+me+an+API+key,+please.%0A%0ABest+regards,%0A) with **“Restful API access”** in the subject line. In the email, state your registered email address. You will receive an email when you have been provided with the API key. Enter the new API key to the field "EntsoE API key". If you control multiple devices you can use the same key on all devices.
 
 ### Price area
 Set your price area from the list of available price areas. Some European are divided into multiple price areas.
