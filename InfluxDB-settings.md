@@ -3,9 +3,14 @@ InfluxDB is an open-source time series database developed by the company InfluxD
 
 - Go to [InfluxData](https://cloud2.influxdata.com/signup) and sign up for an account for you.
 - Login with your new account
-- Create a new bucket named **arska** (Buckets / + Create bucket)
-- Create a new API token that has full access to the newly created bucket **arska** (API tokens / Generate API token). Copy the API token to the clipboard / save it to a file and then to Arska settings.
-- Go to `InfluxDb Server` section at the end of Arska services definition page. Fill in all four parameters:
+- Add a new Arska on _template Dashboards / Create a dashboard / Add a template_ from URL `https://raw.githubusercontent.com/Netgalleria/arska-node/devel/docs/influxdb/arska.yml`  This creates a new bucket (database) named **arska** and a dashboard **Arska Graphs** for the graphs.
+<img width="905" alt="image" src="https://user-images.githubusercontent.com/1752838/204093442-265f429d-0e35-4f52-a47a-151ba2429798.png">
+
+- Create a new API token that has full access (read & write) to the newly created bucket **arska** (API tokens / Generate API token). Copy the API token to the clipboard / save it to a file and then to Arska settings.
+<img width="632" alt="image" src="https://user-images.githubusercontent.com/1752838/204093696-70886e92-8a06-4a67-854c-e450b076ab81.png">
+
+### Set InfluxDB parameters to Arska
+- Go to `InfluxDb Server` section at the end of the Arska services definition page. Fill in all four parameters:
 
 
 | Parameter | Description|
@@ -17,7 +22,6 @@ InfluxDB is an open-source time series database developed by the company InfluxD
 
 ![Get account/organization name and serverl url from the Settings page.](https://user-images.githubusercontent.com/1752838/204087595-f148f388-0d24-432f-8478-21e9ad6fbcd7.png)
 
-- Open  [the dashboard definition file arska_graphs.json](https://raw.githubusercontent.com/Netgalleria/arska-node/main/docs/influxdb/arska_graphs.json), copy content to the clipboard, and past it as a new dashboard _Arska Graphs_.   ( Dashboards / + Create dashboard / Import dashboard / Paste JSON) 
 
 Now you should have the first dashboard with graph panels. Arska updates values once per hour (in the beginning an hour) so it would take a while before you have visible time series.
 
