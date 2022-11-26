@@ -3,7 +3,7 @@ InfluxDB is an open-source time series database developed by the company InfluxD
 
 - Go to [InfluxData](https://cloud2.influxdata.com/signup) and sign up for an account for you.
 - Login with your new account
-- Add a new Arska on _template Dashboards / Create a dashboard / Add a template_ from URL `https://raw.githubusercontent.com/Netgalleria/arska-node/devel/docs/influxdb/arska.yml`  This creates a new bucket (database) named **arska** and a dashboard **Arska Graphs** for the graphs.
+- Add a new Arska on _template Dashboards / Create a dashboard / Add a template_ from URL `https://raw.githubusercontent.com/Netgalleria/arska-node/devel/docs/influxdb/arska.yml`, `Lookup template`; `Install template`. This creates a new bucket (database) named **arska** and a dashboard **Arska Graphs** for the graphs.
 <img width="905" alt="image" src="https://user-images.githubusercontent.com/1752838/204093442-265f429d-0e35-4f52-a47a-151ba2429798.png">
 
 **Adding a template with bucket and dashboard settings**
