@@ -25,7 +25,7 @@ InfluxDB is an open-source time series database developed by the company InfluxD
 | Bucket | **`arska`** . Your newly created bucket name.| 
 
 ![Get account/organization name and serverl url from the Settings page.](https://user-images.githubusercontent.com/1752838/204087595-f148f388-0d24-432f-8478-21e9ad6fbcd7.png)
-**Get account/organization name and serverl url from the Settings page.**
+**Get account/organization name and serverl url from the Oragization Settings page.**
 
 <img width="669" alt="image" src="https://user-images.githubusercontent.com/1752838/204094430-ad8ed4d4-5ea4-43a1-8f2a-aa377a8c3fde.png">
 
