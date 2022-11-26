@@ -7,12 +7,15 @@ InfluxDB is an open-source time series database developed by the company InfluxD
 - Create a new API token that has full access to the newly created bucket **arska** (API tokens / Generate API token). Copy the API token to the clipboard / save it to a file and then to Arska settings.
 - Go to `InfluxDb Server` section at the end of Arska services definition page. Fill in all four parameters:
 
+
 | Parameter | Description|
 | ------------- |---|
 | Server URL |Server address, e.g. https://europe-west1-1.gcp.cloud2.influxdata.com, check from the organization settings, should be the same with beginning of the url in your browser | 
 | Token| Your newly created access token, very long string| 
 | Org | Your account name (typically email) | 
 | Bucket | **`arska`** . Your newly created bucket name. Could be something else than `arska`, but in this case, the example graph definitions must be modified. | 
+
+![Get account/organization name and serverl url from the Settings page.](https://user-images.githubusercontent.com/1752838/204087595-f148f388-0d24-432f-8478-21e9ad6fbcd7.png)
 
 - Open  [the dashboard definition file arska_graphs.json](https://raw.githubusercontent.com/Netgalleria/arska-node/main/docs/influxdb/arska_graphs.json), copy content to the clipboard, and past it as a new dashboard _Arska Graphs_.   ( Dashboards / + Create dashboard / Import dashboard / Paste JSON) 
 
