@@ -2,7 +2,7 @@
 See [the introduction video](https://youtu.be/MvDFJclwr6A) and its description. 
 
 # Hardware Configuration
-With standard configuration, you can control 6 channels:  4 channels connected to integrated GPIO relays and 2 optional wifi relays (Shelly or Tasmota).  With this configuration, you can control for example 12 VDC-controlled AC relays by switching power on and off or you can select between the pre-programmed temperature levels of a heat pump or a floor heating system by simulating a manual away/home switch. 
+With standard configuration, you can control max 6 channels, controlling integrated or wifi-connected relays (Shelly or Tasmota).  In this example, the board supports 4 GPIO relays.  With this configuration, you can control for example 12 VDC-controlled AC relays by switching power on and off or you can select between the pre-programmed temperature levels of a heat pump or a floor heating system by simulating a manual away/home switch. 
 
 ![lilygo-junction-box](https://user-images.githubusercontent.com/1752838/191096612-b3b9b3fa-6916-463a-9157-74ef50390943.jpg)
 
