@@ -25,20 +25,13 @@ Shelly 3EM 3 Phase Energy Meter and Contactor Control, Image: https://shop.shell
 
 ![HWE-P1-G1-AIdon](https://user-images.githubusercontent.com/1752838/216784865-327bdf1a-fc29-467c-bf63-25b187139dd5.jpg)
 
-### Shelly 3EM configuration
-
-* Set NTP time server, e.g. time.google.com
-* Set password (RESTRICT LOGIN)
-*
+### HWE-P1-G1
+Install the meter according to the manufacturer's [instructions](https://helpdesk.homewizard.com/en/articles/5936058-how-to-install-the-wi-fi-p1-meter). You may need to use an additional external power source before the device software is updated to the latest version.
 
 
-
-
-https://www.homewizard.com/shop/wi-fi-p1-meter/
 ### Arska configuration
 * Energy Meter: ´HAN P1 telegram´
-* Host: ´admin:password@192.168.1.2´ (IP address of Shelly installed), if you do not use a password (not recommended) enter the IP address of Shelly only.
-* Port: 80
+* Host: ´192.168.1.2´ (IP address of the HWE-P1-G1 device. Check from your wifi router.)
 
 ## SMA Inverter with Modbus TCP interface
 To read production data from an SMA inverter and Arska should be connected (WLAN recommended or Wifi). Arska reads production data with Modbus TCP from Ethernet or Wifi of the inverter:
