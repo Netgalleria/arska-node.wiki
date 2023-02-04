@@ -1,6 +1,7 @@
-# Energy Meter and Inverter configuration Shelly 3EM, SMA Modbus, Fronius Solar API
+# Energy Meter and Inverter configuration Shelly 3EM, HAN P1 SMA Modbus, Fronius Solar API
+Arska can read imported and exported energy information from a smart meter. Shelly 3EM and HomeWizard Wi-Fi P1 Meter (HWE-P1-G1) are currently supported. 
 ## Imported and exported energy metrics from Shelly 3EM
-Arska reads consumed and sold energy information from the meter (HTTP query) and calculates net consumption for the current period.  To read grid data from Shelly 3EM energy meter it should be connected to the local wifi. More information you can find in Shelly's documentation. Leave installation of the meter to the main current to certified electrician professionals. 
+ Shelly 3EM is a separate energy monitor metering you exported and imported energy. To read grid data from Shelly 3EM energy meter it should be connected to the local wifi. More information you can find in Shelly's documentation. Leave installation of the meter to the main current to certified electrician professionals. 
 
 Check that Shelly gets a fixed IP address. Use Shelly configuration or get a fixed IP address from your wifi router. 
 
@@ -16,6 +17,27 @@ Shelly 3EM 3 Phase Energy Meter and Contactor Control, Image: https://shop.shell
 ### Arska configuration
 * Energy Meter: ´Shelly 3EM´
 * Host: ´admin:password@192.168.1.2´ (use password and IP address of Shelly installed), if you do not use a password (not recommended) enter the IP address of Shelly only.
+* Port: 80
+
+## Imported and exported energy metrics from a smart meter with HAN P1 port
+
+[HomeWizard Wi-Fi P1 Meter (HWE-P1-G1)](https://www.homewizard.com/shop/wi-fi-p1-meter/) is a wifi-enabled connector module plugged into a modern smart energy meter (installed by your grid company) with a compatible P1 port. Tested with Aidon 7534 (Helen Sähköverkko), HWE-P1-G1 firmware version 4.14.
+
+![HWE-P1-G1-AIdon](https://user-images.githubusercontent.com/1752838/216784865-327bdf1a-fc29-467c-bf63-25b187139dd5.jpg)
+
+### Shelly 3EM configuration
+
+* Set NTP time server, e.g. time.google.com
+* Set password (RESTRICT LOGIN)
+*
+
+
+
+
+https://www.homewizard.com/shop/wi-fi-p1-meter/
+### Arska configuration
+* Energy Meter: ´HAN P1 telegram´
+* Host: ´admin:password@192.168.1.2´ (IP address of Shelly installed), if you do not use a password (not recommended) enter the IP address of Shelly only.
 * Port: 80
 
 ## SMA Inverter with Modbus TCP interface
