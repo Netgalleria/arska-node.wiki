@@ -21,12 +21,15 @@ Shelly 3EM 3 Phase Energy Meter and Contactor Control, Image: https://shop.shell
 
 ## Imported and exported energy metrics from a smart meter with HAN P1 port
 
-[HomeWizard Wi-Fi P1 Meter (HWE-P1-G1)](https://www.homewizard.com/shop/wi-fi-p1-meter/) is a wifi-enabled connector module plugged into a modern smart energy meter (installed by your grid company) with a compatible P1 port. Tested with Aidon 7534 (Helen Sähköverkko), HWE-P1-G1 firmware version 4.14.
+[HomeWizard Wi-Fi P1 Meter (HWE-P1-G1)](https://www.homewizard.com/shop/wi-fi-p1-meter/) is a wifi-enabled connector module plugged into a modern smart energy meter (installed by your grid company) with a compatible P1 port. Tested with Aidon 7534 (Helen Sähköverkko), HWE-P1-G1 firmware version 4.14. More infomation by Helen Sähköverkko: 
+* [EN - RJ12 HAN Interface Feature Description](https://www.helensahkoverkko.fi/globalassets/hsv/dokumentit/aidonfd_-rj12_han-liitin.pdf) 
+* [FI - Helen RJ12 HAN-rajapinta - Toiminnallinen kuvaus](https://www.helensahkoverkko.fi/globalassets/hsv/dokumentit/aidon-rj12-han-fin.pdf)
 
 ![HWE-P1-G1-AIdon](https://user-images.githubusercontent.com/1752838/216784865-327bdf1a-fc29-467c-bf63-25b187139dd5.jpg)
 
 ### HWE-P1-G1
 Install the meter according to the manufacturer's [instructions](https://helpdesk.homewizard.com/en/articles/5936058-how-to-install-the-wi-fi-p1-meter). You may need to use an additional external power source before the device software is updated to the latest version.
+
 
 
 ### Arska configuration
