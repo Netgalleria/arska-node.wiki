@@ -1,3 +1,4 @@
+
 # Edit Channel configuration
 ## Channel rules and conditions
 The channel rules and conditions define whether the channel is up or down. The channels are controlling electric loads - typically indirectly - by switching relays on or off depending on the channel values. Currently, a channel can control load with an internal relay, called GPIO relay or a relay port in the Shelly 3EM energy meter.
