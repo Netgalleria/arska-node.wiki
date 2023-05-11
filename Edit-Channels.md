@@ -4,9 +4,15 @@ The channel rules and conditions define whether the channel is up or down. The c
 
 For each channel, the system checks periodically - by default once in a minute - whether the channel should be up or down. It checks the rules in order starting from the first rule and continues until it finds a matching rule or there are no more rules for the channel. If a matching rule is found, the **target state** of the rule defines whether the channel should be up or down. If there are no matching rules the channel will be down.
 
+<img width="870" alt="image" src="https://github.com/Netgalleria/arska-node/assets/1752838/c7413cc9-d061-4a59-9a04-c620df741883">
+
 Each rule has one or more conditions related to the current values of the **variables**. Variable values are generated based on price information, date and time, solar forecast, and measured energy and sensor (if attached) values. There are numeric and logical variables. The numeric variables are checked against constant values (e.g., price < 15 ). Logical variables are checked if they are true or not true (e.g., not day). By checking the box "Show variable details" at the top of the page you will get current variable values. 
 
-<img width="870" alt="image" src="https://github.com/Netgalleria/arska-node/assets/1752838/c7413cc9-d061-4a59-9a04-c620df741883">
+
+<img width="870" alt="image" src="https://github.com/Netgalleria/arska-node/assets/1752838/28659d8f-10dd-431d-97b3-ab0512146afa">
+<br>
+Press 💾 Save to save channel and channel rule settings.
+
 
 ## Channel attributes
 ### Basic settings
