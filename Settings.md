@@ -1,4 +1,5 @@
-# Admin configuration
+# Settings
+## Price data
 ## WiFi settings
 Change WiFi network and password here. You can refresh the list of wifi networks with the action “Rescan WiFis” on the bottom of the admin page.
 
@@ -11,12 +12,8 @@ Change time zone and language. The program is mainly showing English texts regar
 The save button saves the new settings and restarts the controller if needed.  
 
 ## Maintenance actions
-Maintenance actions are special tasks used in configuration and troubleshooting.
--  Sync with workstation time - used only if your device does not have an internet connection to sync to the internal clock. A real-time clock module is required.  
-- Rescan WiFis - Scans list of available WiFi networks. Use it if you are setting up a new Wifi network.
+Maintenance actions are special tasks used in configuration and troubleshooting.  
 - Scan sensors - Scans available temperature sensors. Use it after adding or removing sensors.
-- Firmware update mode - Start controller in update mode.
-- Test GPIO - Test the functionality of the connected relays one by one (diagnostics).
 - Restart - Restart the controller.
 - Reset settings - Clean all settings and start with default settings.
 
