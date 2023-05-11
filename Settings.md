@@ -1,23 +1,76 @@
 # Settings
 ## Price data
-## WiFi settings
-Change WiFi network and password here. You can refresh the list of wifi networks with the action “Rescan WiFis” on the bottom of the admin page.
+### Entso-E API key for price data
+Day-ahead price data is fetched from [transparency.entsoe.eu](https://transparency.entsoe.eu/), a service operated by Entso-E. Entso-E is an association of European association grid operators.
 
-## Admin access
-Change default password **arska** (user id is **admin**) here to your own secret password. Until you have done it, the admin page is automatically opened with the warning.
+To read data from Entso-E transparency API you need a free API key. To get a key:
+1. Register first on the [ENTSO-E transparency platform](https://transparency.entsoe.eu/homepageLogin)
+2. Request an API key by sending an email to [transparency@entsoe.eu (press this link)](mailto:transparency@entsoe.eu?subject=Restful+API+access&to=transparency@entsoe.eu&body=Hi,%0AI+have+registered+to+ENTSO-E+transparency+platform+with+the+email+address:+MYEMAIL@GMAIL.COM.%0ACould+you+send+me+an+API+key,+please.%0A%0ABest+regards,%0A) with **“Restful API access”** in the subject line. In the email, state your registered email address. You will receive an email when you have been provided with the API key. Enter the new API key to the field "EntsoE API key". If you control multiple devices you can use the same key on all devices.
 
-## Localization
+### Area code
+Set your price area from the list of available price areas. Some European are divided into multiple price areas.
+
+## Energy Forecast
+### Forecast location
+Select the nearest available location for 24 hours solar power forecast. Forecasts are currently available only in Finland.
+### Panel peak power (W)
+Panel peak power in watts to scale solar forecast from Finnish Meteorological Institute.
+### Daytime baseload (W)
+Estimated daytime baseload (consumption) in watts. This used to estimate solar "overproduction".
+
+## Grid Energy Metering 
+Optional grid metering helps in optimising the use of self-produced electricity. Requires installed metering device.
+### Energy Meter Type
+Meter type: Shelly 3 EM, HAN P1 Telegram (WiFi)
+### Energy Meter IP Address
+IP address of the meter
+### Energy Meter IP Port
+Typically 80 for Shelly 3 EM and HAN P1 Telegram
+### Energy Meter Password
+Optional password of the energy meter.
+
+Read [[about energy meter configuration|Edit Energy Meter]]
+
+## Energy Production Metering
+Optional production metering reads your solar inverter.
+### Inverter Type
+Some SMA and Fronius models supported.
+### Inverter IP Address
+IP address of the inverter
+### Inverter IP Port
+Typically 80 for Fronius, and 503 for SMA
+### Inverter IP ID
+Typically 3 for SMA ModBus.
+
+## InfluxDb Server 
+Define optional server for history time series reporting and analysis.
+InfluxDB is an open-source time-series database where Arska can store history data for reporting and analysis. [See instructions](https://github.com/Netgalleria/arska-node/wiki/InfluxDB-settings)
+
+## Localisation
 Change time zone and language. The program is mainly showing English texts regardless of your choice but there are some Finnish instructions on the channel templates. 
 
-The save button saves the new settings and restarts the controller if needed.  
+## Network
+Change WiFi network and password here. Refresh the list of wifi networks with 🔁 button. 
 
-## Maintenance actions
+Change default password **arska** (user id is **admin**) here to your own secret password. Until you have done it, the admin page is automatically opened with the warning. To change admin password type in in the both fields.  Please note that this is only an additional protection for your Arska device. Protect your local network with a proper router firewall and other appropriate measures.
+
+## System administration
+Backup and restore
+### Backup configuration
+Download current settings to a file. **Take a backup always before system update.**
+### Restore configuration 
+Upload settings from a file on your computer. Could be used e.g. if settings are cleared in a system update.
+
+### System Update
+- 🔁 Gets available software version (can take a while).
+- Select version you want to update to from the list.
+- Press "Upgrade" button on right to start.
+ 
+### Advanced settings
 Maintenance actions are special tasks used in configuration and troubleshooting.  
 - Scan sensors - Scans available temperature sensors. Use it after adding or removing sensors.
 - Restart - Restart the controller.
 - Reset settings - Clean all settings and start with default settings.
 
-Backup and restore
-- Backup configuration - download current settings to a file
-- Restore configuration - upload settings from a file on your computer.
+
 
