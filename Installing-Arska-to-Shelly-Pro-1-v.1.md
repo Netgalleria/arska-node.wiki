@@ -13,7 +13,7 @@
 
 * The USB adapter I always used was not able to supply enough power for Arska to operate, but the device restarted as soon as the Wi-Fi was turned on by Arska. For this reason, I connected the device to a separate 12V DC power source for test use. Some Shelly versions probably do not support 12 V power input.  Arska does not support Shelly ethernet port (RJ45).
 
-* Tindie.com has [VoltLink](https://www.tindie.com/products/voltlog/voltlink-cp2102n-usb-serial-adapter-programmer/) adapters for Shelly programming for sale. Next batch should arrive in June 2023. I haven't tested that adapter yet. If it works, it's easier to buy than to do it yourself.
+* Tindie.com has [VoltLink](https://www.tindie.com/products/voltlog/voltlink-cp2102n-usb-serial-adapter-programmer/) adapters for Shelly programming for sale. A new batch arrived to the supplier May 29 2023. I haven't tested that adapter yet. If it works, it's easier to buy than to do it yourself.
 
 * Before upload, I backed up Shelly's program from the device to my computer. Recovery seemed to work too.
 ```
