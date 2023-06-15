@@ -17,7 +17,7 @@ esptool.py --port /dev/cu.usbserial-A50285BI --baud 115200 write_flash 0 shelly1
 ### Flashing with Voltlink Adapter - easier way
 ![VoltlinkShellyPro](https://github.com/Netgalleria/arska-node/assets/1752838/ce52bb86-771f-4ed6-8641-77703690089b)
 
-Connecting with [VoltLink serial adapter programmer](https://www.tindie.com/products/voltlog/voltlink-cp2102n-usb-serial-adapter-programmer/) with an custom 6 pin Shelly programming adapter was really straightforward. You just connect 6 pins correctly (GND on the top, check from the ESPHome link) and it goes automatically to flashing mode (tested with esptool/PlatformIO). The adapter does not supply 12V but it can supply enough current (3.3V) to run wi-fi and pull the relay.
+Connecting with [VoltLink serial adapter programmer](https://www.tindie.com/products/voltlog/voltlink-cp2102n-usb-serial-adapter-programmer/) with an custom 6 pin Shelly programming adapter (add it to your order from Tindie) was really straightforward. You just connect 6 pin header correctly (GND on the top in this case, check from the ESPHome link) and it goes automatically to flashing mode (tested with esptool/PlatformIO). The adapter does not supply 12V but it can supply enough current (3.3V) for wi-fi and the relay.
 
 ### Flashing with DIY connectors - hard way
 ![DIYflashShellyPro](https://github.com/Netgalleria/arska-node/assets/1752838/4e9d7a99-efe7-40b9-8fda-c502212b1448)
