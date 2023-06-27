@@ -10,7 +10,7 @@
 #backup, —port parameters depends you computer OS, adapter etc
 esptool.py --port /dev/port_id --baud 115200 read_flash 0 0x800000 shelly1probackup.bin
 #recovery
-esptool.py --port /dev/cu.usbserial-A50285BI --baud 115200 write_flash 0 shelly1probackup.bin
+esptool.py --port /dev/port_id --baud 115200 write_flash 0 shelly1probackup.bin
 ```
 
 
