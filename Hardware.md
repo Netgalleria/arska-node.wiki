@@ -14,6 +14,8 @@ Tested boards with integrated relay modules
 *  [ESP32 Wroom based 4 channel relay board, Aliexpress](https://www.aliexpress.com/item/1005004191437968.html) **esp32wroom-4ch-a**. This MCU has no USB port, so you need a USB-to-TTL converter for data upload.  Before the first upload, you must solder a 6-pin header connector to the MCU.  And then connect 4 pins to the converter and pins IO0 and GND are connected when you upload software, but disconnected during normal use. 
 ## Supported external relays (since version 0.92)
 - [Shelly Gen 1 relays](https://shelly-api-docs.shelly.cloud/gen1/#shelly-family-overview)
+- [Shelly Gen 2 relays](https://shelly-api-docs.shelly.cloud/gen2/)
+- Tasmota Wifi relays
 ## Supported optional modules
 ### Temperature sensor DS18B20
 - DS18B20 waterproof temperature sensor, [Aliexpress](https://www.aliexpress.com/item/4000550061662.html)
