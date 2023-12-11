@@ -24,7 +24,7 @@ Shelly 3EM 3 Phase Energy Meter and Contactor Control, Image: https://shop.shell
 
 ### Wired HAN P1 adapter 
 You can get HAN P1 adapter from [Robomaa Oy](https://robomaa.fi). The adapter includes cables for Energy meter (RJ12 connection) and Olimex boards (UEXT)
-![285ddfd4-8957-4a96-906d-039461208df3](https://github.com/Netgalleria/arska-node/assets/1752838/d63083c9-f0ed-467a-9910-18b93a5de3d7)
+![285ddfd4-8957-4a96-906d-039461208df3](https://github.com/Netgalleria/arska-node/assets/1752838/490af2c2-8109-46f8-8e86-5c5cf2b68c8a)
 
 
 ### Arska configuration
