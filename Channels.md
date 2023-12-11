@@ -45,7 +45,7 @@ Press 💾 Save to save channel and channel rule settings.
 
 ### Rule conditions
 - Select a variable from the list. If you want to delete an existing condition, select "delete condition".
-- Select comparison operator/function. Numeric variables have operators  =, >, >=, <=, <>. 
+- Select comparison operator/function. All numeric variables have operators  =, >, >=, <=, <>. Some variables (block id, hour, weekday, month) have also "select" operator  to select one or more values (from version 1.1).
 - Logical variables have operators "is and "not". 
 - All variables have additional functions "defined" and "undefined" show if a variable has a defined value (defined) or not (undefined or null in the variable list).
 - Enter a constant value for comparison(numeric variable)
