@@ -17,7 +17,7 @@ Arska is a microcontroller (primarily ESP32) based application for reading energ
 
 ## Configuring Arska
 1. [[Edit admin setting (Wifi, password, and localization)|https://github.com/Netgalleria/arska-node/wiki/Edit-Admin]]
-1. [[Edit input and output data services|https://github.com/Netgalleria/arska-node/wiki/Edit-Services]]
+1. [[Editing Settings|https://github.com/Netgalleria/arska-node/wiki/Settings]]
 1. [[Edit energy meter parameters|https://github.com/Netgalleria/arska-node/wiki/Energy-Meter-configuration]]
 1. [[Edit channel logic rules|https://github.com/Netgalleria/arska-node/wiki/Channels]]
 1. [[Connecting to WiFi created by Arska to fix WiFi settings|https://github.com/Netgalleria/arska-node/wiki/Connecting-to-temporary-configuration-WiFi]]
