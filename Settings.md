@@ -28,7 +28,7 @@ Typically 80 for Shelly 3 EM and HAN P1 Telegram
 ### Energy Meter Password
 Optional password of the energy meter.
 
-Read [[about energy meter configuration|Edit Energy Meter]]
+Read [[about energy meter configuration|Energy-Meter-configuration]]
 
 ## Energy Production Metering
 Optional production metering reads your solar inverter.
