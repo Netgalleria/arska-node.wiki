@@ -41,6 +41,18 @@ Typically 80 for Fronius, and 503 for SMA
 ### Inverter IP ID
 Typically 3 for SMA ModBus.
 
+## Load Management
+Load management available is from version 1.1. 
+### Load manager active
+### Phase Count
+Choose how many phases there are in your electricity connection, 1 or 3
+### Max Phase Current (A)
+Maximum allowed current per phase, e.g. 25 if the main fuses are 25A.
+
+### Re-switch wait time (minutes)
+How long time system wait before re-switching loads after overload.
+
+
 ## InfluxDb Server 
 Define optional server for history time series reporting and analysis.
 InfluxDB is an open-source time-series database where Arska can store history data for reporting and analysis. [See instructions](https://github.com/Netgalleria/arska-node/wiki/InfluxDB-settings)
