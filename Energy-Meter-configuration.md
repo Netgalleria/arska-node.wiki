@@ -23,7 +23,9 @@ Shelly 3EM 3 Phase Energy Meter and Contactor Control, Image: https://shop.shell
 ## Imported and exported energy metrics from a smart meter with HAN P1 port - direct connection with an adapter
 
 ### Wired HAN P1 adapter 
-Youu can get HAN P1 adapter from [Robomaa Oy](https://robomaa.fi). 
+You can get HAN P1 adapter from [Robomaa Oy](https://robomaa.fi). The adapter includes cables for Energy meter (RJ12 connection) and Olimex boards (UEXT)
+![285ddfd4-8957-4a96-906d-039461208df3](https://github.com/Netgalleria/arska-node/assets/1752838/d63083c9-f0ed-467a-9910-18b93a5de3d7)
+
 
 ### Arska configuration
 * Energy Meter: ´HAN P1 wired´
