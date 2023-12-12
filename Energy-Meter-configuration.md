@@ -11,7 +11,7 @@ A direct connection to the energy meter via the adapter enables almost real-time
 The serial adapter package includes cables for a energy meter with a HAN P1 port (RJ12 connection) and ESP32 boards (Olimex) with an UEXT interface. If your ESP32 device is not equipped with UEXT interface you can connect your MCU to the adapter with 3 wires: RXD, 3.3V and GND. You can buy an adapter from [Robomaa Oy](https://robomaa.fi).
 
 ### Arska configuration
-* Energy Meter: `HAN P1 wired`
+* Energy Meter: `HAN P1 Serial`
 * GPIO (RXD): `36` (GPIO number of connected io pin. Depends on your hardware, e.g. 36 for Olimex boards with UEXT connection.)
 
 
