@@ -49,6 +49,6 @@ Install the meter according to the manufacturer's [instructions](https://helpdes
 
 
 ### Arska configuration
-* Energy Meter: `HAN P1 telegram`
+* Energy Meter: `HAN P1 Proxy`
 * Host: `192.168.1.2` (IP address of the HWE-P1-G1 device. Check from your wifi router.)
 
