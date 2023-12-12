@@ -20,7 +20,7 @@ Estimated daytime baseload (consumption) in watts. This used to estimate solar "
 ## Grid Energy Metering 
 Optional grid metering helps in optimising the use of self-produced electricity. Requires installed metering device.
 ### Energy Meter Type
-Meter type: Shelly 3 EM, HAN P1 Telegram (WiFi)
+Meter type: Shelly 3 EM, HAN P1 Serial, HAN P1 Telegram (WiFi)
 ### Energy Meter IP Address
 IP address of the meter
 ### Energy Meter IP Port
