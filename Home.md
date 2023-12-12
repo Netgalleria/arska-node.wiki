@@ -24,7 +24,7 @@ Arska is a microcontroller (primarily ESP32) based application for reading energ
 
 ## Configuring Arska
 1. [[Editing Settings|Settings]]
-1. [[Edit channel rules|Channels]]
+1. [[Edit channel configuration and rules|Channels]]
 1. [[Manually switching channels up|Dashboard]]
 
 
