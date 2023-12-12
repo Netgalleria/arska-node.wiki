@@ -1,5 +1,5 @@
 # Energy Meter Configuration 
-Arska can read imported and exported energy information from a smart meter. HAN P1 enaShelly 3EM and HomeWizard Wi-Fi P1 Meter (HWE-P1-G1) are currently supported. 
+Arska can read imported and exported energy information from HAN P1 enabled smart meters (installed by your grid company) or from a separately installed Shelly 3EM energy meter. 
 
 ## Energy metrics from a smart meter with HAN P1 port - direct connection with an adapter
 
