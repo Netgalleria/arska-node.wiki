@@ -6,7 +6,7 @@ A direct connection to a new smart HAN P1 enabled energy meter via the adapter e
 
 
 ## Load management based on measured energy consumption
-Consumption information can also be used to make so-called load management, i.e. Arska automatically switches off the devices it controls if the load of one or more phases exceeds the defined limit. In this way, it is possible to avoid blowing the main fuse or to reduce the power fees charged by the grid company. [How to configure load management](Settings#load-management).
+Consumption information can also be used to make so-called load management, i.e. Arska automatically switches off the devices it controls if the load of one or more phases exceeds the defined limit. In this way, it is possible to avoid blowing the main fuse or to reduce the power fees charged by the grid company. HAN P1 Serial is recommended energy meter type for load management. [How to configure load management](Settings#load-management).
 <img width="477" alt="image" src="https://github.com/Netgalleria/arska-node/assets/1752838/1408a44f-1bee-4fa7-8c52-739e7da1aad2">
 
 
