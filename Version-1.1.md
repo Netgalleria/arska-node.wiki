@@ -11,7 +11,7 @@ Consumption information can also be used to make so-called load management, i.e.
 <img width="477" alt="image" src="https://github.com/Netgalleria/arska-node/assets/1752838/1408a44f-1bee-4fa7-8c52-739e7da1aad2">
 
 
-## Developed channel rules user interface
+## More advanced channel rules user interface
 A new operator **select** for following variables: "(7) 8 h block id", "(110) month", "(112) weekday", and "(115) hour". With the operator your can select one or more values in a condition.
 
 
