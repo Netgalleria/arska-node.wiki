@@ -20,15 +20,15 @@ Estimated daytime baseload (consumption) in watts. This used to estimate solar "
 ## Grid Energy Metering 
 Optional grid metering helps in optimising the use of self-produced electricity. Requires [supported energy meter](Energy-Meter-configuration).
 ### Energy Meter Type
-Meter type: Shelly 3 EM, HAN P1 Serial, HAN P1 Telegram (WiFi)
+Meter type: Shelly 3 EM, HAN P1 Serial, HAN P1 Proxy (HomeWizard)
 ### GPIO (RXD)
 GPIO number of the serial input (HAN P1 Serial only)
 ### IP Address
-IP address of the meter
+IP address of a Wifi connected meter/proxy
 ### IP Port
-Typically 80 for Shelly 3 EM and HAN P1 Telegram
+Typically 80 for Shelly 3 EM and HAN P1 Proxy
 ### Energy Meter Password
-Optional password of the energy meter.
+Optional password of the energy meter. (Shelly 3EM only)
 
 Read [[about energy meter configuration|Energy-Meter-configuration]]
 
