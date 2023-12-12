@@ -1,4 +1,4 @@
-# Energy Meter and Inverter configuration Shelly 3EM, HAN P1 SMA Modbus, Fronius Solar API
+# Energy Meter Configuration - HAN P1 meter wirerd/proxy, Shelly 3EM
 Arska can read imported and exported energy information from a smart meter. Shelly 3EM and HomeWizard Wi-Fi P1 Meter (HWE-P1-G1) are currently supported. 
 ## Imported and exported energy metrics from Shelly 3EM
  Shelly 3EM is a separate energy monitor metering you exported and imported energy. To read grid data from Shelly 3EM energy meter it should be connected to the local wifi. More information you can find in Shelly's documentation. Leave installation of the meter to the main current to certified electrician professionals. 
