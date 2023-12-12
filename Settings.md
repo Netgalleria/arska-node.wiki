@@ -18,12 +18,14 @@ Panel peak power in watts to scale solar forecast from Finnish Meteorological In
 Estimated daytime baseload (consumption) in watts. This used to estimate solar "overproduction".
 
 ## Grid Energy Metering 
-Optional grid metering helps in optimising the use of self-produced electricity. Requires installed metering device.
+Optional grid metering helps in optimising the use of self-produced electricity. Requires [supported energy meter](Energy-Meter-configuration).
 ### Energy Meter Type
 Meter type: Shelly 3 EM, HAN P1 Serial, HAN P1 Telegram (WiFi)
-### Energy Meter IP Address
+### GPIO (RXD)
+GPIO number of the serial input (HAN P1 Serial only)
+### IP Address
 IP address of the meter
-### Energy Meter IP Port
+### IP Port
 Typically 80 for Shelly 3 EM and HAN P1 Telegram
 ### Energy Meter Password
 Optional password of the energy meter.
