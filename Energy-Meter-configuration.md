@@ -12,7 +12,7 @@ Shelly 3EM 3 Phase Energy Meter and Contactor Control, Image: https://shop.shell
 
 * Set NTP time server, e.g. time.google.com
 * Set password (RESTRICT LOGIN)
-*
+
 
 ### Arska configuration
 * Energy Meter: ´Shelly 3EM´
