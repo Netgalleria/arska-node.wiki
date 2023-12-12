@@ -19,6 +19,7 @@ A new operator **select** for following variables: "(7) 8 h block id", "(110) mo
 
 If none of rule conditions match, channel is set to default state. In version 1.1 or later you can specify default state (up or down). In earlier versions default state was always down.
 
+<img width="599" alt="image" src="https://github.com/Netgalleria/arska-node/assets/1752838/ff073ce4-03d8-4a1a-8daf-90c8f4816cb5">
 
 ## Standalone mode with no WiFi connection
 Arska version 1.1 supports standalone mode without connection to your local WiFi network if the MCU is connected to a HAN P1 enabled energy meter with a serial adapter. Because the standalone mode there is no internet connection, so rule variables based on price and forecast data are not supported. But rule variables based on data from the energy meter, i.e. current consumption and time/date are available. 
