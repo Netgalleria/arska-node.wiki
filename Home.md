@@ -9,13 +9,15 @@ Arska is a microcontroller (primarily ESP32) based application for reading energ
 ![Arska Data flow diagram](https://github.com/Netgalleria/arska-node/blob/main-1.0/docs/img/Arska%20Node%20ESP32%20diagram%20202309.drawio.png?raw=true)
 
 
-# Arska 
+## Getting started with Arska
+1. [[Tutorial|Tutorials]]
+
 
 ## Hardware
 1. [[Introduction to Arska Hardware - ESP32 and additional modules|Hardware]]
 1. [[Installing and upgrading the software|Software-Installation]], [Installation page](https://iot.netgalleria.fi/arska-install/)
-1. [[Energy meter configuration|Energy-Meter-configuration]]
-1. [[Production meter configuration|Production Meter Configuration]]
+1. [[Supported energy meters|Energy-Meter-configuration]]
+1. [[Supported inverters|Production Meter Configuration]]
 
 
 ## Configuring Arska
