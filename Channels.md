@@ -51,9 +51,14 @@ Press 💾 Save to save channel and channel rule settings.
 - Enter a constant value for comparison(numeric variable)
 - The button "+" adds a new condition.
 
+
 _A simple condition for example: price  <  15 is true if the current energy price is below 15c/kWh._
 
+### Default state
+If none of rule conditions match, channel is set to default state. In version 1.1 or later you can specify default state (up or down). In earlier versions default state was always down.
+<img width="599" alt="image" src="https://github.com/Netgalleria/arska-node/assets/1752838/ff073ce4-03d8-4a1a-8daf-90c8f4816cb5">
 
+## Variables
 
 | # | Id |Description| Description (FI)|
 | ----- |---|------------- |------------- |
