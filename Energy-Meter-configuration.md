@@ -10,8 +10,8 @@ A direct connection to the energy meter via the adapter enables almost real-time
 Direct The adapter includes cables for a energy meter with a HAN P1 port (RJ12 connection) and ESP32 boards (Olimex) with an UEXT interface. If your ESP32 device is not equipped with UEXT interface you can connect your MCU to the adapter with 3 wires: RXD, 3.3V and GND. You can buy an adapter from [Robomaa Oy](https://robomaa.fi).
 
 ### Arska configuration
-* Energy Meter: ´HAN P1 wired´
-* GPIO (RXD): ´36´ (GPIO number of connected io pin. Depends on your hardware, e.g. 36 for Olimex boards with UEXT connection.)
+* Energy Meter: `HAN P1 wired`
+* GPIO (RXD): `36` (GPIO number of connected io pin. Depends on your hardware, e.g. 36 for Olimex boards with UEXT connection.)
 
 
 
@@ -30,7 +30,7 @@ Shelly 3EM 3 Phase Energy Meter and Contactor Control, Image: https://shop.shell
 
 
 ### Arska configuration
-* Energy Meter: ´Shelly 3EM´
+* Energy Meter: `Shelly 3EM`
 * Host: ´admin:password@192.168.1.2´ (use password and IP address of Shelly installed), if you do not use a password (not recommended) enter the IP address of Shelly only.
 * Port: 80
 
@@ -48,6 +48,6 @@ Install the meter according to the manufacturer's [instructions](https://helpdes
 
 
 ### Arska configuration
-* Energy Meter: ´HAN P1 telegram´
-* Host: ´192.168.1.2´ (IP address of the HWE-P1-G1 device. Check from your wifi router.)
+* Energy Meter: `HAN P1 telegram`
+* Host: `192.168.1.2` (IP address of the HWE-P1-G1 device. Check from your wifi router.)
 
