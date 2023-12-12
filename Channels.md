@@ -45,12 +45,13 @@ Press 💾 Save to save channel and channel rule settings.
 
 ### Rule conditions
 - Select a variable from the list. If you want to delete an existing condition, select "delete condition".
-- Select comparison operator/function. All numeric variables have operators  =, >, >=, <=, <>. Some variables (block id, hour, weekday, month) have also "select" operator  to select one or more values (from version 1.1).
+- Select comparison operator/function. All numeric variables have operators  =, >, >=, <=, <>. 
+- Some variables ("(7) 8 h block id", "(110) month", "(112) weekday", and "(115) hour") have also **select** operator to select one or more values (from version 1.1) in one condition row.
+<img width="377" alt="image" src="https://github.com/Netgalleria/arska-node/assets/1752838/26153848-8528-4e90-9659-89ba577c5c67">
+
 - Logical variables have operators "is and "not". 
 - All variables have additional functions "defined" and "undefined" show if a variable has a defined value (defined) or not (undefined or null in the variable list).
 - Enter a constant value for comparison(numeric variable)
-- The button "+" adds a new condition.
-
 
 _A simple condition for example: price  <  15 is true if the current energy price is below 15c/kWh._
 
