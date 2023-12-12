@@ -1,6 +1,7 @@
 ## Video tutorial - technical concept (7/2022)
 English, Finnish subtitles
-[![Arska power manager - installation and basic configuration](https://github.com/Netgalleria/arska-node/blob/main/docs/img/Arska-youtube-thumbnail.png)](https://www.youtube.com/watch?v=MvDFJclwr6A)
+[![Arska power manager - installation and basic configuration](https://github.com/Netgalleria/arska-node/assets/1752838/3d59ae0b-1a02-47c2-97b4-c399720c3787)](https://www.youtube.com/watch?v=MvDFJclwr6A)
+
 
 ## Video tutorial  (6/2023)
 Finnish, English subtitles
