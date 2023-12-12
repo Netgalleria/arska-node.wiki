@@ -1,4 +1,5 @@
 ## HAN P1 Serial adapter 
+[Read more](Energy-Meter-configuration#energy-metrics-with-a-han-p1-serial-adapter)
 ## Load management based on measured energy consumption
 ## Developed channel rules UI: picking blocks, hours, etc. and default rule / channel
 ## Standalone mode with no WiFi connection
