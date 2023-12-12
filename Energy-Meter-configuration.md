@@ -1,4 +1,4 @@
-# Energy Meter Configuration - HAN P1 meter wirerd/proxy, Shelly 3EM
+# Energy Meter Configuration - HAN P1 port (direct/ via proxy), Shelly 3EM
 Arska can read imported and exported energy information from a smart meter. Shelly 3EM and HomeWizard Wi-Fi P1 Meter (HWE-P1-G1) are currently supported. 
 ## Imported and exported energy metrics from Shelly 3EM
  Shelly 3EM is a separate energy monitor metering you exported and imported energy. To read grid data from Shelly 3EM energy meter it should be connected to the local wifi. More information you can find in Shelly's documentation. Leave installation of the meter to the main current to certified electrician professionals. 
@@ -20,11 +20,13 @@ Shelly 3EM 3 Phase Energy Meter and Contactor Control, Image: https://shop.shell
 * Port: 80
 
 
-## Imported and exported energy metrics from a smart meter with HAN P1 port - direct connection with an adapter
+## Energy metrics from a smart meter with HAN P1 port - direct connection with an adapter
 
 ### Wired HAN P1 adapter 
-You can get HAN P1 adapter from [Robomaa Oy](https://robomaa.fi). The adapter includes cables for Energy meter (RJ12 connection) and Olimex boards (UEXT)
-![285ddfd4-8957-4a96-906d-039461208df3](https://github.com/Netgalleria/arska-node/assets/1752838/490af2c2-8109-46f8-8e86-5c5cf2b68c8a)
+![20231212_095106olimex-han400](https://github.com/Netgalleria/arska-node/assets/1752838/a179e25a-c8c7-4704-9630-e471b02bd8f3)
+
+ The adapter includes cables for a energy meter with a HAN P1 port (RJ12 connection) and Olimex boards with UEXT interface. You can get an adapter from [Robomaa Oy](https://robomaa.fi).
+
 
 
 ### Arska configuration
