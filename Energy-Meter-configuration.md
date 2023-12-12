@@ -1,5 +1,20 @@
-# Energy Meter Configuration - HAN P1 port (direct/ via proxy), Shelly 3EM
-Arska can read imported and exported energy information from a smart meter. Shelly 3EM and HomeWizard Wi-Fi P1 Meter (HWE-P1-G1) are currently supported. 
+# Energy Meter Configuration 
+Arska can read imported and exported energy information from a smart meter. HAN P1 enaShelly 3EM and HomeWizard Wi-Fi P1 Meter (HWE-P1-G1) are currently supported. 
+
+## Energy metrics from a smart meter with HAN P1 port - direct connection with an adapter
+
+### HAN P1 Serial adapter 
+![20231212_095106olimex-han400](https://github.com/Netgalleria/arska-node/assets/1752838/a179e25a-c8c7-4704-9630-e471b02bd8f3)
+
+ The adapter includes cables for a energy meter with a HAN P1 port (RJ12 connection) and Olimex boards with UEXT interface. If your ESP32 MCU is not equipped with UEXT interface you can connect your MCU to the adapter with 3 wires: RXD, 3.3V and GND. You can buy an adapter from [Robomaa Oy](https://robomaa.fi).
+
+
+### Arska configuration
+* Energy Meter: ´HAN P1 wired´
+* GPIO (RXD): ´36´ (GPIO number of connected io pin. Depends on your hardware, e.g. 36 for Olimex boards with UEXT connection.)
+
+
+
 ## Imported and exported energy metrics from Shelly 3EM
  Shelly 3EM is a separate energy monitor metering you exported and imported energy. To read grid data from Shelly 3EM energy meter it should be connected to the local wifi. More information you can find in Shelly's documentation. Leave installation of the meter to the main current to certified electrician professionals. 
 
@@ -19,19 +34,6 @@ Shelly 3EM 3 Phase Energy Meter and Contactor Control, Image: https://shop.shell
 * Host: ´admin:password@192.168.1.2´ (use password and IP address of Shelly installed), if you do not use a password (not recommended) enter the IP address of Shelly only.
 * Port: 80
 
-
-## Energy metrics from a smart meter with HAN P1 port - direct connection with an adapter
-
-### Wired HAN P1 adapter 
-![20231212_095106olimex-han400](https://github.com/Netgalleria/arska-node/assets/1752838/a179e25a-c8c7-4704-9630-e471b02bd8f3)
-
- The adapter includes cables for a energy meter with a HAN P1 port (RJ12 connection) and Olimex boards with UEXT interface. You can get an adapter from [Robomaa Oy](https://robomaa.fi).
-
-
-
-### Arska configuration
-* Energy Meter: ´HAN P1 wired´
-* GPIO (RXD): ´36´ (GPIO number of connected io pin. Depends on your hardware, e.g. 36 for Olimex boards with UEXT connection.)
 
 
 
