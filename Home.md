@@ -16,14 +16,14 @@ Arska is a microcontroller (primarily ESP32) based application for reading energ
 ## Hardware
 1. [[Introduction to Arska Hardware - Supported ESP32 boards and additional modules|Hardware]]
 1. [[Installing and upgrading the software|Software-Installation]], [Installation page](https://iot.netgalleria.fi/arska-install/)
+1. [[Connecting to WiFi created by Arska to fix WiFi settings|Connecting-to-temporary-configuration-WiFi]]
 1. [[Supported energy meters|Energy-Meter-configuration]]
 1. [[Supported inverters|Production Meter Configuration]]
 
 
 ## Configuring Arska
-1. [[Connecting to WiFi created by Arska to fix WiFi settings|Connecting-to-temporary-configuration-WiFi]]
 1. [[Editing Settings|Settings]]
-1. [[Edit channel logic rules|Channels]]
+1. [[Edit channel rules|Channels]]
 1. [[Manually switching channels up|Dashboard]]
 
 
