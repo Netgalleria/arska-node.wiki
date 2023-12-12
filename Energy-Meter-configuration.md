@@ -1,5 +1,6 @@
 # Energy Meter Configuration 
-Arska can read imported and exported energy information from HAN P1 enabled smart meters (installed by your grid company) or from a separately installed Shelly 3EM energy meter. 
+Arska can read imported and exported energy information from HAN P1 enabled smart meters (installed by your grid company) or from a separately installed Shelly 3EM energy meter. Read also how to [configure Arska energy meter settings](Settings#grid-energy-metering)
+ 
 
 ## Energy metrics with a HAN P1 Serial adapter 
 
