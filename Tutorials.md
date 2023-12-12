@@ -1,1 +1,3 @@
-https://youtu.be/MvDFJclwr6A?si=6PaXwaIJ_7CrDiRM
+[![Arska power manager - installation and basic configuration](https://github.com/Netgalleria/arska-node/blob/main/docs/img/Arska-youtube-thumbnail.png)](https://www.youtube.com/watch?v=MvDFJclwr6A)
+
+[![Introducing the new version of Arska; basic settings and creating rules using rule templates (Finnish, English subtitles)](https://github.com/Netgalleria/arska-node/blob/main/docs/img/youtube2_tn.png)](https://www.youtube.com/watch?v=BFsiXRxTFBo)
