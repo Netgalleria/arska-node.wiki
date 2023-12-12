@@ -10,7 +10,7 @@ Arska is a microcontroller (primarily ESP32) based application for reading energ
 
 
 ## Getting started with Arska
-1. [[Tutorial|Tutorials]]
+1. [[Tutorials|Tutorials]]
 
 
 ## Hardware
