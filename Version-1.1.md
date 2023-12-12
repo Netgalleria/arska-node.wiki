@@ -12,8 +12,9 @@ Consumption information can also be used to make so-called load management, i.e.
 
 ## Developed channel rules user interface
 A new operator **select** for following variables: "(7) 8 h block id", "(110) month", "(112) weekday", and "(115) hour". With the operator your can select one or more values in a condition.
-<img width="377" alt="image" src="https://github.com/Netgalleria/arska-node/assets/1752838/26153848-8528-4e90-9659-89ba577c5c67">
 
+
+<img width="377" alt="image" src="https://github.com/Netgalleria/arska-node/assets/1752838/26153848-8528-4e90-9659-89ba577c5c67">
 
 If none of rule conditions match, channel is set to default state. In version 1.1 or later you can specify default state (up or down). In earlier versions default state was always down.
 
