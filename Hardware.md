@@ -23,7 +23,5 @@ Tested boards with integrated relay modules
 - Connect ≅ 5kΩ resistor for 1-wire pull-up resistor, between data and voltage connector
 - Electric cables (3 wires) for connecting the sensor
 
-### DS3231 real time clock (RTC), optional
-ESP32 microcontroller does not have an integrated real-time clock (RTC) and normally it gets accurate time from internet time servers (NTP) after startup. If your installation should run also without an internet connection, the microcontroller should have a battery-secured RTC module (DS3231) installed.
 
 
