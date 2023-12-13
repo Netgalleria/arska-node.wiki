@@ -8,7 +8,7 @@ Arska can read imported and exported energy information from HAN P1 enabled smar
 
 A direct connection to the energy meter via the adapter enables almost real-time monitoring of your electricity consumption. The meter sends measurement data at least once every 10 seconds. This requires that the meter installed by the network company has a HAN P1 port. In Finland, the installation of meters began in 2022, and in the coming years all meters will be replaced with new meters.
 
-The serial adapter package includes cables for a energy meter with a HAN P1 port (RJ12 connection) and ESP32 boards (Olimex) with an UEXT interface. If your ESP32 device is not equipped with UEXT interface you can connect your MCU to the adapter with 3 wires: RXD, 3.3V and GND. You can buy an adapter from [Robomaa.Com Oy](https://robomaa.fi).
+The serial adapter package includes cables for a energy meter with a HAN P1 port (RJ12 connection) and ESP32 boards (Olimex) with an UEXT interface. If your ESP32 device is not equipped with UEXT interface you can connect your MCU to the adapter with 3 wires: RXD, 3.3V and GND. You can buy an adapter from [Robomaa.com Oy](https://robomaa.fi/han-p1-to-serial-uext-adapter).
 
 ### Arska configuration
 * Energy Meter: `HAN P1 Serial`
