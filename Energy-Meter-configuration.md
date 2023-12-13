@@ -17,7 +17,7 @@ The serial adapter package includes cables for a energy meter with a HAN P1 port
 
 
 ## Energy metering with Shelly 3EM
- Shelly 3EM is a separate energy monitor metering you exported and imported energy. To read grid data from Shelly 3EM energy meter it should be connected to the local wifi. More information you can find in Shelly's documentation. Leave installation of the meter to the main current to certified electrician professionals. 
+Shelly 3EM is a separate energy monitor metering you exported and imported energy. To read grid data from Shelly 3EM energy meter it should be connected to the local wifi. More information you can find in Shelly's documentation. Leave installation of the meter to the main current to certified electrician professionals. 
 
 Check that Shelly gets a fixed IP address. Use Shelly configuration or get a fixed IP address from your wifi router. 
 
