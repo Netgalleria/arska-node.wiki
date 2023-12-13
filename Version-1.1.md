@@ -3,7 +3,8 @@ A direct connection to a new smart HAN P1 enabled energy meter via the adapter e
 
 
 ![20231212_095106olimex-han400](https://github.com/Netgalleria/arska-node/assets/1752838/a179e25a-c8c7-4704-9630-e471b02bd8f3)
-Devices in the picture: [Olimex ESP32 IOT Development Boards](https://robomaa.fi/ol-esp32-evb-ea), [HAN P1 Serial (UEXT) Adapter](https://robomaa.fi/han-p1-to-serial-uext-adapter)  , [Box for the ESP32 board](https://robomaa.fi/ol-esp32-evb-ea-box)
+
+_Devices in the picture: [Olimex ESP32 IOT Development Boards](https://robomaa.fi/ol-esp32-evb-ea), [HAN P1 Serial (UEXT) Adapter](https://robomaa.fi/han-p1-to-serial-uext-adapter)  , [Box for the ESP32 board](https://robomaa.fi/ol-esp32-evb-ea-box)_
 
 ## Load management based on measured energy consumption
 Consumption information can also be used to make so-called load management, i.e. Arska automatically switches off the devices it controls if the load of one or more phases exceeds the defined limit. In this way, it is possible to avoid blowing the main fuse or to reduce the power fees charged by the grid company. HAN P1 Serial is recommended energy meter type for load management. [How to configure load management](Settings#load-management).
