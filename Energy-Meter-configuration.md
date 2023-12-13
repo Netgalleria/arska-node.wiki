@@ -12,7 +12,7 @@ The serial adapter package includes cables for a energy meter with a HAN P1 port
 
 ### Arska configuration
 * Energy Meter: `HAN P1 Serial`
-* GPIO (RXD): `36` (GPIO number of connected io pin. Depends on your hardware, e.g. 36 for Olimex boards with UEXT connection.)
+* GPIO (RXD): `36` (GPIO number of connected IO pin. Depends on your hardware, e.g. 36 for Olimex boards with UEXT connection.)
 
 
 
