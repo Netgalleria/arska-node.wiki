@@ -45,7 +45,7 @@ Typically 3 for SMA ModBus.
 
 ## Load Management
 Load management available is from version 1.1. 
-### Load manager active
+### Load Management active
 ### Phase Count
 Choose how many phases there are in your electricity connection, 1 or 3
 ### Max Phase Current (A)
