@@ -1,7 +1,7 @@
 
 **Please note that according to the license of the (Arska) software there is no warranty or liability. It is possible to damage the device, and even if you take a backup restoring the original software may not work. The installation was done to device model HWE-P1-C1 (P1 Dongle V0.7)** 
 ### Opening the case
-* Open the case with your fingers or carefully, e.g. using a screwdriver. You do not need to use much power.
+Open the case with your fingers or carefully, e.g. using a screwdriver. You do not need to use much power.
 
 ![20231222_123941](https://github.com/Netgalleria/arska-node/assets/1752838/9c21868b-2da1-4b8a-b76a-c14308dea9cf)
 
@@ -26,7 +26,7 @@ Especially the backup takes a long time, so it would be good to have the wires a
 ![20231222_202056](https://github.com/Netgalleria/arska-node/assets/1752838/940b4795-a42f-4db5-b20d-15af568af857)
 
 ### Backing up the original software
-* Before upload, I backed up the original software program from the device to my computer. Recovery seemed to work too but the meter had to be paired and defined again in the application.
+Before upload, I backed up the original software program from the device to my computer. Recovery seemed to work too but the meter had to be paired and defined again in the application.
 ```
 #backup, —port parameters depends you computer OS, adapter etc
 esptool.py --port /dev/port_id --baud 115200 read_flash 0 0x800000 homewizardp1backup.bin
@@ -34,7 +34,7 @@ esptool.py --port /dev/port_id --baud 115200 read_flash 0 0x800000 homewizardp1b
 esptool.py --port /dev/port_id --baud 115200 write_flash 0 homewizardp1backup.bin
 ```
 ### Installation
-* The installation was done from [Arska installation page](https://iot.netgalleria.fi/arska-install/) using the standard installation package (v 1.1 beta). 
+The installation was done from [Arska installation page](https://iot.netgalleria.fi/arska-install/) using the standard installation package (v 1.1 beta). 
 
 ### Configuration 
 After uploading the software connect the device to your WiFi (if not left in the standalone mode) and do initial settings. [See the video tutorials and documentation](https://github.com/Netgalleria/arska-node/wiki#getting-started-with-arska).
