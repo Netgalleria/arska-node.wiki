@@ -21,7 +21,7 @@ TXD ----------- RX
 EN  ----------- EN
 
 ```
-The biggest challenge in the beginning was to properly connect the 5 signal wires to the contact pads on the PCB, because I didn't have a clamp designed for that yet. Something like [this](https://www.aliexpress.com/item/1005006141500626.html) (2.54mm Single row 5P) could have helped. I made an ad-hoc holder with [a spring clamp](https://www.clasohlson.com/fi/Yleispuristin-Cocraft/p/40-7211), long male pin headers and a piece of prototype board.
+Especially the backup takes a long time, so it would be good to have the wires attached to the device. In the beginning it was hard  to properly connect the 5 signal wires to the contact pads on the PCB, because I didn't have a clamp designed for that yet. Something like [this](https://www.aliexpress.com/item/1005006141500626.html) (2.54mm Single row 5P) could have helped. I made an ad-hoc holder with [a spring clamp](https://www.clasohlson.com/fi/Yleispuristin-Cocraft/p/40-7211), long male pin headers and a piece of prototype board.
 
 ![20231222_202056](https://github.com/Netgalleria/arska-node/assets/1752838/940b4795-a42f-4db5-b20d-15af568af857)
 
