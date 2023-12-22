@@ -36,6 +36,9 @@ esptool.py --port /dev/port_id --baud 115200 write_flash 0 homewizardp1backup.bi
 ### Installation
 * The installation was done from [Arska installation page](https://iot.netgalleria.fi/arska-install/) using the standard installation package (v 1.1 beta). 
 
+### Configuration 
+* To enable grid energy metering select meter type **Han P1 Serial** and GPIO (RXD) **16**.
+
 _Arska software does not support the push button and LEDs of the device._
 
 
