@@ -1,5 +1,7 @@
 
 **Please note that according to the license of the (Arska) software there is no warranty or liability. It is possible to damage the device, and even if you take a backup restoring the original software may not work. The installation was done to device model HWE-P1-C1 (PCB: P1 Dongle V0.7, MCU: ESP32-WROOM-32D)** 
+![20231228_211803_w800](https://github.com/Netgalleria/arska-node/assets/1752838/b29ae13f-8f47-44d4-a023-e651afa5e100)
+
 ### Opening the case
 Open the case with your fingers or carefully, e.g. using a screwdriver. You do not need to use much power.
 
