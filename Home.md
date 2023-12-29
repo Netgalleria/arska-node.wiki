@@ -13,7 +13,7 @@ Arska is a microcontroller based application for reading energy meters, sensors,
 ## Latest changes
 1. [New in version 1.1](Version-1.1)
 ## Getting started with Arska
-1. [[Tutorials|Tutorials]]
+1. [[Video Tutorials|Tutorials]]
 
 
 ## Hardware
