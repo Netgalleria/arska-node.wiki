@@ -7,8 +7,7 @@ Arska saves on your energy bill by demand-side flexibility, i.e. maximizing usag
 
 Arska is a microcontroller based application for reading energy meters, sensors, and controlling switches based on price, energy forecast, and grid (consumption and production) information. Arska gets market and energy forecast data from [[EntsoE transparency platform|https://transparency.entsoe.eu/]], [[Elering|https://dashboard.elering.ee/et]]  and [[Finnish Meteorological Institute (Finland only)|https://www.ilmatieteenlaitos.fi/aurinko-ja-tuulivoimaennuste]]. Arska runs with several [ESP32-based devices](Hardware).
 
-
-![Arska Data flow diagram](https://github.com/Netgalleria/arska-node/assets/1752838/55de61ea-fe19-416d-bdfe-feb6becbf8b7)
+![Arska Data flow diagram](https://github.com/Netgalleria/arska-node/assets/1752838/65e2efb9-e23d-48b0-894e-cd14d4f56417)
 
 
 ## Latest changes
