@@ -1,4 +1,4 @@
-# Arska Wiki
+# Arska Wiki Home
 
 ## The Concept
 <img align="left" width="300"  src="https://github.com/Netgalleria/arska-node/assets/1752838/a33216da-687b-44a3-9d4f-808c3fa7937d">
