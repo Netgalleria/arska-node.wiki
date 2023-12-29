@@ -15,6 +15,10 @@ Tested boards with integrated relay modules
 *  [ESP32 Wroom based 4 channel relay board, Aliexpress](https://www.aliexpress.com/item/1005004191437968.html) Template code: **esp32wroom-4ch-a**. This MCU has no USB port, so you need a USB-to-TTL converter for data upload.  Before the first upload, you must solder a 6-pin header connector to the MCU.  And then connect 4 pins to the converter and pins IO0 and GND are connected when you upload software, but disconnected during normal use. 
 *  [Devantech SP32LR42 4 channel relay board, Robomaa.com](https://robomaa.fi/index.php?route=product/product&search=esp32lr42&product_id=8416) Template code: **devantech-esp32lr42**. This board has no external GPIO pins, so you cannot connect  HAN P1 Serial Adapter or temperature sensors. Requires USB-Mini cable to upload firmware.
 
+### HomeWizard P1 Meter
+
+Arska version 1.1 has also successfully installed and operated in ESP32 based HomeWizard P1 Meter. The device is directly connected to a HAN P1 port of new generation energy meter. The device has no internal relays but Arska can control Shelly and Tasmota Wi-Fi relays. Read more about [installing Arska to P1 Meter](Installing-Arska-to-HomeWizard-P1-Meter).
+
 ## Supported external relays
 - [Shelly Gen 1 relays](https://shelly-api-docs.shelly.cloud/gen1/#shelly-family-overview)
 - [Shelly Gen 2 relays](https://shelly-api-docs.shelly.cloud/gen2/)
