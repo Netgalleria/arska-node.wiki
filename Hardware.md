@@ -10,8 +10,8 @@ You can use any ESP32 development board with sufficient memory to get acquainted
 * Typically no integrated USB port - LilyGo has its own serial board connector. For initial firmware upload a UART - TTL converter (and wires) are needed. After the first upload, you can make subsequent updates with a web browser as Over The Air (OTA) Update.
 
 Tested boards with integrated relay modules
-* [Olimex ESP32-EVB 2 channel relay board, Robomaa.com](https://robomaa.fi/ol-esp32-evb-ea), [enclosure](https://robomaa.fi/ol-esp32-evb-ea-box), Template code: **olimex-esp32-evb**  The board has build-in UEXT interface to connect an [HAN P1 Serial (UEXT) Adapter](https://robomaa.fi/han-p1-to-serial-uext-adapter). 5V power input from USB port or power jack. No soldering is required for basic installation. 
 <img align="left" width="200" src="https://github.com/Netgalleria/arska-node/assets/1752838/e539a9e1-24e3-4faa-a88b-c0d5f25fec46">
+* [Olimex ESP32-EVB 2 channel relay board, Robomaa.com](https://robomaa.fi/ol-esp32-evb-ea), [enclosure](https://robomaa.fi/ol-esp32-evb-ea-box), Template code: **olimex-esp32-evb**  The board has build-in UEXT interface to connect an [HAN P1 Serial (UEXT) Adapter](https://robomaa.fi/han-p1-to-serial-uext-adapter). 5V power input from USB port or power jack. No soldering is required for basic installation. 
 
 
 
@@ -20,9 +20,9 @@ Tested boards with integrated relay modules
 *  [Devantech SP32LR42 4 channel relay board, Robomaa.com](https://robomaa.fi/index.php?route=product/product&search=esp32lr42&product_id=8416) Template code: **devantech-esp32lr42**. This board has no external GPIO pins, so you cannot connect  HAN P1 Serial Adapter or temperature sensors. Requires USB-Mini cable to upload firmware.
 
 ### HomeWizard P1 Meter
+<img align="left" width="200" src="https://github.com/Netgalleria/arska-node/assets/1752838/8ef383d6-f31a-4e9b-b12c-5828bdc50552">
 
 Arska version 1.1 has also successfully installed and operated in ESP32 based HomeWizard P1 Meter. The device is directly connected to a HAN P1 port of new generation energy meter. The device has no internal relays but Arska can control Shelly and Tasmota Wi-Fi relays. Read more about [installing Arska to P1 Meter](Installing-Arska-to-HomeWizard-P1-Meter).
-<img align="left" width="200" src="https://github.com/Netgalleria/arska-node/assets/1752838/8ef383d6-f31a-4e9b-b12c-5828bdc50552">
 
 
 ## Supported external relays
