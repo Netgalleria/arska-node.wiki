@@ -11,7 +11,9 @@ You can use any ESP32 development board with sufficient memory to get acquainted
 
 Tested boards with integrated relay modules
 * [Olimex ESP32-EVB 2 channel relay board, Robomaa.com](https://robomaa.fi/ol-esp32-evb-ea), [enclosure](https://robomaa.fi/ol-esp32-evb-ea-box), Template code: **olimex-esp32-evb**  The board has build-in UEXT interface to connect an [HAN P1 Serial (UEXT) Adapter](https://robomaa.fi/han-p1-to-serial-uext-adapter). 5V power input from USB port or power jack. No soldering is required for basic installation. 
-![20240102_153734 (1)](https://github.com/Netgalleria/arska-node/assets/1752838/e539a9e1-24e3-4faa-a88b-c0d5f25fec46)
+<img align="left" width="200" src="https://github.com/Netgalleria/arska-node/assets/1752838/e539a9e1-24e3-4faa-a88b-c0d5f25fec46">
+
+
 
 * [LilyGo ESP32 Wrover-B based 4 channel relay board, Aliexpress](https://www.aliexpress.com/item/1005003165061321.html), Template code: **esp32lilygo-4ch**   The board can be connected with a separate USB serial downloader dongle. You may need to install the CH340 driver on your computer from [the manufacturer's web page](http://www.wch-ic.com/products/CH340.html) [or](https://www.wch.cn/products/categories/22.html?pid=1). No soldering is required for basic installation.
 *  [ESP32 Wroom based 4 channel relay board, Aliexpress](https://www.aliexpress.com/item/1005004191437968.html) Template code: **esp32wroom-4ch-a**. This MCU has no USB port, so you need a USB-to-TTL converter for data upload.  Before the first upload, you must solder a 6-pin header connector to the MCU.  And then connect 4 pins to the converter and pins IO0 and GND are connected when you upload software, but disconnected during normal use. 
