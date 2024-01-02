@@ -22,6 +22,8 @@ Tested boards with integrated relay modules
 ### HomeWizard P1 Meter
 
 Arska version 1.1 has also successfully installed and operated in ESP32 based HomeWizard P1 Meter. The device is directly connected to a HAN P1 port of new generation energy meter. The device has no internal relays but Arska can control Shelly and Tasmota Wi-Fi relays. Read more about [installing Arska to P1 Meter](Installing-Arska-to-HomeWizard-P1-Meter).
+<img align="left" width="200" src="https://github.com/Netgalleria/arska-node/assets/1752838/8ef383d6-f31a-4e9b-b12c-5828bdc50552">
+
 
 ## Supported external relays
 - [Shelly Gen 1 relays](https://shelly-api-docs.shelly.cloud/gen1/#shelly-family-overview)
