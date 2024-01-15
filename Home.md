@@ -23,7 +23,7 @@ Arska is a microcontroller based application for reading energy meters, sensors,
 1. [[Supported energy meters|Energy-Meter-configuration]]
 1. [[Supported inverters|Production Meter Configuration]]
 1. [[Using internal relays|Hardware-configuration-for-LILYGO-TTGO-ESP32-4-channel-relay-board]]
-1. [[Using external relays (Shelly, Tasmota)|Using-External-Relays]
+1. [[Using external relays (Shelly, Tasmota)|Using-External-Relays]]
 
 
 ## Configuring Arska
