@@ -7,9 +7,9 @@ You can use any ESP32 development board with sufficient memory to get acquainted
 
 ## ESP32 boards with integrated relays
 * Input voltage of the boards is typically 7-24 VDC or more. If the mains current is controlled with 12VDC or 24 VDC relays, the same power adapter can be used to power the microcontroller and the relays.
-* Typically no integrated USB port - LilyGo has its own serial board connector. For initial firmware upload a UART - TTL converter (and wires) are needed. After the first upload, you can make subsequent updates with a web browser as Over The Air (OTA) Update.
+* Some devices has no integrated USB port. LilyGo has its own serial board connector. For initial firmware upload a UART - TTL converter (and wires) may be needed. After the first upload, you can make subsequent updates with a web browser as Over The Air (OTA) Update.
 
-Tested boards with integrated relay modules
+
 <img align="left" width="200" src="https://github.com/Netgalleria/arska-node/assets/1752838/e539a9e1-24e3-4faa-a88b-c0d5f25fec46">
 * [Olimex ESP32-EVB 2 channel relay board, Robomaa.com](https://robomaa.fi/ol-esp32-evb-ea), [enclosure](https://robomaa.fi/ol-esp32-evb-ea-box), Template code: **olimex-esp32-evb**  The board has build-in UEXT interface to connect an [HAN P1 Serial (UEXT) Adapter](https://robomaa.fi/han-p1-to-serial-uext-adapter). 5V power input from USB port or power jack. No soldering is required for basic installation. 
 
@@ -18,7 +18,7 @@ Tested boards with integrated relay modules
 * [LilyGo ESP32 Wrover-B based 4 channel relay board, Aliexpress](https://www.aliexpress.com/item/1005003165061321.html), Hardware template code: **esp32lilygo-4ch**   The board can be connected with a separate USB serial downloader dongle. You may need to install the CH340 driver on your computer from [the manufacturer's web page](http://www.wch-ic.com/products/CH340.html) [or](https://www.wch.cn/products/categories/22.html?pid=1). No soldering is required for basic installation.
 *  [ESP32 Wroom based 4 channel relay board, Aliexpress](https://www.aliexpress.com/item/1005004191437968.html) Hardware template code: **esp32wroom-4ch-a**. This MCU has no USB port, so you need a USB-to-TTL converter for data upload.  Before the first upload, you must solder a 6-pin header connector to the MCU.  And then connect 4 pins to the converter and pins IO0 and GND are connected when you upload software, but disconnected during normal use. 
 *  [Devantech SP32LR42 4 channel relay board, Robomaa.com](https://robomaa.fi/index.php?route=product/product&search=esp32lr42&product_id=8416) Template code: **devantech-esp32lr42**. This board has no external GPIO pins, so you cannot connect  HAN P1 Serial Adapter or temperature sensors. Requires USB-Mini cable to upload firmware. Hardware template code: **devantech-esp32lr42**
-* LilyGo ESP32-S3 based T-Relay S3. 6 relay board with a integrated real time clock and max 24 VDC input voltage.  The package has a plastic enclosure and can be attached to a wall or din rail. Hardware template code: **esp32s3lilygo-6ch**
+* LilyGo ESP32-S3 based T-Relay S3 [NEW, added 10.2.2024]. 6 relay board with a integrated real time clock and max 24 VDC input voltage.  The package has a plastic enclosure and can be attached to a wall or din rail. Hardware template code: **esp32s3lilygo-6ch**
 
 ## Other ESP32 based devices
 ### HomeWizard P1 Meter
