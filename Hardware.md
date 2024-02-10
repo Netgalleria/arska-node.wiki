@@ -5,7 +5,7 @@ Arska runs on the ESP32 microcontroller. The ESP32 is a low-cost Wi-Fi microchip
 ### Using ESP32 development boards
 You can use any ESP32 development board with sufficient memory to get acquainted with the software. Development boards have integrated USB ports which makes it easy to upload firmware and monitor the application during development via the serial console. Development boards do not have integrated relay switches, but it is possible to connect one or more relays to the GPIO header pins. 
 
-### ESP32 boards with integrated relays
+## ESP32 boards with integrated relays
 * Input voltage of the boards is typically 7-24 VDC or more. If the mains current is controlled with 12VDC or 24 VDC relays, the same power adapter can be used to power the microcontroller and the relays.
 * Typically no integrated USB port - LilyGo has its own serial board connector. For initial firmware upload a UART - TTL converter (and wires) are needed. After the first upload, you can make subsequent updates with a web browser as Over The Air (OTA) Update.
 
@@ -15,14 +15,16 @@ Tested boards with integrated relay modules
 
 
 
-* [LilyGo ESP32 Wrover-B based 4 channel relay board, Aliexpress](https://www.aliexpress.com/item/1005003165061321.html), Template code: **esp32lilygo-4ch**   The board can be connected with a separate USB serial downloader dongle. You may need to install the CH340 driver on your computer from [the manufacturer's web page](http://www.wch-ic.com/products/CH340.html) [or](https://www.wch.cn/products/categories/22.html?pid=1). No soldering is required for basic installation.
-*  [ESP32 Wroom based 4 channel relay board, Aliexpress](https://www.aliexpress.com/item/1005004191437968.html) Template code: **esp32wroom-4ch-a**. This MCU has no USB port, so you need a USB-to-TTL converter for data upload.  Before the first upload, you must solder a 6-pin header connector to the MCU.  And then connect 4 pins to the converter and pins IO0 and GND are connected when you upload software, but disconnected during normal use. 
-*  [Devantech SP32LR42 4 channel relay board, Robomaa.com](https://robomaa.fi/index.php?route=product/product&search=esp32lr42&product_id=8416) Template code: **devantech-esp32lr42**. This board has no external GPIO pins, so you cannot connect  HAN P1 Serial Adapter or temperature sensors. Requires USB-Mini cable to upload firmware.
+* [LilyGo ESP32 Wrover-B based 4 channel relay board, Aliexpress](https://www.aliexpress.com/item/1005003165061321.html), Hardware template code: **esp32lilygo-4ch**   The board can be connected with a separate USB serial downloader dongle. You may need to install the CH340 driver on your computer from [the manufacturer's web page](http://www.wch-ic.com/products/CH340.html) [or](https://www.wch.cn/products/categories/22.html?pid=1). No soldering is required for basic installation.
+*  [ESP32 Wroom based 4 channel relay board, Aliexpress](https://www.aliexpress.com/item/1005004191437968.html) Hardware template code: **esp32wroom-4ch-a**. This MCU has no USB port, so you need a USB-to-TTL converter for data upload.  Before the first upload, you must solder a 6-pin header connector to the MCU.  And then connect 4 pins to the converter and pins IO0 and GND are connected when you upload software, but disconnected during normal use. 
+*  [Devantech SP32LR42 4 channel relay board, Robomaa.com](https://robomaa.fi/index.php?route=product/product&search=esp32lr42&product_id=8416) Template code: **devantech-esp32lr42**. This board has no external GPIO pins, so you cannot connect  HAN P1 Serial Adapter or temperature sensors. Requires USB-Mini cable to upload firmware. Hardware template code: **devantech-esp32lr42**
+* LilyGo ESP32-S3 based T-Relay S3. 6 relay board with a integrated real time clock and max 24 VDC input voltage.  The package has a plastic enclosure and can be attached to a wall or din rail. Hardware template code: **esp32s3lilygo-6ch**
 
+## Other ESP32 based devices
 ### HomeWizard P1 Meter
 <img align="left" width="200" src="https://github.com/Netgalleria/arska-node/assets/1752838/8ef383d6-f31a-4e9b-b12c-5828bdc50552">
 
-Arska version 1.1 has also successfully installed and operated in ESP32 based HomeWizard P1 Meter. The device is directly connected to a HAN P1 port of new generation energy meter. The device has no internal relays but Arska can control Shelly and Tasmota Wi-Fi relays. Read more about [installing Arska to P1 Meter](Installing-Arska-to-HomeWizard-P1-Meter).
+Arska version 1.1 has also successfully installed and operated in ESP32 based HomeWizard P1 Meter. The device is directly connected to a HAN P1 port of new generation energy meter. The device has no internal relays but Arska can control Shelly and Tasmota Wi-Fi relays. Read more about [installing Arska to P1 Meter](Installing-Arska-to-HomeWizard-P1-Meter). Hardware template code: **hw-p1-meter**
 
 ## Hardware templates
 Hardware template contains predefined settings for tested boards. Select hardware template from Settings/Advanced settings 
@@ -38,7 +40,7 @@ Hardware template contains predefined settings for tested boards. Select hardwar
 | 5  | olimex-esp32-evb    |       2 |          32, 33 |  36 (uext rx) |                |       - |       - |        - |
 | 6  | shelly-pro-2        |       2 |       ids: 0, 1 |            NA |        4, 3, 2 |      35 |     LOW |  4,13,14 |
 | 7  | hw-p1-meter         |       0 |       ids: 0, 1 |            16 |rev 33R,25G,B26 |       2 |    HIGH |        - |
-| 8  | esp32-s3-proto      |       6 |ids: 0,1,2,3,4,5 |            44 |         1,2,43 |       - |      -  |    6,7,5 |
+| 8  | esp32s3lilygo-6ch   |       6 |ids: 0,1,2,3,4,5 |            44 |         1,2,43 |       - |      -  |    6,7,5 |
 
 
 ## Supported external relays
