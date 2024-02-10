@@ -24,6 +24,22 @@ Tested boards with integrated relay modules
 
 Arska version 1.1 has also successfully installed and operated in ESP32 based HomeWizard P1 Meter. The device is directly connected to a HAN P1 port of new generation energy meter. The device has no internal relays but Arska can control Shelly and Tasmota Wi-Fi relays. Read more about [installing Arska to P1 Meter](Installing-Arska-to-HomeWizard-P1-Meter).
 
+## Hardware templates
+Hardware template contains predefined settings for tested boards. Select hardware template from Settings/Advanced settings 
+<img width="610" alt="image" src="https://github.com/Netgalleria/arska-node/assets/1752838/473edc55-5daf-4c68-aede-1bc29c9a1937">
+
+| id | board code          |  fixed relays | relay gpios/ids |  energy meter gpios |     led   id/gpio |  reset btn  gpio |  normal | reg gpio 
+|---|---|---|---|---|---|---|---|---|
+| 0  | manual              |       0 |               ? |             ? |              - |       - |       - |        - |
+| 1  | esp32lilygo-4ch     |       4 |   21, 19, 18, 5 |            36 | single 25,-, - |       - |       - |        - |
+| 2  | esp32wroom-4ch-a    |       4 |  32, 33, 25, 26 |            35 |              - |       - |       - |        - |
+| 3  | devantech-esp32lr42 |       4 |  33, 25, 26, 27 |            NA |              - |       - |       - |        - |
+| 4  | shelly-pro-1        |       1 |          ids: 0 |            NA |        4, 3, 2 |      35 |     LOW |  4,13,14 |
+| 5  | olimex-esp32-evb    |       2 |          32, 33 |  36 (uext rx) |                |       - |       - |        - |
+| 6  | shelly-pro-2        |       2 |       ids: 0, 1 |            NA |        4, 3, 2 |      35 |     LOW |  4,13,14 |
+| 7  | hw-p1-meter         |       0 |       ids: 0, 1 |            16 |rev 33R,25G,B26 |       2 |    HIGH |        - |
+| 8  | esp32-s3-proto      |       6 |ids: 0,1,2,3,4,5 |            44 |         1,2,43 |       - |      -  |    6,7,5 |
+
 
 ## Supported external relays
 - [Shelly Gen 1 relays](https://shelly-api-docs.shelly.cloud/gen1/#shelly-family-overview)
