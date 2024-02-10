@@ -30,7 +30,7 @@ Arska version 1.1 has also successfully installed and operated in ESP32 based Ho
 Hardware templates contains predefined settings for tested boards. Select hardware template from Settings/Advanced settings 
 <img width="610" alt="image" src="https://github.com/Netgalleria/arska-node/assets/1752838/473edc55-5daf-4c68-aede-1bc29c9a1937">
 
-| id | board code          |  fixed relays | relay gpios/ids |  energy meter gpios |     led   id/gpio |  reset btn  gpio |  normal | reg gpio 
+| id | board code          |  fixed relays | relay gpios/ids |  energy meter gpios |     led   id/gpio |  reset btn gpio | reset btn normal | shift reg gpios 
 |---|---|---|---|---|---|---|---|---|
 | 0  | manual              |       0 |               ? |             ? |              - |       - |       - |        - |
 | 1  | esp32lilygo-4ch     |       4 |   21, 19, 18, 5 |            36 | single 25,-, - |       - |       - |        - |
