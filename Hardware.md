@@ -2,12 +2,11 @@
 
 Arska runs on the ESP32 microcontroller (or newer variations ESP32-C3,ESP32-S3). The ESP32 is a low-cost Wi-Fi microchip, with built-in TCP/IP networking software, and microcontroller capability, produced by Espressif Systems.
 
-### Using ESP32 development boards
-You can use any ESP32 development board with sufficient memory to get acquainted with the software. Development boards have integrated USB ports which makes it easy to upload firmware and monitor the application during development via the serial console. Development boards do not have integrated relay switches, but it is possible to connect one or more relays to the GPIO header pins. 
 
 ## ESP32 boards with integrated relays
-* Input voltage of the boards is typically 7-24 VDC or more. If the mains current is controlled with 12VDC or 24 VDC relays, the same power adapter can be used to power the microcontroller and the relays.
-* Some devices has no integrated USB port and you need installer module (e.g. aUART - TTL converter) for the initial software install. After the first upload, you can make subsequent updates with a web browser as Over The Air (OTA) Update or automatic update from the settings section. [Hardware templates](#hardware-templates) are predefined settings for selected boards.
+Input voltage of the boards is typically 7-24 VDC or more. If the mains current is controlled with 12VDC or 24 VDC relays, the same power adapter can be used to power the microcontroller and the relays.
+  
+Some devices has no integrated USB port and you need installer module (e.g. aUART - TTL converter) for the initial software install. After the first upload, you can make subsequent updates with a web browser as Over The Air (OTA) Update or automatic update from the settings section. [Hardware templates](#hardware-templates) are predefined settings for selected boards.
 
 <img align="left" width="200" src="https://github.com/Netgalleria/arska-node/assets/1752838/e539a9e1-24e3-4faa-a88b-c0d5f25fec46">
 
@@ -27,7 +26,9 @@ You can use any ESP32 development board with sufficient memory to get acquainted
 
 Arska version 1.1 has also successfully installed and operated in ESP32 based HomeWizard P1 Meter. The device is directly connected to a HAN P1 port of new generation energy meter. The device has no internal relays but Arska can control Shelly and Tasmota Wi-Fi relays. Read more about [installing Arska to P1 Meter](Installing-Arska-to-HomeWizard-P1-Meter). Hardware template code: **hw-p1-meter**, MCU: ESP32.
    
-   
+## Using ESP32 development boards
+You can use any ESP32 development board with sufficient memory to get acquainted with the software. Development boards have integrated USB ports which makes it easy to upload firmware and monitor the application during development via the serial console. Development boards do not have integrated relay switches, but it is possible to connect one or more relays to the GPIO header pins or/and use wifi relays (Shelly/Tasmota)
+
 ## Hardware templates
 <img width="610" alt="image" src="https://github.com/Netgalleria/arska-node/assets/1752838/473edc55-5daf-4c68-aede-1bc29c9a1937">.Hardware templates contains predefined settings for tested boards. Select hardware template from Settings/Advanced settings 
  Hardware templates are subject to change. 
