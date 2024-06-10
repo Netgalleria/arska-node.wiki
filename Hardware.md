@@ -9,6 +9,7 @@ Input voltage of the boards is typically 7-24 VDC or more. If the mains current 
 Some devices has no integrated USB port and you need installer module (e.g. aUART - TTL converter) for the initial software install. After the first upload, you can make subsequent updates with a web browser as Over The Air (OTA) Update or automatic update from the settings section. [Hardware templates](#hardware-templates) are predefined settings for selected boards.
 
 <img align="left" width="200" src="https://github.com/Netgalleria/arska-node/assets/1752838/e539a9e1-24e3-4faa-a88b-c0d5f25fec46">
+
 * [LilyGo T-relay ESP32-S3 6-way relay board](https://robomaa.fi/index.php?route=product/product&product_id=8873). [Han P1 to LilyGo adapter](Energy-Meter-configuration#han-p1-to-lilygo-adapter) can be plugged the the extension port of the board. The board has build-in real-time-clock with battery backup. Hardware template code: **esp32s3lilygo-6ch** 
 
 * [Olimex ESP32-EVB 2-way relay board, Robomaa.com](https://robomaa.fi/ol-esp32-evb-ea) , [enclosure](https://robomaa.fi/ol-esp32-evb-ea-box), The board has build-in UEXT interface to connect an [HAN P1 Serial (UEXT) Adapter](https://robomaa.fi/han-p1-to-serial-uext-adapter). 5V power input from USB port or power jack. No soldering is required for basic installation. The board as USB port for software install. Hardware template code: **olimex-esp32-evb** , MCU: ESP32.
