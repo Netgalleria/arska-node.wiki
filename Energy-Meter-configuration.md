@@ -12,6 +12,7 @@ The serial adapter package includes cables for a energy meter with a HAN P1 port
 ![image](https://github.com/Netgalleria/arska-node/assets/1752838/a2e4bd28-4b5c-45f6-ae76-75203d2adf4f)
 
 ### HAN P1 TO LILYGO ADAPTER
+![image](https://github.com/Netgalleria/arska-node/assets/1752838/fb90fa21-e820-4093-8f23-6d26887db161)
 
 [Han P1 to LilyGo adapter](https://robomaa.fi/index.php?route=product/product&product_id=8874) is plugged to the extension port of [LiliGo T-relay ESP32-S3 6-way relay board](https://robomaa.fi/index.php?route=product/product&product_id=8873&search=lilygo&description=true).
 
