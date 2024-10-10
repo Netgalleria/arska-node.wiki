@@ -1,7 +1,7 @@
 # Arska Wiki Home
 
 ## The Concept
-<img align="left" width="300"  src="https://github.com/Netgalleria/arska-node/assets/1752838/a33216da-687b-44a3-9d4f-808c3fa7937d">
+<img align="left" width="300"  src="https://github.com/Netgalleria/arska-node/assets/1752838/70235664-116a-4b0f-919d-96dbffa87d31">
 
 Arska saves on your energy bill by demand-side flexibility, i.e. maximizing usage of self-produced (solar) energy and shifting energy purchases to the cheapest hours. Arska version 1.1 can also read directly from the HAN P1 port of new smart energy meters and perform load management. 
 
