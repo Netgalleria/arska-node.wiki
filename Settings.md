@@ -20,7 +20,7 @@ Estimated daytime baseload (consumption) in watts. This used to estimate solar "
 ## Grid Energy Metering 
 Optional grid metering helps in optimising the use of self-produced electricity. Requires [supported energy meter](Energy-Meter-configuration).
 ### Energy Meter Type
-Meter type: Shelly 3 EM, HAN P1 Serial, HAN P1 Proxy (HomeWizard)
+Meter type: HAN P1 Serial (adapter), HAN P1 Proxy (HomeWizard), Shelly 3 EM
 ### GPIO (RXD)
 GPIO number of the serial input (HAN P1 Serial only)
 ### IP Address
@@ -50,6 +50,8 @@ Load management available is from version 1.1. Read about the [principles of Loa
 Choose how many phases there are in your electricity connection, 1 or 3
 ### Max Phase Current (A)
 Maximum allowed current per phase, e.g. 25 if the main fuses are 25A.
+###Max total power (kW)
+Maximum allowed power (15 min/1 h period average)
 
 ### Re-switch wait time (minutes)
 How long time system wait before re-switching loads after overload.
