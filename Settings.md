@@ -86,6 +86,15 @@ Maintenance actions are special tasks used in configuration and troubleshooting.
 - Scan sensors - Scans available temperature sensors. Use it after adding or removing sensors.
 - Restart - Restart the controller.
 - Reset settings - Clean all settings and start with default settings.
+ 
+#### Hardware template
+Select hardware template which matches your device
+esp32lilygo-4ch
+
+#### Imbalance settlement period (ISP)
+Settlement/ reporting period, 1 hour or 15 minutes
+#### Data security
+Disabling server identity check can resolve some connection problems.
 
 
 
