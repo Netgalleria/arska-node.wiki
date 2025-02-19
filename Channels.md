@@ -71,8 +71,8 @@ If none of rule conditions match, channel is set to default state. In version 1.
 5|price avg 9h|Average price in 9 hours sliding window, ¢/kWh|9 tunnin liukuvan aikaikkunan keskihinta, ¢/kWh.|
 6|price avg 24h|Average price in 24 hours sliding window, ¢/kWh|24 tunnin liukuvan aikaikkunan keskihinta, ¢/kWh.|
 7|8 h block id|Current 8 hour block id, 1) 23:00-06:59 , 2) 07:00-14:59, 3) 15:00-22:59|Nykyisen 8 tunnin jakson numero: 1) 23:00-06:59 , 2) 07:00-14:59, 3) 15:00-22:59|
-9|p diff to avg 9h|Price difference to 9 hours average, ¢/kWh|Nykyhinnan hintaero 9 tunnin liukuvan aikaikkunan keskiarvoon, ¢/kWh|
-10|p diff to avg 24h|Price difference to 24 hours average, ¢/kWh|Nykyhinnan hintaero 24 tunnin liukuvan aikaikkunan keskiarvoon, ¢/kWh|
+9|p diff to avg 9h|Price difference to 9 hours sliding window average, ¢/kWh|Nykyhinnan hintaero 9 tunnin liukuvan aikaikkunan keskiarvoon, ¢/kWh|
+10|p diff to avg 24h|Price difference to sliding window 24 hours sliding window average, ¢/kWh|Nykyhinnan hintaero 24 tunnin liukuvan aikaikkunan keskiarvoon, ¢/kWh|
 13|p ratio to avg 9h|Price ratio % to sliding 9 hours average|Nykyhinnan suhde 9 tunnin liukuvan aikaikkunan keskiarvoon, %|
 14|p ratio to avg 24h|Price ratio % to sliding 24 hours average|Nykyhinnan suhde 24 tunnin liukuvan aikaikkunan keskiarvoon, %|
 15|p ratio fixed 24h|Price ratio % to fixed nychthemeron 24h|Nykyhinnan suhde tämän vuorokauden (00-23:59) keskiarvoon, %|
