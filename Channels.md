@@ -80,6 +80,11 @@ If none of rule conditions match, channel is set to default state. In version 1.
 21|pv value 24 h|Value of future solar power, next 24 h, €|Ennustettu tulevan 24 tunnin aurinkotuotannon arvo, €|
 22|pv price avg 24 h|Average price of future solar power, next 24 h, ¢/kWh|Tulevan 24 tunnin aikana tuotetun aurinkosähkön keskihinta, ¢/kWh|
 23|future pv higher|Future average solar power price is higher than current price, ¢/kWh|Hintaero nykyhinnan ja tulevan 24 h aurinkosähkön hinnan (muuttuja 22) välillä, ¢/kWh|
+51|period price rank in sliding 9h, ver 1.3+|15 min period price rank in 9 hours sliding windows, 1 for lowest price,1-36|15 jakson hintasijoitus 9 tunnin liukuvassa aikaikkunassa, 1 edullisin,1-35|
+52|period price rank sliding 24 h, ver 1.3+|15 min period price rank in 24 hours sliding windows, 1 for lowest price, 1 - 96|15 min jakson hintasijoitus 24 tunnin liukuvassa aikaikkunassa, 1 edullisin,1-96|
+53|period price rank fixed 24h, ver 1.3+|15 min period price rank in fixed nychthemeron 00:00-23:59, 1 for lowest price, 1 - 96|15 min jakson hintasijoitus kuluvan vuorokauden (00-23:59) aikana, 1 edullisin1, 1 - 96|
+54|rank in 8 h block, ver 1.3+|15 min period price rank in fixed 8 hour block, 1-32|15 min jakson hintasijoitus kiinteän 8 tunnin jakson aikana, 1-32|
+61|rank within hour, ver 1.3+|15 min period price rank during current hour, 1-4|15 min jakson hintasijoitus kuluvan tunnin aikana,1-4|
 100|overproduction|True if there is extra production, measured from grid or inverter production or estimated from solar forecast. See current source from variable 700.|Tosi, jos 'ylituotantoa' eli oma tuotanto ylittää kulutuksen. Saadaan joko mittaustuloksista tai arvioimalla. Katso tiedon lähde muuttujasta 700.|
 101|production (per) W|Average production during this period, measured W|Mitattu keskikulutus tämän periodin (tunnin) aikana, W|
 102|selling W|Average power exported to the grid during this period, measured W. Negative value indicate net consumption.|Mitattu verkkoon myyty energia tämän periodin aikana, W. Negatiivinen arvo osoittaa, että netto-ostoa.|
