@@ -47,6 +47,9 @@ Shelly 3EM 3 Phase Energy Meter and Contactor Control, Image: https://shop.shell
 
 ## Energy metering from a smart meter with HAN P1 port via HomeWizard proxy
 
+_From version 1.3 version Arska with a serial HAN P1 connection can also function as a HAN P1 proxy. I exposes URL endpoint
+/api/v1/telegram (equal to HomeWizard) which can be read from another Arska device with `HAN P1 Proxy` _
+
 [HomeWizard Wi-Fi P1 Meter (HWE-P1-G1)](https://www.homewizard.com/shop/wi-fi-p1-meter/) is a wifi-enabled connector module plugged into a modern smart energy meter (installed by your grid company) with a compatible P1 port. Tested with Aidon 7534 (Helen Sähköverkko), HWE-P1-G1 firmware version 4.14. More information by Helen Sähköverkko: 
 * [EN - RJ12 HAN Interface Feature Description](https://www.helensahkoverkko.fi/globalassets/hsv/dokumentit/aidonfd_-rj12_han-liitin.pdf) 
 * [FI - Helen RJ12 HAN-rajapinta - Toiminnallinen kuvaus](https://www.helensahkoverkko.fi/globalassets/hsv/dokumentit/aidon-rj12-han-fin.pdf)
