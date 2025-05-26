@@ -1,6 +1,6 @@
 ## Price data
 ### Entso-E API key for price data
-Day-ahead price data is fetched from [transparency.entsoe.eu](https://transparency.entsoe.eu/), a service operated by Entso-E. Entso-E is an association of European association grid operators.
+Day-ahead price data is fetched from [transparency.entsoe.eu](https://transparency.entsoe.eu/), a service operated by Entso-E. Entso-E is an association of European association grid operators. Elering is a backup price data source for EE, FI, LV and LT.
 
 To read data from Entso-E transparency API you need a free API key. To get a key:
 1. Register first on the [ENTSO-E transparency platform](https://transparency.entsoe.eu/protected-url)
@@ -9,6 +9,12 @@ To read data from Entso-E transparency API you need a free API key. To get a key
 
 ### Area code
 Set your price area from the list of available price areas. Some European are divided into multiple price areas.
+
+### Price modifier
+Price modifier allows you can for example set negative modifier for night time hours when the transmission cost is lower. Modified priced are used in all calculations, ranks. and grahs etc. Clear price cache and restart after the change.
+
+![image](https://github.com/user-attachments/assets/5c65d5a3-39a3-4f13-b00e-7d61ee3026a3)
+
 
 ## Energy Forecast
 ### Forecast location
@@ -21,7 +27,9 @@ Estimated daytime baseload (consumption) in watts. This used to estimate solar "
 ## Grid Energy Metering 
 Optional grid metering helps in optimising the use of self-produced electricity. Requires [supported energy meter](Energy-Meter-configuration).
 ### Energy Meter Type
-Meter type: HAN P1 Serial (adapter), HAN P1 Proxy (HomeWizard), Shelly 3 EM
+- [HAN P1 Serial (adapter)](https://github.com/Netgalleria/arska-node/wiki/Energy-Meter-configuration#energy-metering-with-a-han-p1-serial-adapter)
+- HAN P1 Proxy (HomeWizard P1 Meter or another Arska device with HAN P1 Serial)
+- Shelly 3 EM energy meter
 ### GPIO (RXD)
 GPIO number of the serial input (HAN P1 Serial only)
 ### IP Address
