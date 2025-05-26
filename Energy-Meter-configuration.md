@@ -3,20 +3,22 @@ Arska can read imported and exported energy information from HAN P1 enabled smar
  
 
 ## Energy metering with a HAN P1 Serial Adapter 
-### UEXT HAN P1 Serial Adapter 
-![20231212_095106olimex-han400](https://github.com/Netgalleria/arska-node/assets/1752838/a179e25a-c8c7-4704-9630-e471b02bd8f3)
-
 A direct connection to the energy meter via the adapter enables almost real-time monitoring of your electricity consumption. The meter sends measurement data at least once every 10 seconds. This requires that the meter installed by the network company has a HAN P1 port. In Finland, the installation of meters began in 2022, and in the coming years all meters will be replaced with new meters. If you have a meter with a HAN P1 port, you must request activation of the port from your grid company's customer service before you can use it.
-
-The serial adapter package includes cables for a energy meter with a HAN P1 port (RJ12 connection) and ESP32 boards (Olimex) with an UEXT interface. If your ESP32 device is not equipped with UEXT interface you can connect your MCU to the adapter with 3 wires: GND, 3.3V and RXD (io gpio). You can buy an adapter from [Robomaa.com Oy](https://robomaa.fi/han-p1-to-serial-uext-adapter).
-![image](https://github.com/Netgalleria/arska-node/assets/1752838/a2e4bd28-4b5c-45f6-ae76-75203d2adf4f)
-
 ### HAN P1 TO LILYGO ADAPTER
 ![image](https://github.com/Netgalleria/arska-node/assets/1752838/fb90fa21-e820-4093-8f23-6d26887db161)
 
 [Han P1 to LilyGo adapter](https://robomaa.fi/index.php?route=product/product&product_id=8874) is plugged to the extension port of [LilyGo T-relay ESP32-S3 6-way relay board](https://robomaa.fi/index.php?route=product/product&product_id=8873).
 
 [See how to install and configure the adapter (Youtube)](https://www.youtube.com/watch?v=tg8wLuIKFNg)
+
+### UEXT HAN P1 Serial Adapter 
+![20231212_095106olimex-han400](https://github.com/Netgalleria/arska-node/assets/1752838/a179e25a-c8c7-4704-9630-e471b02bd8f3)
+
+
+
+The serial adapter package includes cables for a energy meter with a HAN P1 port (RJ12 connection) and ESP32 boards (Olimex) with an UEXT interface. If your ESP32 device is not equipped with UEXT interface you can connect your MCU to the adapter with 3 wires: GND, 3.3V and RXD (io gpio). You can buy an adapter from [Robomaa.com Oy](https://robomaa.fi/han-p1-to-serial-uext-adapter).
+![image](https://github.com/Netgalleria/arska-node/assets/1752838/a2e4bd28-4b5c-45f6-ae76-75203d2adf4f)
+
 
 
 ### Arska configuration
