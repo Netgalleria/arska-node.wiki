@@ -2,7 +2,7 @@ Arska [1.3 version](https://github.com/Netgalleria/arska-node/tree/dev-1.3) supp
 
 <img width="840" alt="image" src="https://github.com/user-attachments/assets/9b679802-dfe9-4ade-9c43-a92f5a415b36" />
 
-### New channel type Fronius GEN24 Plus charging (int)
+### Channel type Fronius GEN24 Plus charging 
 To control your inverter from Arska, define a channel of type "Fronius GEN24 Plus charging (int)" with IP address of your inverter. Enable Modbus ( int&SF mode) TCP in your inverter.
 ### Using (dis)charging profiles in a rule set
 In the baseline Arska version you define target states (up/down) for rules and additional default state which is applied if none of the rule conditions is matching, [see more](https://github.com/Netgalleria/arska-node/wiki/Channels). For inverter channels you define target control profiles which are applied respectively .
