@@ -10,8 +10,7 @@ Before European 15-minute MTU go-live date (11 June 2025 or later) the price o
 - SoC (State of Charge) visible on the dashboard graph
 
 ### Open Meteo based solar energy forecast
-In version 1.3 you can select solar forecast data source. Open Meteo based forecast is available everywhere and FMI only in selected locations in Finland.
-https://github.com/Netgalleria/arska-node/wiki/Settings#open-meteo-settings
+In version 1.3 you can select solar forecast data source. Open Meteo based forecast is available everywhere and FMI only in selected locations in Finland. See more [Settings#open-meteo-settings](https://github.com/Netgalleria/arska-node/wiki/Settings#open-meteo-settings)
 
 
 <img width="848" alt="image" src="https://github.com/user-attachments/assets/6fe41f29-87ea-4868-ba7f-57d6e01b95b7" />
