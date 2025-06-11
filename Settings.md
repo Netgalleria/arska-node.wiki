@@ -17,12 +17,29 @@ Price modifier allows you can for example set negative modifier for night time h
 
 
 ## Energy Forecast
-### Forecast location
-Select the nearest available location for 24 hours solar power forecast. Forecasts are currently available only in Finland.
+Open Meteo based solar energy forecast requires location coordinates and panel setup (tilt+azimuth). FMI solar forecast is available in Finland only and is calculated in selected locations with a model panel setup (tilt 30°, South).
 ### Panel peak power (W)
-Panel peak power in watts to scale solar forecast from Finnish Meteorological Institute.
+Panel peak power in watts to scale solar forecast. (Open Meteo and FMI)
 ### Daytime baseload (W)
-Estimated daytime baseload (consumption) in watts. This used to estimate solar "overproduction".
+Estimated daytime baseload (consumption) in watts. This is used to estimate solar "overproduction" if metering is not available. (Open Meteo and FMI)
+
+![Screen Shot 2025-06-11 at 14 43 15](https://github.com/user-attachments/assets/4530ac88-e926-4d8f-8a34-d9f295fa476c)
+
+### Open Meteo Settings
+#### Latitude
+Latitude of panel location (-90° - 90°).
+#### Longitude
+Longitude of panel location (-180° - 180°). You can get latitude and longitude for example by clocking your location on Google Maps. 
+
+![Screen Shot 2025-06-11 at 15 29 21](https://github.com/user-attachments/assets/015b1920-fa2a-4ce3-a6a8-212aa923a903)
+#### Declination/Tilt
+Declination/Tilt of the panels, 0° horizontal - 90° vertical (wall install).
+### Azimuth
+Azimuth refers to the direction the panels face, measured in degrees clockwise from true north, 0° south, -90° east, 90° west.
+### FMI Settings
+#### Forecast location
+Select the nearest available location for 24 hours solar power forecast. 
+
 
 ## Grid Energy Metering 
 Optional grid metering helps in optimising the use of self-produced electricity. Requires [supported energy meter](Energy-Meter-configuration).
