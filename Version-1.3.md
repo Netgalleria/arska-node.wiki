@@ -19,6 +19,7 @@ https://github.com/Netgalleria/arska-node/wiki/Settings#open-meteo-settings
 
 ### Price modifier
 Price modifier (Settings/Price data) allows to modify prices on selected hours. You can for example add negative price modifier to night hours to indicate cheaper transfer cost. Price modifier takes effect after updating price data from Entso-E/Elering.
+
 <img width="435" alt="image" src="https://github.com/user-attachments/assets/f7a540d0-cacf-40c8-a2aa-3eb2fe96b5ec" />
 
 
