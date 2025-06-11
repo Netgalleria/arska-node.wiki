@@ -22,5 +22,3 @@ Price modifier (Settings/Price data) allows to modify prices on selected hours. 
 
 <img width="435" alt="image" src="https://github.com/user-attachments/assets/f7a540d0-cacf-40c8-a2aa-3eb2fe96b5ec" />
 
-
-**Please note that this is preliminary first test version and not recommended to production device - or you should be ready to restore older version if there are problems. Backup configuration before version updates!**
