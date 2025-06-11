@@ -21,10 +21,11 @@ Arska is a ESP32 based application for reading energy meters, sensors, and contr
 1. [[Introduction to Arska Hardware - Supported ESP32 boards and additional modules|Hardware]]
 1. [[Installing and upgrading the software|Software-Installation]], [Installation page](https://iot.netgalleria.fi/arska-install/)
 1. [[Connecting to WiFi created by Arska to fix WiFi settings|Connecting-to-temporary-configuration-WiFi]]
-1. [[Supported energy meters|Energy-Meter-configuration]]
-1. [[Supported inverters|Production Meter Configuration]]
+1. [[Supported energy meters (HAN P1, Shelly 3EM)|Energy-Meter-configuration]]
+1. [[Supported inverters (production metering)|Production Meter Configuration]]
 1. [[Using internal relays|Hardware-configuration-for-LILYGO-TTGO-ESP32-4-channel-relay-board]]
-1. [[Using external relays (Shelly, Tasmota)|Using-External-Relays]]
+1. [[Using external WiFi relays (Shelly, Tasmota)|Using-External-Relays]]
+1. [[Control Fronius GEN24 Plus charging|Control-Fronius-GEN24-Plus-hybrid-inverter-charging-discharging]] 
 
 
 ## Configuring Arska
