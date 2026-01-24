@@ -1,1 +1,1 @@
-Arska(r) Wiki, (C) Netgalleria Oy 2020-2025
+Arska(r) Wiki, (C) Netgalleria Oy 2020-2026
