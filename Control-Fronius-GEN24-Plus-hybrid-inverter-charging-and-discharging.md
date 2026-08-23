@@ -28,3 +28,10 @@ State of Charging (SoC) is queried from the inverter once per 5 minutes. SoC per
 In addition SoC level is visible in the dashboard graphics.
 <img width="574" alt="image" src="https://github.com/user-attachments/assets/c41e1d2d-f62e-4ce1-8589-0dd4e29c8796" />
 
+## Inverter settings
+Copied from https://github.com/Netgalleria/arska-node/discussions/59
+<img width="1403" height="729" alt="image" src="https://github.com/user-attachments/assets/50a4009e-51fb-4c71-bf74-382dbcabf8e7" />
+<img width="1874" height="411" alt="image" src="https://github.com/user-attachments/assets/7d4c17dc-4929-4463-b1ea-c8019f9fa2ac" />
+
+
+
